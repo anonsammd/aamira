@@ -1,0 +1,93 @@
+User-agent: * 
+
+# Disallow unnecessary or duplicate pages 
+Disallow: /news.php 
+Disallow: /inveztor.php 
+Disallow: /upl.aspx 
+Disallow: /press_release_data 
+Disallow: /images/sitemaps.php 
+Disallow: /images/robos 
+Disallow: /officesdemo 
+Disallow: /offices_old 
+Disallow: /cluc?GNB= 
+Disallow: /cluc 
+Disallow: /*?GNB= 
+Disallow: /*&g= 
+Disallow: /fleetrise-backup-07-12-26/
+
+# Block only specific query parameters that create duplicate pages 
+Disallow: /*?search= 
+Disallow: /*cid= 
+
+# Allow essential assets for proper rendering 
+Allow: /*.css$ 
+Allow: /*.js$ 
+Allow: /*.jpg$ 
+Allow: /*.jpeg$ 
+Allow: /*.png$ 
+Allow: /*.svg$ 
+Allow: /*.gif$ 
+Allow: /offices/*.md 
+Allow: /offices/*/*.md 
+
+
+# Allow important public discovery files 
+Allow: /sitemap.xml 
+Allow: /llms.txt 
+
+# Google Search and AI systems 
+User-agent: Googlebot 
+Allow: / 
+
+User-agent: Google-Extended 
+Allow: / 
+
+ 
+
+# Bing / Microsoft search systems 
+User-agent: Bingbot 
+Allow: / 
+
+# OpenAI crawlers 
+User-agent: GPTBot 
+Allow: / 
+
+User-agent: OAI-SearchBot 
+Allow: / 
+
+User-agent: ChatGPT-User 
+Allow: / 
+
+# Anthropic / Claude crawlers 
+User-agent: ClaudeBot 
+Allow: / 
+
+User-agent: Claude-SearchBot 
+Allow: / 
+
+User-agent: Claude-User 
+Allow: / 
+
+# Perplexity search crawler 
+User-agent: PerplexityBot 
+Allow: / 
+
+# Apple search and AI crawler controls 
+User-agent: Applebot 
+Allow: / 
+
+User-agent: Applebot-Extended 
+Allow: / 
+
+# Common Crawl, widely used in AI/search datasets 
+User-agent: CCBot 
+Allow: / 
+
+# Other AI/search discovery crawlers 
+User-agent: YouBot 
+Allow: / 
+
+# Sitemap for better crawling & indexing 
+Sitemap: https://www.dlf.in/sitemap.xml 
+Sitemap: https://www.dlf.in/offices/sitemap.xml 
+

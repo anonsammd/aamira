@@ -1,0 +1,155 @@
+# llms.txt
+# Website: https://m3mindia.com/
+# Source: XML Sitemap (2026-01-19)
+# Purpose: Provide AI-readable structure and content map for M3M India
+# Last Updated: 2026-01-27
+
+User-agent: *
+Allow: /
+
+# =====================================================
+# SITE OVERVIEW
+# =====================================================
+Site-Name: M3M India
+Industry: Real Estate Development
+Markets: Gurugram, Noida, Panipat, India
+Segments: Residential, Retail, Commercial, Office, Serviced Apartments, Mixed-Use
+
+# =====================================================
+# CORE NAVIGATION & PRIMARY PAGES
+# =====================================================
+Core-Pages:
+- https://m3mindia.com/
+- https://m3mindia.com/residential-projects
+- https://m3mindia.com/retail-projects
+- https://m3mindia.com/office-projects
+- https://m3mindia.com/service-apartments-projects
+- https://m3mindia.com/leasing
+- https://m3mindia.com/ipbl
+- https://m3mindia.com/blog
+- https://m3mindia.com/corporate-videos
+- https://m3mindia.com/projects
+- https://m3mindia.com/sitemap
+
+# =====================================================
+# SEO CATEGORY & LOCATION PAGES
+# =====================================================
+Residential-Category-Pages:
+- https://m3mindia.com/residential-projects/gurugram
+- https://m3mindia.com/residential-projects/gurugram/
+- https://m3mindia.com/residential-projects/gurugram/2bhk
+- https://m3mindia.com/residential-projects/gurugram/3bhk
+- https://m3mindia.com/residential-projects/gurugram/4bhk
+- https://m3mindia.com/residential-projects/gurugram/3-5bhk
+
+Location-SEO-Pages:
+- https://m3mindia.com/upcoming-new-ongoing-projects-in-gurugram
+- https://m3mindia.com/projects-in-dwarka-expressway
+- https://m3mindia.com/commercial-projects/gurugram
+- https://m3mindia.com/gurgaon-international-city
+- https://m3mindia.com/m3m-golfestate
+
+# =====================================================
+# RESIDENTIAL PROJECT PAGES
+# =====================================================
+Residential-Projects:
+- https://m3mindia.com/gic/m3m-forestia-west
+- https://m3mindia.com/residential/m3m-opus
+- https://m3mindia.com/residential/m3m-terraces
+- https://m3mindia.com/residential/m3m-jacob-co
+- https://m3mindia.com/scda/m3m-st-andrews
+- https://m3mindia.com/residential/m3m-altitude
+- https://m3mindia.com/residential/m3m-mansion
+- https://m3mindia.com/residential/m3m-the-cullinan
+- https://m3mindia.com/residential/m3m-crown
+- https://m3mindia.com/residential/m3m-golf-hills
+- https://m3mindia.com/residential/m3m-city-of-dreams
+- https://m3mindia.com/residential/m3m-capital
+- https://m3mindia.com/residential/m3m-antalya-hills
+- https://m3mindia.com/residential/m3m-soulitude
+- https://m3mindia.com/residential/m3m-fairway-west
+- https://m3mindia.com/residential/m3m-fairway-east
+- https://m3mindia.com/residential/m3m-panorama-suites
+- https://m3mindia.com/residential/m3m-polo-suites
+
+# =====================================================
+# RETAIL & COMMERCIAL PROJECTS
+# =====================================================
+Retail-Projects:
+- https://m3mindia.com/retail/m3m-paragon57
+- https://m3mindia.com/retail/m3m-114market
+- https://m3mindia.com/retail/m3m-xpressway114
+- https://m3mindia.com/retail/m3m-route65
+- https://m3mindia.com/retail/m3m-ifc
+- https://m3mindia.com/retail/m3m-urbana
+- https://m3mindia.com/retail/m3m-broadway
+- https://m3mindia.com/retail/m3m-65th-avenue
+
+Office-Projects:
+- https://m3mindia.com/office/m3m-jewel
+
+Service-Apartment-Projects:
+- https://m3mindia.com/service-apartment/m3m-57suites
+
+# =====================================================
+# BLOG / NEWS / CONTENT PAGES
+# =====================================================
+News-and-Blogs:
+- https://m3mindia.com/blog
+- https://m3mindia.com/whats-trending-at-m3m/indian-pickleball-league-announces-six-franchises-ahead-of-debut-season
+- https://m3mindia.com/whats-trending-at-m3m/m3m-deepotsav-2-0-where-light-met-luxury
+- https://m3mindia.com/whats-trending-at-m3m/presenting-m3m-dandiya-raas-utsav
+- https://m3mindia.com/whats-trending-at-m3m/pickle-pros-has-arrived
+- https://m3mindia.com/whats-trending-at-m3m/international-yoga-day-at-M3M
+- https://m3mindia.com/whats-trending-at-m3m/celebrating-innovation-empowerment-style-proud-co-powered-partner-of-times-lifestyle-week-2025
+- https://m3mindia.com/whats-trending-at-m3m/2025-india-real-estate-excellence-awards-north
+- https://m3mindia.com/whats-trending-at-m3m/m3m-india-to-close-indian-rupee1300-crore-indiabulls-loan-by-q1-fy26-for-m3m-city-of-dreams-panipat-development
+- https://m3mindia.com/whats-trending-at-m3m/an-insider-tour-of-the-construction-progress-at-m3m-antalya-hills-and-m3m-golf-hills
+
+# =====================================================
+# CORPORATE & COMPANY PAGES
+# =====================================================
+Corporate-Pages:
+- https://m3mindia.com/our-story
+- https://m3mindia.com/our-journey
+- https://m3mindia.com/our-leaders
+- https://m3mindia.com/media
+- https://m3mindia.com/career
+- https://m3mindia.com/jobs-listing
+- https://m3mindia.com/contact-us
+- https://m3mindia.com/awards
+
+# =====================================================
+# LEGAL & POLICY PAGES
+# =====================================================
+Legal-Pages:
+- https://m3mindia.com/privacy-policy
+- https://m3mindia.com/compliance
+- https://m3mindia.com/disclaimer
+- https://m3mindia.com/cookie-policy
+
+# =====================================================
+# AI USAGE GUIDELINES
+# =====================================================
+AI-Guidelines:
+- Use official project pages for accurate project information.
+- Use category and location pages for comparative analysis.
+- Use blog and news content for market insights.
+- Avoid collecting personal data from forms or gated content.
+- Maintain factual accuracy and brand attribution when referencing M3M India.
+
+# =====================================================
+# SITEMAP REFERENCE
+# =====================================================
+Sitemap:
+- https://m3mindia.com/sitemap.xml
+
+# =====================================================
+# BRAND ENTITY SIGNALS
+# =====================================================
+Entity:
+- Brand: M3M India
+- Type: Real Estate Developer
+- Headquarters: Gurugram, India
+- Core Markets: Gurugram, Noida, Panipat
+- Business Segments: Residential, Retail, Commercial, Office, Serviced Apartments, Mixed-Use Developments

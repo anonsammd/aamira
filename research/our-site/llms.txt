@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en-US" >
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="profile" href="//gmpg.org/xfn/11">
+    <link rel="pingback" href="https://aamirainfraventure.com/xmlrpc.php">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <title>Page not found &#8211; aamirainfraventure.com</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//cdn-reach.hostinger.com' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" type="application/rss+xml" title="aamirainfraventure.com &raquo; Feed" href="https://aamirainfraventure.com/feed/" />
+<link rel="alternate" type="application/rss+xml" title="aamirainfraventure.com &raquo; Comments Feed" href="https://aamirainfraventure.com/comments/feed/" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+ 
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<link rel='stylesheet' id='wp-block-library-css' href='https://aamirainfraventure.com/wp-includes/css/dist/block-library/style.min.css?ver=7.0.9' media='all' />
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<link rel='stylesheet' id='hostinger-reach-subscription-block-css' href='https://aamirainfraventure.com/wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription.css?ver=1791377563' media='all' />
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-term-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-term-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel='stylesheet' id='contact-form-7-css' href='https://aamirainfraventure.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6' media='all' />
+<link rel='stylesheet' id='e-animation-ova-move-up-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-move-down-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-move-left-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-move-right-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-scale-up-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-flip-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-helix-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='e-animation-ova-popup-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/none.css' media='all' />
+<link rel='stylesheet' id='ovapo-style-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-project/assets/css/frontend/ovapo-style.css' media='all' />
+<link rel='stylesheet' id='sr7css-css' href='//aamirainfraventure.com/wp-content/plugins/revslider/public/css/sr7.css?ver=6.7.54' media='all' />
+<link rel='stylesheet' id='woocommerce-layout-css' href='https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1' media='all' />
+<link rel='stylesheet' id='woocommerce-smallscreen-css' href='https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=11.3.1' media='only screen and (max-width: 768px)' />
+<link rel='stylesheet' id='woocommerce-general-css' href='https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.3.1' media='all' />
+<style id="woocommerce-inline-inline-css">
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel='stylesheet' id='bootstrap-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/bootstrap/css/bootstrap.min.css' media='all' />
+<link rel='stylesheet' id='flaticon-arrows-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/arrows/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-construction-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/construction/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-construction-icons-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/construction-icons/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-construction-industry-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/construction-industry/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-construction-line-craft-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/construction-line-craft/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-contact-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/contact/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-labor-day-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/labor-day/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-motivation-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/motivation/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-pointers-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/pointers/flaticon.css' media='all' />
+<link rel='stylesheet' id='flaticon-productivity-icons-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/flaticon/productivity-icons/flaticon.css' media='all' />
+<link rel='stylesheet' id='select2-css' href='https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/css/select2.css?ver=11.3.1' media='all' />
+<link rel='stylesheet' id='v4-shims-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/fontawesome/css/v4-shims.min.css' media='all' />
+<link rel='stylesheet' id='fontawesome-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/fontawesome/css/all.min.css' media='all' />
+<link rel='stylesheet' id='elegant-font-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/elegant_font/ele_style.css' media='all' />
+<link rel='stylesheet' id='material-icon-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/material-design-iconic-font/css/material-design-iconic-font.min.css' media='all' />
+<link rel='stylesheet' id='constrau-theme-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/assets/css/theme.css' media='all' />
+<link rel='stylesheet' id='constrau-style-css' href='https://aamirainfraventure.com/wp-content/themes/constrau/style.css' media='all' />
+<style id="constrau-style-inline-css">
+
+body{
+	font-family: Lato;
+	font-weight: 400;
+	font-size: 15px;
+	line-height: 25px;
+	letter-spacing: 0px;
+	color: #666666;
+}
+p{
+	color: #666666;
+	line-height: 25px;
+}
+
+h1,h2,h3,h4,h5,h6,.second_font, .nav_comment_text, .cart-collaterals .cart_totals h2, .cart-collaterals .cart_totals .shop_table tbody tr.cart-subtotal th, .cart-collaterals .cart_totals .shop_table tbody tr.shipping th, .cart-collaterals .cart_totals .shop_table tbody tr.order-total th, .woocommerce-cart-form .shop_table tbody tr td.product-name a, .woocommerce .widget_shopping_cart .total strong, .woocommerce.widget_shopping_cart .total strong,.sidebar .widget ul li a, .sidebar .widget.recent-posts-widget-with-thumbnails ul li a .rpwwt-post-title, .content_comments .comments .number-comments, .according-constrau .elementor-accordion .elementor-accordion-item .elementor-tab-title a,.ova_nav .dropdown-menu > li > a, .ova_nav ul.menu > li > a, .footer_link .elementor-text-editor ul li a,.contact_info .elementor-text-editor ul li, .contact_info .elementor-text-editor ul li a
+{
+	font-family: Rajdhani;
+}
+
+/*** Blog ***/
+article.post-wrap .post-footer .post-readmore-constrau a,
+.sidebar .widget.widget_custom_html .ova_search form .search button,
+.sidebar .widget.recent-posts-widget-with-thumbnails ul li:before,
+.pagination-wrapper .blog_pagination .pagination li.active a,
+.pagination-wrapper .blog_pagination .pagination li a:hover,
+.carousel-indicators li.active,
+.single-post article.post-wrap .post-body .qoute-post-constrau:before,
+.content_comments .comments .comment-respond .comment-form .form-submit input#submit
+{
+	background-color: #fed501;
+}
+
+.sidebar .widget h4.widget-title,
+.carousel-indicators li
+{
+	border-color: #fed501;
+}
+
+.sidebar .widget.recent-posts-widget-with-thumbnails ul li .rpwwt-post-date:before,
+.single-post article.post-wrap .post-body .qoute-post-constrau i,
+.single-post article.post-wrap .pagination-detail a:hover,
+.single-post article.post-wrap .pagination-detail a:hover i:before
+{
+	color: #fed501;
+}
+
+
+.ova-heading .sub-title:before,
+.ova-heading .sub-title:after,
+.ova-heading .sub-title span:before,
+.ova-heading .sub-title span:after
+{
+	background-color: #fed501;
+}
+
+
+/*** Menu ***/
+.ova_nav .dropdown-menu
+{
+	background-color: #fed501;
+}
+
+.ova_nav ul.menu > li.active > a,
+.ova_nav ul.menu > li > a:hover
+{
+	color: #fed501;
+
+}
+
+/*** Project ***/
+.archive_project_default .button-group button.active,
+.archive_project_default .button-group button:hover,
+.archive_project_default .wrap_load_more .load_more:hover,
+.archive_project_compact .button-group button.active,
+.archive_project_compact .button-group button:hover,
+.archive_project_compact .wrap_load_more .load_more:hover,
+.archive_project_full .wrap_load_more .load_more:hover,
+.archive_project_full .content .grid .grid-item .wrap_item .info .title:hover,
+.archive_project_cat .wrap_load_more .load_more:hover,
+.archive_project_cat .button-group button.active,
+.archive_project_cat .button-group button:hover,
+.ovapo_project_slide .grid .grid-item .info .title:hover,
+.ovapo_project_slide .grid .owl-nav button:hover i:before,
+.ovapo_project_grid .button-filter button.active,
+.ovapo_project_grid .button-filter button:hover,
+.ovapo_project_grid .items .item .info .title:hover,
+.single_project .content .detail table .icon_detail,
+.single_project .gallery .slide_gallery .prev-arrow:hover:before,
+.single_project .gallery .slide_gallery .next-arrow:hover:before,
+.single_project .bottom .nav-prev a:hover,
+.single_project .bottom .nav-next a:hover,
+.single_project .bottom .center i:hover,
+.single_project .intro .social ul.share-social-icons li a:hover,
+.single_project_middle .top .content .social ul.share-social-icons li a:hover,
+.single_project_middle .bottom .nav-prev a:hover,
+.single_project_middle .bottom .nav-next a:hover,
+.single_project_middle .bottom .center i:hover,
+.single_project_middle .top .gallery .slide_gallery .prev-arrow:hover:before,
+.single_project_middle .top .gallery .slide_gallery .next-arrow:hover:before
+{
+	color: #fed501;
+}
+
+.archive_project_default .wrap_load_more .loader circle,
+.archive_project_default .loader_filter circle,
+.archive_project_compact .wrap_load_more .loader circle,
+.archive_project_compact .loader_filter circle,
+.archive_project_full .wrap_load_more .loader circle,
+.archive_project_full .loader_filter circle,
+.archive_project_cat .wrap_load_more .loader circle,
+.ovapo_project_grid .wrap_loader .loader circle
+{
+	stroke: #fed501;
+}
+
+.archive_project_default .wrap_load_more .load_more,
+.archive_project_compact .wrap_load_more .load_more,
+.archive_project_cat .wrap_load_more .load_more,
+.archive_project_full .wrap_load_more .load_more,
+.archive_project_full .button-group button.active,
+.archive_project_full .button-group button:hover,
+.archive_project_full .button-group button .count,
+.single_project .content .desc .heading_desc:after,
+.single_project .content .detail .heading_detail:after
+{
+	background-color: #fed501;
+}
+
+.archive_project_default .wrap_load_more .load_more,
+.archive_project_compact .wrap_load_more .load_more,
+.archive_project_full .wrap_load_more .load_more,
+.archive_project_full .button-group button,
+.archive_project_full .content .grid .grid-item .wrap_item .info .cat,
+.archive_project_cat .wrap_load_more .load_more,
+.ovapo_project_slide .grid .grid-item .info .cat,
+.ovapo_project_slide .grid .owl-nav button:hover,
+.ovapo_project_grid .items .item .info .cat
+{
+	border-color: #fed501!important;
+}
+
+
+/*** Services Sidebar ***/
+.services_sidebar .recent_project li .content .title:hover,
+.services_sidebar .brochures .title
+{
+	color: #fed501;
+}
+
+.services_sidebar .brochures .button_sidebar
+{
+	background-color: #fed501;
+}
+
+
+/*** Slideshow Elementor ***/
+.ova_slideshow .slide_gallery .prev-arrow:hover:before,
+.ova_slideshow .slide_gallery .next-arrow:hover:before
+{
+	color: #fed501;
+}
+
+
+/*** Services Elementor ***/
+.ova_services_grid .type_2 .icon,
+.ova_services_image .type_3 .content .icon,
+.ova_services_slide .type_2 .owl-prev:hover i:before,
+.ova_services_slide .type_2 .owl-next:hover i:before,
+.ova_services_slide .type_1 .owl-nav .owl-next:hover i:before,
+.ova_services_slide .type_1 .owl-nav .owl-prev:hover i:before
+{
+	color: #fed501;
+}
+
+.ova_services_grid .type_2:hover,
+.ova_services_slide .type_1 .item .content:after,
+.ova_services_grid .type_2:hover
+{
+	background-color: #fed501;
+}
+
+.ova_services_slide .type_1 .owl-nav .owl-next:hover,
+.ova_services_slide .type_1 .owl-nav .owl-prev:hover
+{
+	border-color: #fed501;
+}
+
+
+/*** Fix ***/
+.news-letter-form-2 .ova-ct-mailchimp .form input[type=submit],
+.title_footer .elementor-heading-title:after,
+.footer_link.style4 .elementor-text-editor ul li:hover:before
+{
+	background-color: #fed501;
+}
+
+.footer_link.style2 .elementor-text-editor ul li a:hover,
+.footer_link.style3 .elementor-text-editor ul li a:hover,
+.footer_link.style4 .elementor-text-editor ul li:hover a
+{
+	color: #fed501;
+}
+
+
+/*** About Team Elementor ***/
+.about-team.version_3 .ova-volunteer .ova-content:after
+{
+	background-color: #fed501;
+}
+.about-team .ova-volunteer .ova-media:after {
+	background-color: rgba(254, 213, 1, 0.7);
+}
+
+.about-team .ova-volunteer .ova-content {
+	background-color: rgba(254, 213, 1, 0.9);
+}
+
+.about-team .owl-nav .owl-prev:hover,
+.about-team .owl-nav .owl-next:hover 
+{
+	border-color: #fed501!important;
+}
+
+.about-team .owl-nav .owl-prev:hover i,
+.about-team .owl-nav .owl-next:hover i ,
+.about-team.version_3 .ova-volunteer .ova-content .name a:hover,
+.about-team.version_3 .ova-volunteer .ova-content .list-con ul li a:hover i ,
+.about-team.version_4 .ova-volunteer .ova-content .name a:hover
+{
+	color: #fed501!important;
+}
+
+
+/*** Contact Info ***/
+/***
+.contact_info .elementor-text-editor ul li:hover,
+.contact_info .elementor-text-editor ul li:hover a 
+{
+	color: #fed501;
+}
+.contact_info .elementor-text-editor ul li:hover:before {
+	background-color: #fed501;
+}
+***/
+
+/*** Search Popup ***/
+.wrap_search_constrau_popup .search_constrau_popup .search-form .search-submit:hover 
+{
+	background-color: #fed501;
+}
+
+.wrap_search_constrau_popup i:hover {
+	color: #fed501;
+}
+
+
+/*** Slide Revo ***/
+.tp-bullets.custom .tp-bullet.selected,
+.video_slideshow .button_popup:hover,
+.video_slideshow .button_popup:hover:before
+{
+	background-color: #fed501;
+}
+
+.tp-bullets.custom .tp-bullet {
+	border-color: #fed501;
+}
+
+
+/*** Contact Us ***/
+.ova_contact_us.style3 .text-line .line-info-2 a
+{
+	color: #fed501;
+}
+
+/*** menu cart ***/
+.constrau-cart-wrapper .cart-total .items,
+.constrau-cart-wrapper .constrau_minicart .woocommerce-mini-cart__buttons .button:first-child,
+.constrau-cart-wrapper .constrau_minicart .woocommerce-mini-cart__buttons .button.wc-forward.checkout:hover
+{
+	background-color: #fed501;
+}
+
+
+/*** about team work ***/
+.ova-teamwork .ova-media .button-video .image-team i,
+.ova-teamwork .content .title a:hover,
+.ova-teamwork .content .text_button:hover
+/* .about-team .ova-volunteer .ova-content .name a:hover, 
+.about-team .ova-volunteer .ova-content .list-con ul li a:hover i */
+{
+	color: #fed501;
+}
+
+.ova-teamwork .ova-media .button-video .image-team:hover:before,
+.ova-teamwork .ova-media .button-video .image-team:hover i
+{
+	background-color: #fed501;
+}
+
+
+/*** process  element ***/
+.ova-process .category ul li a:hover, 
+.ova-process .category ul li a.active
+{
+	background: #fed501;
+}
+
+.ova-process .category ul li a:hover, 
+.ova-process .category ul li a.active 
+{
+	border-color: #fed501;
+}
+
+/*** Heading ***/
+.ova-heading .button a
+{
+	background: #fed501;
+}
+
+/*** testimonial ***/
+.ova-testimonial .slide-testimonials.version_1 .client_info .info .star i.active,
+.ova-testimonial .slide-testimonials.version_2 .client_info .info .star i.active,
+.ova-testimonial .slide-testimonials.version_3 .client_info .info .star i.active
+{
+	color: #fed501;
+}
+
+.ova-testimonial .slide-testimonials .owl-dots .owl-dot span
+{
+	border-color: #fed501 !important;
+}
+
+.ova-testimonial .slide-testimonials .owl-dots .owl-dot.active span
+{
+	background-color: #fed501;
+}
+
+/*** blog slider ***/
+.ova-blog-slider .blog-slider .item-blog .content .readmore a
+{
+	background-color: #fed501;
+}
+.ova-blog-slider .blog-slider .owl-dots .owl-dot.active span
+{
+	background-color: #fed501 !important;
+}
+.ova-blog-slider .blog-slider .owl-dots .owl-dot span
+{
+	border-color: #fed501 !important;
+}
+
+/*** blog element ***/
+.ova-blog .item-blog .content .post-meta-blog i
+{
+	color: #fed501;
+}
+
+.ova-blog-slider .blog-slider .item-blog .content .post-meta-blog i,
+.ova-blog-slider .blog-slider .item-blog .content .post-meta-blog a:hover,
+.ova-blog-slider .blog-slider .item-blog .content .title h3 a:hover
+{
+	color: #fed501;
+}
+
+
+/*** Contact form ***/
+.contact-1 input[type=submit],
+.contact-3 input[type=submit],
+.contact-4 > p input[type=submit],
+.contact-6 > p input[type=submit]
+{
+	background-color: #fed501;
+}
+
+.contact-2 input[type=submit]:hover,
+.contact-5 input[type=submit]:hover
+{
+	color: #fed501;
+}
+
+/*** overlay section ***/
+.overlay-section-constrau .elementor-background-overlay 
+{
+	background-color: #fed501;
+}
+/** bg section **/
+.bg-section-constrau {
+	background-color: #fed501;
+}
+
+/*** layout bg ***/
+.layout-bg-contrau .elementor-column-wrap
+{
+	background-color: #fed501;
+}
+
+/*** skill bar ***/
+.ova-skill-bar .cove-killbar .skillbar-bar
+{
+	background-color: #fed501;
+}
+
+.ova-ct-mailchimp .form input[type=submit]
+{
+	background-color: #fed501;
+}
+
+.video-player-work .video-inside-work .video:hover,
+.video-player-work .video-inside-work .video:hover:before,
+.video-player-work.version_2 .video-inside-work .video:hover,
+.video-player-work.version_2 .video-inside-work .video:hover:before,
+.video-player-work.version_2 .video-inside-work .video:hover:after,
+.video-player-work.border_conner .content:after,
+.video-player-work.border_conner .content:before
+{
+	background-color: #fed501;
+}
+
+/*** feature v2 ***/
+.ova-feature-v2 .wp-content .icon span
+{
+	background-color: #fed501;
+}
+
+/*** contact v2 ***/
+.ova-contact-v-2:before
+{
+	background-color: #fed501;
+}
+
+/*** title heading ***/
+.ova-title .elementor-heading-title:after
+{
+	background-color: #fed501;
+}
+
+/** Industry Solution ***/
+.ova-industry-solution .content-industry .item .icon span
+{
+	background-color: #fed501;
+}
+
+
+/*** according ***/
+.according-constrau .elementor-accordion .elementor-accordion-item .elementor-tab-title .elementor-accordion-icon i,
+.according-constrau.v2 .elementor-accordion .elementor-accordion-item .elementor-tab-title.elementor-active
+{
+	background-color: #fed501;
+}
+
+/*** counter ***/
+.ova-icon-counter i:before,
+.ova-constrau-counter-1 .elementor-counter .elementor-counter-number,
+.ova-constrau-counter-1 .elementor-counter .elementor-counter-number-suffix
+{
+	color: #fed501;
+}
+
+/** feature **/
+.ova-feature .content:hover .text_button:hover
+{
+	color: #fed501;
+}
+
+/** contact **/
+.ova-contact.version_2 .ova-title .title:after
+{
+	background-color: #fed501;
+}
+
+
+/** position **/
+.ova-position .item .wp-content .content .title a:hover
+{
+	color: #fed501;
+}
+.ova-position .item:hover .content,
+.ova-position .item:hover .desc,
+.ova-position .owl-dots .owl-dot span
+{
+	border-color: #fed501 !important;
+}
+.ova-position .owl-dots .owl-dot.active span
+{
+	background-color: #fed501!important;
+}
+
+/*** history ***/
+.ova-image-history .elementor-widget-container .elementor-image:before,
+.ova-history .wp-item .wp-year .sub-title
+{
+	border-color: #fed501!important;
+}
+
+.ova-history .wp-item .wp-content .title p:after
+{
+	border-left-color: #fed501!important;
+}
+
+.ova-history .wp-item .wp-content .title p,
+.ova-history .wp-item .wp-year .sub-title .ova-point,
+.ova-history .wp-item .wp-year .sub-title .ova-point span:before,
+.ova-history .wp-item .wp-year .sub-title .ova-point span:after
+{
+	background-color: #fed501!important;
+}
+
+/** shop **/
+.woocommerce-cart .woocommerce .woocommerce-cart-form .shop_table tbody tr td.actions .coupon button.button,
+.woocommerce-cart .woocommerce .woocommerce-cart-form .shop_table tbody tr td.actions button.button,
+.woocommerce-cart .woocommerce .cart-collaterals .cart_totals .wc-proceed-to-checkout a.checkout-button,
+.woocommerce-checkout .checkout #order_review .woocommerce-checkout-payment .place-order button.button,
+.woocommerce-cart .wc-block-cart__submit .wc-block-cart__submit-button,
+.woocommerce-checkout .wc-block-checkout__actions .wc-block-components-checkout-place-order-button,
+.woocommerce.single-product .product .cart .single_add_to_cart_button,
+.woocommerce-pagination ul.page-numbers li .page-numbers.current,
+.woocommerce.single-product .product .woocommerce-Reviews #review_form_wrapper .form-submit input#submit,
+.woocommerce.single-product .product .woo-thumbnails .owl-carousel .item:hover
+{
+	background-color: #fed501;
+}
+.woocommerce-cart .woocommerce .woocommerce-cart-form .shop_table tbody tr td.actions .coupon button.button,
+.woocommerce ul.products li.product:hover .woocommerce-loop-product__link img
+{
+	border-color: #fed501!important;
+}
+
+.woocommerce-checkout .checkout #customer_details .woocommerce-billing-fields .woocommerce-billing-fields__field-wrapper .form-row label .required,
+.woocommerce ul.products li.product .price,
+.woocommerce.single-product .product .woo-thumbnails button.owl-prev:hover,
+.woocommerce.single-product .product .woo-thumbnails button.owl-next:hover
+{
+	color: #fed501;
+}
+
+/** button **/
+.constrau-btn-color-type-1 .elementor-button-link.elementor-button
+{
+	color:  #fed501;
+}
+.constrau-btn-color-type-1 .elementor-button-link:hover
+{
+	background-color: #fed501!important;
+}
+.constrau-btn-color-type-1 .elementor-button-link
+{
+	border-color: #fed501;
+}
+
+.constrau-btn-color-type-2 .elementor-button-link
+{
+	background-color: #fed501;
+}
+.constrau-btn-color-type-2 .elementor-button-link:hover
+{
+	color:  #fed501!important;
+}
+
+/*** contact info ***/
+.ova_contact_us.style2 i
+{
+	color:  #fed501;
+}
+
+/*# sourceURL=constrau-style-inline-css */
+</style>
+<link rel='stylesheet' id='ova-google-fonts-css' href='//fonts.googleapis.com/css?family=Lato%3A100%2C300%2Cregular%2C700%2C900%7CRajdhani%3A300%2Cregular%2C500%2C600%2C700' media='all' />
+<link rel='stylesheet' id='recent-posts-widget-with-thumbnails-public-style-css' href='https://aamirainfraventure.com/wp-content/plugins/recent-posts-widget-with-thumbnails/public.css?ver=7.1.1' media='all' />
+<link rel='stylesheet' id='prettyphoto-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/libs/prettyphoto/css/prettyPhoto.css' media='all' />
+<link rel='stylesheet' id='owl-carousel-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/libs/owl-carousel/assets/owl.carousel.min.css' media='all' />
+<link rel='stylesheet' id='elementor-frontend-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='style-elementor-css' href='https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/css/style-elementor.css' media='all' />
+<link rel='stylesheet' id='widget-social-icons-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.1' media='all' />
+<script id="jquery-core-js" src="https://aamirainfraventure.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://aamirainfraventure.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script async data-wp-strategy="async" id="tp-tools-js" src="//aamirainfraventure.com/wp-content/plugins/revslider/public/js/libs/tptools.js?ver=6.7.54"></script>
+<script async data-wp-strategy="async" id="sr7-js" src="//aamirainfraventure.com/wp-content/plugins/revslider/public/js/sr7.js?ver=6.7.54"></script>
+<script data-wp-strategy="defer" defer id="wc-jquery-blockui-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js?ver=2.7.0-wc.11.3.1"></script>
+<script id="wc-add-to-cart-js-extra">
+var wc_add_to_cart_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_view_cart":"View cart","cart_url":"https://aamirainfraventure.com/cart/","is_cart":"","cart_redirect_after_add":"no"};
+//# sourceURL=wc-add-to-cart-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="wc-add-to-cart-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.min.js?ver=11.3.1"></script>
+<script data-wp-strategy="defer" defer id="wc-js-cookie-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.min.js?ver=2.1.4-wc.11.3.1"></script>
+<script id="woocommerce-js-extra">
+var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/?wc-ajax=%%endpoint%%","i18n_password_show":"Show password","i18n_password_hide":"Hide password"};
+//# sourceURL=woocommerce-js-extra
+</script>
+<script data-wp-strategy="defer" defer id="woocommerce-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.min.js?ver=11.3.1"></script>
+<script data-wp-strategy="defer" defer id="wc-select2-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/select2/select2.full.min.js?ver=4.0.3-wc.11.3.1"></script>
+<link rel="https://api.w.org/" href="https://aamirainfraventure.com/wp-json/" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://aamirainfraventure.com/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0.9" />
+<meta name="generator" content="WooCommerce 11.3.1" />
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-internal, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+<meta name="generator" content="Powered by Slider Revolution 6.7.54 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface." />
+<link rel="icon" href="https://aamirainfraventure.com/wp-content/uploads/2019/05/cropped-logo_ft_black-100x100.png" sizes="32x32" />
+<link rel="icon" href="https://aamirainfraventure.com/wp-content/uploads/2019/05/cropped-logo_ft_black-300x300.png" sizes="192x192" />
+<link rel="apple-touch-icon" href="https://aamirainfraventure.com/wp-content/uploads/2019/05/cropped-logo_ft_black-300x300.png" />
+<meta name="msapplication-TileImage" content="https://aamirainfraventure.com/wp-content/uploads/2019/05/cropped-logo_ft_black-300x300.png" />
+<script>
+	window._tpt			??= {};
+	window.SR7			??= {};
+	_tpt.R				??= {};
+	_tpt.R.fonts		??= {};
+	_tpt.R.fonts.customFonts??= {};
+	SR7.devMode			=  false;
+	SR7.F 				??= {};
+	SR7.G				??= {};
+	SR7.LIB				??= {};
+	SR7.E				??= {};
+	SR7.E.gAddons		??= {};
+	SR7.E.php 			??= {};
+	SR7.E.nonce			= 'a50dfe21da';
+	SR7.E.ajaxurl		= 'https://aamirainfraventure.com/wp-admin/admin-ajax.php';
+	SR7.E.resturl		= 'https://aamirainfraventure.com/wp-json/';
+	SR7.E.slug_path		= 'revslider/revslider.php';
+	SR7.E.slug			= 'revslider';
+	SR7.E.plugin_url	= 'https://aamirainfraventure.com/wp-content/plugins/revslider/';
+	SR7.E.wp_plugin_url = 'https://aamirainfraventure.com/wp-content/plugins/';
+	SR7.E.revision		= '6.7.54';
+	SR7.E.fontBaseUrl	= '';
+	SR7.G.breakPoints 	= [1240,1024,778,480];
+	SR7.G.fSUVW 		= false;
+	SR7.E.modules 		= ['module','page','slide','layer','draw','animate','srtools','canvas','defaults','carousel','navigation','media','modifiers','migration'];
+	SR7.E.libs 			= ['WEBGL'];
+	SR7.E.css 			= ['csslp','cssbtns','cssfilters','cssnav','cssmedia'];
+	SR7.E.resources		= {};
+	SR7.E.ytnc			= false;
+	SR7.JSON			??= {};
+/*! Slider Revolution 7.0 - Page Processor */
+!function(){"use strict";window.SR7??={},window._tpt??={},SR7.version="Slider Revolution 6.7.40",_tpt.getMobileZoom=()=>_tpt.is_mobile?document.documentElement.clientWidth/window.innerWidth:1,_tpt.getWinDim=function(t){_tpt.screenHeightWithUrlBar??=window.innerHeight;let e=SR7.F?.modal?.visible&&SR7.M[SR7.F.module.getIdByAlias(SR7.F.modal.requested)];_tpt.scrollBar=window.innerWidth!==document.documentElement.clientWidth||e&&window.innerWidth!==e.c.module.clientWidth,_tpt.winW=_tpt.getMobileZoom()*window.innerWidth-(_tpt.scrollBar||"prepare"==t?_tpt.scrollBarW??_tpt.mesureScrollBar():0),_tpt.winH=_tpt.getMobileZoom()*window.innerHeight,_tpt.winWAll=document.documentElement.clientWidth},_tpt.getResponsiveLevel=function(t,e){return SR7.G.fSUVW?_tpt.closestGE(t,window.innerWidth):_tpt.closestGE(t,_tpt.winWAll)},_tpt.mesureScrollBar=function(){let t=document.createElement("div");return t.className="RSscrollbar-measure",t.style.width="100px",t.style.height="100px",t.style.overflow="scroll",t.style.position="absolute",t.style.top="-9999px",document.body.appendChild(t),_tpt.scrollBarW=t.offsetWidth-t.clientWidth,document.body.removeChild(t),_tpt.scrollBarW},_tpt.loadCSS=async function(t,e,s){return s?_tpt.R.fonts.required[e].status=1:(_tpt.R[e]??={},_tpt.R[e].status=1),new Promise((i,n)=>{if(_tpt.isStylesheetLoaded(t))s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,i();else{const o=document.createElement("link");o.rel="stylesheet";let l="text",r="css";o["type"]=l+"/"+r,o.href=t,o.onload=()=>{s?_tpt.R.fonts.required[e].status=2:_tpt.R[e].status=2,i()},o.onerror=()=>{s?_tpt.R.fonts.required[e].status=3:_tpt.R[e].status=3,n(new Error(`Failed to load CSS: ${t}`))},document.head.appendChild(o)}})},_tpt.addContainer=function(t){const{tag:e="div",id:s,class:i,datas:n,textContent:o,iHTML:l}=t,r=document.createElement(e);if(s&&""!==s&&(r.id=s),i&&""!==i&&(r.className=i),n)for(const[t,e]of Object.entries(n))"style"==t?r.style.cssText=e:r.setAttribute(`data-${t}`,e);return o&&(r.textContent=o),l&&(r.innerHTML=l),r},_tpt.collector=function(){return{fragment:new DocumentFragment,add(t){var e=_tpt.addContainer(t);return this.fragment.appendChild(e),e},append(t){t.appendChild(this.fragment)}}},_tpt.isStylesheetLoaded=function(t){let e=t.split("?")[0];return Array.from(document.querySelectorAll('link[rel="stylesheet"], link[rel="preload"]')).some(t=>t.href.split("?")[0]===e)},_tpt.preloader={requests:new Map,preloaderTemplates:new Map,show:function(t,e){if(!e||!t)return;const{type:s,color:i}=e;if(s<0||"off"==s)return;const n=`preloader_${s}`;let o=this.preloaderTemplates.get(n);o||(o=this.build(s,i),this.preloaderTemplates.set(n,o)),this.requests.has(t)||this.requests.set(t,{count:0});const l=this.requests.get(t);clearTimeout(l.timer),l.count++,1===l.count&&(l.timer=setTimeout(()=>{l.preloaderClone=o.cloneNode(!0),l.anim&&l.anim.kill(),void 0!==_tpt.gsap?l.anim=_tpt.gsap.fromTo(l.preloaderClone,1,{opacity:0},{opacity:1}):l.preloaderClone.classList.add("sr7-fade-in"),t.appendChild(l.preloaderClone)},150))},hide:function(t){if(!this.requests.has(t))return;const e=this.requests.get(t);e.count--,e.count<0&&(e.count=0),e.anim&&e.anim.kill(),0===e.count&&(clearTimeout(e.timer),e.preloaderClone&&(e.preloaderClone.classList.remove("sr7-fade-in"),e.anim=_tpt.gsap.to(e.preloaderClone,.3,{opacity:0,onComplete:function(){e.preloaderClone.remove()}})))},state:function(t){if(!this.requests.has(t))return!1;return this.requests.get(t).count>0},build:(t,e="#ffffff",s="")=>{if(t<0||"off"===t)return null;const i=parseInt(t);if(t="prlt"+i,isNaN(i))return null;if(_tpt.loadCSS(SR7.E.plugin_url+"public/css/preloaders/t"+i+".css","preloader_"+t),isNaN(i)||i<6){const n=`background-color:${e}`,o=1===i||2==i?n:"",l=3===i||4==i?n:"",r=_tpt.collector();["dot1","dot2","bounce1","bounce2","bounce3"].forEach(t=>r.add({tag:"div",class:t,datas:{style:l}}));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`,datas:{style:o}});return r.append(d),d}{let n={};if(7===i){let t;e.startsWith("#")?(t=e.replace("#",""),t=`rgba(${parseInt(t.substring(0,2),16)}, ${parseInt(t.substring(2,4),16)}, ${parseInt(t.substring(4,6),16)}, `):e.startsWith("rgb")&&(t=e.slice(e.indexOf("(")+1,e.lastIndexOf(")")).split(",").map(t=>t.trim()),t=`rgba(${t[0]}, ${t[1]}, ${t[2]}, `),t&&(n.style=`border-top-color: ${t}0.65); border-bottom-color: ${t}0.15); border-left-color: ${t}0.65); border-right-color: ${t}0.15)`)}else 12===i&&(n.style=`background:${e}`);const o=[10,0,4,2,5,9,0,4,4,2][i-6],l=_tpt.collector(),r=l.add({tag:"div",class:"sr7-prl-inner",datas:n});Array.from({length:o}).forEach(()=>r.appendChild(l.add({tag:"span",datas:{style:`background:${e}`}})));const d=_tpt.addContainer({tag:"sr7-prl",class:`${t} ${s}`});return l.append(d),d}}},SR7.preLoader={show:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.show(e||SR7.M[t].c.module,SR7.M[t]?.settings?.pLoader??{color:"#fff",type:10})},hide:(t,e)=>{"off"!==(SR7.M[t]?.settings?.pLoader?.type??"off")&&_tpt.preloader.hide(e||SR7.M[t].c.module)},state:(t,e)=>_tpt.preloader.state(e||SR7.M[t].c.module)},_tpt.prepareModuleHeight=function(t){window.SR7.M??={},window.SR7.M[t.id]??={},"ignore"==t.googleFont&&(SR7.E.ignoreGoogleFont=!0);let e=window.SR7.M[t.id];if(null==_tpt.scrollBarW&&_tpt.mesureScrollBar(),e.c??={},e.states??={},e.settings??={},e.settings.size??={},t.fixed&&(e.settings.fixed=!0),e.c.module=document.querySelector("sr7-module#"+t.id),e.c.adjuster=e.c.module.getElementsByTagName("sr7-adjuster")[0],e.c.content=e.c.module.getElementsByTagName("sr7-content")[0],"carousel"==t.type&&(e.c.carousel=e.c.content.getElementsByTagName("sr7-carousel")[0]),null==e.c.module||null==e.c.module)return;t.plType&&t.plColor&&(e.settings.pLoader={type:t.plType,color:t.plColor}),void 0===t.plType||"off"===t.plType||SR7.preLoader.state(t.id)&&SR7.preLoader.state(t.id,e.c.module)||SR7.preLoader.show(t.id,e.c.module),_tpt.winW||_tpt.getWinDim("prepare"),_tpt.getWinDim();let s=""+e.c.module.dataset?.modal;"modal"==s||"true"==s||"undefined"!==s&&"false"!==s||(e.settings.size.fullWidth=t.size.fullWidth,e.LEV??=_tpt.getResponsiveLevel(window.SR7.G.breakPoints,t.id),t.vpt=_tpt.fillArray(t.vpt,5),e.settings.vPort=t.vpt[e.LEV],void 0!==t.el&&"720"==t.el[4]&&t.gh[4]!==t.el[4]&&"960"==t.el[3]&&t.gh[3]!==t.el[3]&&"768"==t.el[2]&&t.gh[2]!==t.el[2]&&delete t.el,e.settings.size.height=null==t.el||null==t.el[e.LEV]||0==t.el[e.LEV]||"auto"==t.el[e.LEV]?_tpt.fillArray(t.gh,5,-1):_tpt.fillArray(t.el,5,-1),e.settings.size.width=_tpt.fillArray(t.gw,5,-1),e.settings.size.minHeight=_tpt.fillArray(t.mh??[0],5,-1),e.cacheSize={fullWidth:e.settings.size?.fullWidth,fullHeight:e.settings.size?.fullHeight},void 0!==t.off&&(t.off?.t&&(e.settings.size.m??={})&&(e.settings.size.m.t=t.off.t),t.off?.b&&(e.settings.size.m??={})&&(e.settings.size.m.b=t.off.b),t.off?.l&&(e.settings.size.p??={})&&(e.settings.size.p.l=t.off.l),t.off?.r&&(e.settings.size.p??={})&&(e.settings.size.p.r=t.off.r),e.offsetPrepared=!0),_tpt.updatePMHeight(t.id,t,!0))},_tpt.updatePMHeight=(t,e,s)=>{let i=SR7.M[t];var n=i.settings.size.fullWidth?_tpt.winW:i.c.module.parentNode.offsetWidth;n=0===n||isNaN(n)?_tpt.winW:n;let o=i.settings.size.width[i.LEV]||i.settings.size.width[i.LEV++]||i.settings.size.width[i.LEV--]||n,l=i.settings.size.height[i.LEV]||i.settings.size.height[i.LEV++]||i.settings.size.height[i.LEV--]||0,r=i.settings.size.minHeight[i.LEV]||i.settings.size.minHeight[i.LEV++]||i.settings.size.minHeight[i.LEV--]||0;if(l="auto"==l?0:l,l=parseInt(l),"carousel"!==e.type&&(n-=parseInt(e.onw??0)||0),i.MP=!i.settings.size.fullWidth&&n<o||_tpt.winW<o?Math.min(1,n/o):1,e.size.fullScreen||e.size.fullHeight){let t=parseInt(e.fho)||0,s=(""+e.fho).indexOf("%")>-1;e.newh=_tpt.winH-(s?_tpt.winH*t/100:t)}else e.newh=i.MP*Math.max(l,r);if(e.newh+=(parseInt(e.onh??0)||0)+(parseInt(e.carousel?.pt)||0)+(parseInt(e.carousel?.pb)||0),void 0!==e.slideduration&&(e.newh=Math.max(e.newh,parseInt(e.slideduration)/3)),e.shdw&&_tpt.buildShadow(e.id,e),i.c.adjuster.style.height=e.newh+"px",i.c.module.style.height=e.newh+"px",i.c.content.style.height=e.newh+"px",i.states.heightPrepared=!0,i.dims??={},i.dims.moduleRect=i.c.module.getBoundingClientRect(),i.c.content.style.left="-"+i.dims.moduleRect.left+"px",!i.settings.size.fullWidth)return s&&requestAnimationFrame(()=>{n!==i.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)}),void _tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0);_tpt.bgStyle(e.id,e,window.innerWidth==_tpt.winW,!0),requestAnimationFrame(function(){s&&requestAnimationFrame(()=>{n!==i.c.module.parentNode.offsetWidth&&_tpt.updatePMHeight(e.id,e)})}),i.earlyResizerFunction||(i.earlyResizerFunction=function(){requestAnimationFrame(function(){_tpt.getWinDim(),_tpt.moduleDefaults(e.id,e),_tpt.updateSlideBg(t,!0)})},window.addEventListener("resize",i.earlyResizerFunction))},_tpt.buildShadow=function(t,e){let s=SR7.M[t];null==s.c.shadow&&(s.c.shadow=document.createElement("sr7-module-shadow"),s.c.shadow.classList.add("sr7-shdw-"+e.shdw),s.c.content.appendChild(s.c.shadow))},_tpt.bgStyle=async(t,e,s,i,n)=>{const o=SR7.M[t];if((e=e??o.settings).fixed&&!o.c.module.classList.contains("sr7-top-fixed")&&(o.c.module.classList.add("sr7-top-fixed"),o.c.module.style.position="fixed",o.c.module.style.width="100%",o.c.module.style.top="0px",o.c.module.style.left="0px",o.c.module.style.pointerEvents="none",o.c.module.style.zIndex=5e3,o.c.content.style.pointerEvents="none"),null==o.c.bgcanvas){let t=document.createElement("sr7-module-bg"),l=!1;if("string"==typeof e?.bg?.color&&e?.bg?.color.includes("{"))if(_tpt.gradient&&_tpt.gsap)e.bg.color=_tpt.gradient.convert(e.bg.color);else try{let t=JSON.parse(e.bg.color);(t?.orig||t?.string)&&(e.bg.color=JSON.parse(e.bg.color))}catch(t){return}let r="string"==typeof e?.bg?.color?e?.bg?.color||"transparent":e?.bg?.color?.string??e?.bg?.color?.orig??e?.bg?.color?.color??"transparent";if(t.style["background"+(String(r).includes("grad")?"":"Color")]=r,("transparent"!==r||n)&&(l=!0),o.offsetPrepared&&(t.style.visibility="hidden"),e?.bg?.image?.src&&(t.style.backgroundImage=`url(${e?.bg?.image.src})`,t.style.backgroundSize=""==(e.bg.image?.size??"")?"cover":e.bg.image.size,t.style.backgroundPosition=e.bg.image.position,t.style.backgroundRepeat=""==e.bg.image.repeat||null==e.bg.image.repeat?"no-repeat":e.bg.image.repeat,l=!0),!l)return;o.c.bgcanvas=t,e.size.fullWidth?t.style.width=_tpt.winW-(s&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":i&&(t.style.width=o.c.module.offsetWidth+"px"),e.sbt?.use?o.c.content.appendChild(o.c.bgcanvas):o.c.module.appendChild(o.c.bgcanvas)}o.c.bgcanvas.style.height=void 0!==e.newh?e.newh+"px":("carousel"==e.type?o.dims.module.h:o.dims.content.h)+"px",o.c.bgcanvas.style.left=!s&&e.sbt?.use||o.c.bgcanvas.closest("SR7-CONTENT")?"0px":"-"+(o?.dims?.moduleRect?.left??0)+"px"},_tpt.updateSlideBg=function(t,e){const s=SR7.M[t];let i=s.settings;s?.c?.bgcanvas&&(i.size.fullWidth?s.c.bgcanvas.style.width=_tpt.winW-(e&&_tpt.winH<document.body.offsetHeight?_tpt.scrollBarW:0)+"px":preparing&&(s.c.bgcanvas.style.width=s.c.module.offsetWidth+"px"))},_tpt.moduleDefaults=(t,e)=>{let s=SR7.M[t];null!=s&&null!=s.c&&null!=s.c.module&&(s.dims??={},s.dims.moduleRect=s.c.module.getBoundingClientRect(),s.c.content.style.left="-"+s.dims.moduleRect.left+"px",s.c.content.style.width=_tpt.winW-_tpt.scrollBarW+"px","carousel"==e.type&&(s.c.module.style.overflow="visible"),_tpt.bgStyle(t,e,window.innerWidth==_tpt.winW))},_tpt.getOffset=t=>{var e=t.getBoundingClientRect(),s=window.pageXOffset||document.documentElement.scrollLeft,i=window.pageYOffset||document.documentElement.scrollTop;return{top:e.top+i,left:e.left+s}},_tpt.fillArray=function(t,e){let s,i;t=Array.isArray(t)?t:[t];let n=Array(e),o=t.length;for(i=0;i<t.length;i++)n[i+(e-o)]=t[i],null==s&&"#"!==t[i]&&(s=t[i]);for(let t=0;t<e;t++)void 0!==n[t]&&"#"!=n[t]||(n[t]=s),s=n[t];return n},_tpt.closestGE=function(t,e){let s=Number.MAX_VALUE,i=-1;for(let n=0;n<t.length;n++)t[n]-1>=e&&t[n]-1-e<s&&(s=t[n]-1-e,i=n);return++i}}();</script>
+</head>
+
+<body class="error404 wp-theme-constrau theme-constrau woocommerce-no-js elementor-default elementor-kit-7" ><div class="ova-wrapp">
+	
+<style id="elementor-post-1063">.elementor-1063 .elementor-element.elementor-element-7777878 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-1063 .elementor-element.elementor-element-7777878{border-style:solid;border-width:0px 0px 1px 0px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-3cd866f > .elementor-element-populated{padding:0px 0px 0px 10px;}.elementor-1063 .elementor-element.elementor-element-126492b{width:auto;max-width:auto;}.elementor-1063 .elementor-element.elementor-element-126492b > .elementor-widget-container{padding:17px 23px 17px 23px;border-style:solid;border-width:0px 1px 0px 1px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-126492b .ova_social {text-align:left;}.elementor-1063 .elementor-element.elementor-element-126492b .ova_social .content{text-align:left;}.elementor-1063 .elementor-element.elementor-element-126492b .ova-framework-social-icon i{font-size:15px;}.elementor-1063 .elementor-element.elementor-element-126492b .ova-framework-social-icon:not(:last-child){margin-right:15px;}.elementor-1063 .elementor-element.elementor-element-126492b .ova-framework-social-icon:hover i{color:#000000;}.elementor-1063 .elementor-element.elementor-element-126492b .ova_social .content a:hover{border-color:#000000 !important;}.elementor-1063 .elementor-element.elementor-element-034f785.elementor-column > .elementor-widget-wrap{justify-content:flex-end;}.elementor-1063 .elementor-element.elementor-element-034f785 > .elementor-element-populated{padding:0px 10px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-fda168f{width:auto;max-width:auto;}.elementor-1063 .elementor-element.elementor-element-fda168f > .elementor-widget-container{padding:17px 30px 17px 30px;border-style:solid;border-width:0px 0px 0px 1px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-d3c2dd5{width:auto;max-width:auto;}.elementor-1063 .elementor-element.elementor-element-d3c2dd5 > .elementor-widget-container{padding:17px 30px 17px 30px;border-style:solid;border-width:0px 1px 0px 1px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-2d0a96d{width:auto;max-width:auto;}.elementor-1063 .elementor-element.elementor-element-2d0a96d > .elementor-widget-container{padding:17px 30px 17px 30px;border-style:solid;border-width:0px 1px 0px 0px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-2f7d2b9 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-1063 .elementor-element.elementor-element-2f7d2b9{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-1063 .elementor-element.elementor-element-2f7d2b9 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-1063 .elementor-element.elementor-element-d1080c9 .ova_logo img.desk-logo{width:161px;}.elementor-1063 .elementor-element.elementor-element-d1080c9 .ova_logo img.mobile-logo{width:161px;}.elementor-1063 .elementor-element.elementor-element-d1080c9 .ova_logo img.logo-fixed{width:161px;}.elementor-1063 .elementor-element.elementor-element-d8568f7.elementor-column > .elementor-widget-wrap{justify-content:flex-end;}.elementor-1063 .elementor-element.elementor-element-d8568f7 > .elementor-element-populated{padding:0px 10px 0px 10px;}.elementor-1063 .elementor-element.elementor-element-46d6909{width:auto;max-width:auto;align-self:center;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu{flex-direction:row;padding:0px 0px 0px 0px;justify-content:flex-end;align-items:flex-end;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li > a{padding:27px 13px 28px 13px;color:#333333;font-size:15px;font-weight:500;text-transform:uppercase;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li > a:hover{color:#000000;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li.active>a{color:#000000;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li:after{border-style:solid;border-width:0px 1px 0px 0px;border-color:#e5e5e5;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav .dropdown-menu{min-width:12rem;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu{padding:10px 20px 5px 20px;border-style:solid;border-width:0px 0px 0px 0px;border-radius:0px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li a{padding:13px 0px 12px 0px;font-size:15px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li > a{color:#333333;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li > a:hover{color:#000000;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li.active > a{color:#000000;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li{border-style:solid;border-width:0px 0px 1px 0px;border-color:rgba(0,0,0,0.1);}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li:last-child{border-style:solid;border-width:0px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .dropdown button.dropdown-toggle{margin:8px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00 > .elementor-widget-container{background-image:url("https://aamirainfraventure.com/wp-content/uploads/2019/05/blog_6.jpg");margin:0px 0px 90px 0px;background-position:center left;background-repeat:no-repeat;background-size:cover;}.elementor-1063 .elementor-element.elementor-element-f961c00 .cover_color{background-color:rgba(0,0,0,0.32);}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .header_title{color:#ffffff;padding:80px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs ul.breadcrumb li{color:#ffffff;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs ul.breadcrumb li a{color:#ffffff;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs ul.breadcrumb a{color:#ffffff;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs ul.breadcrumb .separator{color:#ffffff;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs{padding:0px 0px 80px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00{text-align:center;}@media(max-width:1024px){.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li > a{padding:10px 0px 10px 0px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu > li:after{border-width:0px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu{padding:0px 15px 0px 15px;}.elementor-1063 .elementor-element.elementor-element-46d6909 .ova_nav ul.menu .dropdown-menu li a{padding:5px 0px 5px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .header_title{padding:60px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs{padding:0px 0px 60px 0px;}}@media(min-width:768px){.elementor-1063 .elementor-element.elementor-element-3cd866f{width:16.975%;}.elementor-1063 .elementor-element.elementor-element-034f785{width:83.025%;}.elementor-1063 .elementor-element.elementor-element-b233a94{width:15.882%;}.elementor-1063 .elementor-element.elementor-element-d8568f7{width:84.115%;}}@media(max-width:1024px) and (min-width:768px){.elementor-1063 .elementor-element.elementor-element-034f785{width:100%;}.elementor-1063 .elementor-element.elementor-element-b233a94{width:50%;}.elementor-1063 .elementor-element.elementor-element-d8568f7{width:50%;}}@media(max-width:767px){.elementor-1063 .elementor-element.elementor-element-b233a94{width:60%;}.elementor-1063 .elementor-element.elementor-element-d8568f7{width:40%;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .header_title{padding:50px 0px 0px 0px;}.elementor-1063 .elementor-element.elementor-element-f961c00 .ova_header_el .ovatheme_breadcrumbs{padding:0px 0px 50px 0px;}}</style>		<div data-elementor-type="wp-post" data-elementor-id="1063" class="elementor elementor-1063">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-7777878 elementor-section-content-middle elementor-hidden-tablet elementor-hidden-mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="7777878" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-3cd866f" data-id="3cd866f" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-126492b elementor-widget__width-auto elementor-widget elementor-widget-ova_social" data-id="126492b" data-element_type="widget" data-e-type="widget" data-widget_type="ova_social.default">
+				<div class="elementor-widget-container">
+							<div class="ova_social ova-framework-social-icons-wrapper">
+			<div class="content">
+				
+										<a class="ova-framework-icon ova-framework-social-icon ova-framework-social-icon-twitter" style=" color: #999999;" href="#" target="_blank">
+						<span class="ova-framework-screen-only">Twitter</span>
+						<i class="fa fa-twitter" style=""></i>
+					</a>
+				
+										<a class="ova-framework-icon ova-framework-social-icon ova-framework-social-icon-pinterest" style=" color: #999999;" href="#" target="_blank">
+						<span class="ova-framework-screen-only">Pinterest</span>
+						<i class="fa fa-pinterest" style=""></i>
+					</a>
+				
+										<a class="ova-framework-icon ova-framework-social-icon ova-framework-social-icon-facebook" style=" color: #999999;" href="#" target="_blank">
+						<span class="ova-framework-screen-only">Facebook</span>
+						<i class="fa fa-facebook" style=""></i>
+					</a>
+				
+										<a class="ova-framework-icon ova-framework-social-icon ova-framework-social-icon-instagram" style=" color: #999999;" href="#" target="_blank">
+						<span class="ova-framework-screen-only">Instagram</span>
+						<i class="fa fa-instagram" style=""></i>
+					</a>
+							</div>
+		</div>
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-50 elementor-top-column elementor-element elementor-element-034f785" data-id="034f785" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-fda168f elementor-widget__width-auto elementor-widget elementor-widget-ova_contact_info" data-id="fda168f" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-time"></i>
+														<div class="text">
+					<span >Mon - Sat: 11:00 AM - 8:00 PM</span>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-d3c2dd5 elementor-widget__width-auto elementor-widget elementor-widget-ova_contact_info" data-id="d3c2dd5" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-phone"></i>
+														<div class="text">
+					<a  href='tel:+917503815376'>+91 7503-815376</a>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-2d0a96d elementor-widget__width-auto elementor-widget elementor-widget-ova_contact_info" data-id="2d0a96d" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-email"></i>
+														<div class="text">
+					<a href='mailto:info@aamirainfra.com'>Info@aamirainfra.com</a>				</div>
+														</div>
+		
+					</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-2f7d2b9 elementor-section-content-middle ovamenu_shrink ovamenu_shrink_mobile elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="2f7d2b9" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-33 elementor-top-column elementor-element elementor-element-b233a94" data-id="b233a94" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-d1080c9 elementor-widget elementor-widget-ova_logo" data-id="d1080c9" data-element_type="widget" data-e-type="widget" data-widget_type="ova_logo.default">
+				<div class="elementor-widget-container">
+					
+			<a class="ova_logo" href="https://aamirainfraventure.com/">
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="desk-logo d-none d-xl-block" />
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="mobile-logo d-block d-xl-none" />
+
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="logo-fixed" />
+			</a>
+
+						</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-66 elementor-top-column elementor-element elementor-element-d8568f7" data-id="d8568f7" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-46d6909 elementor-view-menu-1 elementor-widget__width-auto elementor-widget elementor-widget-ova_menu" data-id="46d6909" data-element_type="widget" data-e-type="widget" data-widget_type="ova_menu.default">
+				<div class="elementor-widget-container">
+							
+		<div class="ova_menu_clasic">
+			<div class="ova_wrap_nav  NavBtn_right NavBtn_center_m">
+
+				<button class="ova_openNav" type="button">
+					<span class="bar">
+						<span class="bar-menu-line"></span>
+						<span class="bar-menu-line"></span>
+						<span class="bar-menu-line"></span>
+					</span>
+				</button>
+
+				<div class="ova_nav canvas_left canvas_bg_white">
+					<a href="javascript:void(0)" class="ova_closeNav"><i class="fas fa-times"></i></a>
+					<ul id="menu-main_new" class="menu sub_menu_dir_right"><li id="menu-item-3016" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-3016"><a title="Home" href="https://aamirainfraventure.com/">Home</a></li>
+<li id="menu-item-3017" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3017"><a title="About Us" href="https://aamirainfraventure.com/about-us/">About Us</a></li>
+<li id="menu-item-3020" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3020"><a title="Our Services" href="https://aamirainfraventure.com/our-services/">Our Services</a></li>
+<li id="menu-item-3138" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3138"><a title="Projects" href="https://aamirainfraventure.com/projects/">Projects</a></li>
+<li id="menu-item-3144" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3144"><a title="Partnership" href="https://aamirainfraventure.com/partnership/">Partnership</a></li>
+<li id="menu-item-3019" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3019"><a title="Leadership" href="https://aamirainfraventure.com/leadership/">Leadership</a></li>
+<li id="menu-item-3018" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3018"><a title="Contact Us" href="https://aamirainfraventure.com/contact-us/">Contact Us</a></li>
+</ul>				</div>
+
+				<div class="ova_closeCanvas ova_closeNav"></div>
+			</div>
+		</div>
+
+					</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-top-section elementor-element elementor-element-e3a35ff elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="e3a35ff" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-no">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-1f84c15" data-id="1f84c15" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-f961c00 elementor-widget elementor-widget-ova_header" data-id="f961c00" data-element_type="widget" data-e-type="widget" data-widget_type="ova_header.default">
+				<div class="elementor-widget-container">
+							 	<!-- Display when you choose background per Post -->
+		 	<div class="wrap_ova_header bg_feature_img center " style="background: url(  )"  >
+
+		 		<div class="container">			 	
+				 	<div class="cover_color"></div>
+
+					<div class="ova_header_el ">
+						
+												
+														<h1 class="second_font header_title">
+															</h1>
+								
+						
+
+													<div class="ovatheme_breadcrumbs ovatheme_breadcrumbs_el">
+								<div id="breadcrumbs"><ul class="breadcrumb"><li><a href="https://aamirainfraventure.com/">Home</a></li> <li class="li_separator"><span class="separator"></span></li> <li>You got it Error 404 not Found&nbsp;</li></ul></div>							</div>
+						
+					</div>
+
+				 </div> 
+			</div>
+						</div>
+				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+		
+<div class="constrau_404_page">
+	<div class="container">
+		<header class="page-header">
+	<h1 class="page-title">Nothing Found</h1>
+</header>
+
+<div class="page-content">
+	
+	<p>It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps searching can help.</p>
+	<form role="search" method="get" class="search-form" action="https://aamirainfraventure.com/">
+				<label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" />
+				</label>
+				<input type="submit" class="search-submit" value="Search" />
+			</form>
+	</div>	
+	</div>
+   
+</div>
+
+			<style id="elementor-post-2876">.elementor-2876 .elementor-element.elementor-element-043cc26:not(.elementor-motion-effects-element-type-background), .elementor-2876 .elementor-element.elementor-element-043cc26 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-image:url("https://aamirainfraventure.com/wp-content/uploads/2019/05/bg_f1.jpg");}.elementor-2876 .elementor-element.elementor-element-043cc26{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;}.elementor-2876 .elementor-element.elementor-element-043cc26 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-2876 .elementor-element.elementor-element-b5b19c6{padding:60px 0px 60px 0px;}.elementor-2876 .elementor-element.elementor-element-af085c3 > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute){--kit-widget-spacing:0px;}.elementor-2876 .elementor-element.elementor-element-3661285 .ova_logo img.desk-logo{width:210px;}.elementor-2876 .elementor-element.elementor-element-3661285 .ova_logo img.mobile-logo{width:211px;}.elementor-2876 .elementor-element.elementor-element-3661285 .ova_logo img.logo-fixed{width:180px;}.elementor-2876 .elementor-element.elementor-element-9497d11{padding:33px 15px 0px 0px;}.elementor-2876 .elementor-element.elementor-element-6da566e > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute){--kit-widget-spacing:0px;}.elementor-2876 .elementor-element.elementor-element-a67e529 .elementor-heading-title{font-size:22px;font-weight:600;text-transform:uppercase;line-height:26px;color:#333333;}.elementor-2876 .elementor-element.elementor-element-37196d1{width:var( --container-widget-width, 98.462% );max-width:98.462%;padding:38px 0px 0px 0px;--container-widget-width:98.462%;--container-widget-flex-grow:0;}.elementor-2876 .elementor-element.elementor-element-3b4aeb7 > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute){--kit-widget-spacing:0px;}.elementor-2876 .elementor-element.elementor-element-19b027a .elementor-heading-title{font-size:22px;font-weight:600;text-transform:uppercase;line-height:26px;color:#333333;}.elementor-2876 .elementor-element.elementor-element-31868e0 > .elementor-widget-container{padding:38px 0px 17px 0px;}.elementor-2876 .elementor-element.elementor-element-f62b4c2 > .elementor-widget-container{padding:0px 0px 17px 0px;}.elementor-2876 .elementor-element.elementor-element-5299612 > .elementor-widget-container{padding:0px 0px 17px 0px;}.elementor-2876 .elementor-element.elementor-element-8c0bf2c > .elementor-widget-container{padding:0px 0px 17px 0px;}.elementor-2876 .elementor-element.elementor-element-297771a > .elementor-widget-container{padding:0px 0px 17px 0px;}.elementor-2876 .elementor-element.elementor-element-9cf0470 > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute){--kit-widget-spacing:0px;}.elementor-2876 .elementor-element.elementor-element-a8f77a4 .elementor-heading-title{font-size:22px;font-weight:600;text-transform:uppercase;line-height:26px;color:#333333;}.elementor-2876 .elementor-element.elementor-element-b9b939b{padding:45px 0px 0px 0px;}.elementor-2876 .elementor-element.elementor-element-b9b939b .gallery-item{padding:0 10px 10px 0;}.elementor-2876 .elementor-element.elementor-element-b9b939b .gallery{margin:0 -10px -10px 0;}.elementor-2876 .elementor-element.elementor-element-b9b939b .gallery-item .gallery-caption{text-align:center;}.elementor-2876 .elementor-element.elementor-element-e185cd0 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-2876 .elementor-element.elementor-element-e185cd0{border-style:solid;border-width:1px 0px 0px 0px;border-color:rgba(0,0,0,0.05);padding:18px 0px 8px 0px;}.elementor-2876 .elementor-element.elementor-element-2cadd3d{text-align:center;}@media(max-width:1024px) and (min-width:768px){.elementor-2876 .elementor-element.elementor-element-af085c3{width:50%;}.elementor-2876 .elementor-element.elementor-element-6da566e{width:50%;}.elementor-2876 .elementor-element.elementor-element-3b4aeb7{width:50%;}.elementor-2876 .elementor-element.elementor-element-9cf0470{width:50%;}}@media(max-width:1024px){.elementor-2876 .elementor-element.elementor-element-b5b19c6{padding:30px 0px 40px 0px;}}@media(max-width:767px){.elementor-2876 .elementor-element.elementor-element-b5b19c6{padding:30px 0px 30px 0px;}}</style>		<div data-elementor-type="wp-post" data-elementor-id="2876" class="elementor elementor-2876">
+						<section class="elementor-section elementor-top-section elementor-element elementor-element-043cc26 elementor-section-full_width elementor-section-height-default elementor-section-height-default" data-id="043cc26" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-top-column elementor-element elementor-element-83f90d2" data-id="83f90d2" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<section class="elementor-section elementor-inner-section elementor-element elementor-element-b5b19c6 elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="b5b19c6" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-af085c3" data-id="af085c3" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-3661285 elementor-widget elementor-widget-ova_logo" data-id="3661285" data-element_type="widget" data-e-type="widget" data-widget_type="ova_logo.default">
+				<div class="elementor-widget-container">
+					
+			<a class="ova_logo" href="https://aamirainfraventure.com/">
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="desk-logo d-none d-xl-block" />
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="mobile-logo d-block d-xl-none" />
+
+				<img src="https://aamirainfraventure.com/wp-content/uploads/2019/05/AAMIRA-LOGO-1.png" alt="aamirainfraventure.com" class="logo-fixed" />
+			</a>
+
+						</div>
+				</div>
+				<div class="elementor-element elementor-element-9497d11 footer_intro elementor-widget elementor-widget-text-editor" data-id="9497d11" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<p>Building dependable spaces and infrastructure through quality construction, disciplined execution, and a commitment to lasting value.</p>								</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-6da566e" data-id="6da566e" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a67e529 title_footer elementor-widget elementor-widget-heading" data-id="a67e529" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Quick Links</h3>				</div>
+				<div class="elementor-element elementor-element-37196d1 footer_link elementor-widget__width-initial elementor-widget elementor-widget-text-editor" data-id="37196d1" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
+									<ul><li><a href="#">Home</a></li><li>About Us</li><li><a href="#">Services</a></li><li><a href="#">Projects</a></li></ul><ul><li><a href="#">Insights &amp; Updates</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact Us</a></li><li><a href="#">Request a Quote</a></li></ul>								</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-3b4aeb7" data-id="3b4aeb7" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-19b027a title_footer elementor-widget elementor-widget-heading" data-id="19b027a" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Contact Info</h3>				</div>
+				<div class="elementor-element elementor-element-31868e0 elementor-widget elementor-widget-ova_contact_info" data-id="31868e0" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-pin"></i>
+														<div class="text">
+					<span >7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007, India</span>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-f62b4c2 elementor-widget elementor-widget-ova_contact_info" data-id="f62b4c2" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-time"></i>
+														<div class="text">
+					<span >Mon - Sat: 11:00 AM - 8:00 PM</span>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-5299612 elementor-widget elementor-widget-ova_contact_info" data-id="5299612" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-phone"></i>
+														<div class="text">
+					<a  href='tel:+917503815376'>+91 75038-15376</a>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-8c0bf2c elementor-widget elementor-widget-ova_contact_info" data-id="8c0bf2c" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-email"></i>
+														<div class="text">
+					<a href='mailto:Info@aamirainfra.com'>Info@aamirainfra.com</a>				</div>
+														</div>
+		
+					</div>
+				</div>
+				<div class="elementor-element elementor-element-297771a elementor-widget elementor-widget-ova_contact_info" data-id="297771a" data-element_type="widget" data-e-type="widget" data-widget_type="ova_contact_info.default">
+				<div class="elementor-widget-container">
+							<div class="ova_contact_us style1">
+							<i class="icon zmdi zmdi-email"></i>
+														<div class="text">
+					<a href='mailto:Manishrai@aamirainfra.com'>Manishrai@aamirainfra.com</a>				</div>
+														</div>
+		
+					</div>
+				</div>
+					</div>
+		</div>
+				<div class="elementor-column elementor-col-25 elementor-inner-column elementor-element elementor-element-9cf0470" data-id="9cf0470" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-a8f77a4 title_footer elementor-widget elementor-widget-heading" data-id="a8f77a4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<h3 class="elementor-heading-title elementor-size-default">Gallery</h3>				</div>
+				<div class="elementor-element elementor-element-b9b939b gallery-spacing-custom footer_gallery elementor-widget elementor-widget-image-gallery" data-id="b9b939b" data-element_type="widget" data-e-type="widget" data-widget_type="image-gallery.default">
+							<div class="elementor-image-gallery">
+			
+		<style>
+			#gallery-1 {
+				margin: auto;
+			}
+			#gallery-1 .gallery-item {
+				float: left;
+				margin-top: 10px;
+				text-align: center;
+				width: 33%;
+			}
+			#gallery-1 img {
+				border: 2px solid #cfcfcf;
+			}
+			#gallery-1 .gallery-caption {
+				margin-left: 0;
+			}
+			/* see gallery_shortcode() in wp-includes/media.php */
+		</style>
+		<div id='gallery-1' class='gallery galleryid-0 gallery-columns-3 gallery-size-thumbnail'><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-1" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6MzksInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS0xLmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-1.jpg'><img width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-1-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-1-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-1-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-1-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-2" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDAsInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS0yLmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-2.jpg'><img width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-2-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-2-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-2-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-2-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-3" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDEsInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS0zLmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-3.jpg'><img width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-3-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-3-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-3-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-3-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><br style="clear: both" /><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-4" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDIsInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS00LmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-4.jpg'><img loading="lazy" width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-4-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-4-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-4-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-4-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-5" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDMsInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS01LmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-5.jpg'><img loading="lazy" width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-5-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-5-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-5-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-5-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><dl class='gallery-item'>
+			<dt class='gallery-icon landscape'>
+				<a data-elementor-open-lightbox="yes" data-elementor-lightbox-slideshow="b9b939b" data-elementor-lightbox-title="gallery-6" data-e-action-hash="#elementor-action%3Aaction%3Dlightbox%26settings%3DeyJpZCI6NDQsInVybCI6Imh0dHBzOlwvXC9hYW1pcmFpbmZyYXZlbnR1cmUuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDE5XC8wNVwvZ2FsbGVyeS02LmpwZyIsInNsaWRlc2hvdyI6ImI5YjkzOWIifQ%3D%3D" href='https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-6.jpg'><img loading="lazy" width="150" height="150" src="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-6-150x150.jpg" class="attachment-thumbnail size-thumbnail" alt="" decoding="async" srcset="https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-6-150x150.jpg 150w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-6-300x300.jpg 300w, https://aamirainfraventure.com/wp-content/uploads/2019/05/gallery-6-100x100.jpg 100w" sizes="(max-width: 150px) 100vw, 150px" /></a>
+			</dt></dl><br style="clear: both" />
+		</div>
+		</div>
+						</div>
+					</div>
+		</div>
+					</div>
+		</section>
+				<section class="elementor-section elementor-inner-section elementor-element elementor-element-e185cd0 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="e185cd0" data-element_type="section" data-e-type="section">
+						<div class="elementor-container elementor-column-gap-default">
+					<div class="elementor-column elementor-col-100 elementor-inner-column elementor-element elementor-element-e413586" data-id="e413586" data-element_type="column" data-e-type="column">
+			<div class="elementor-widget-wrap elementor-element-populated">
+						<div class="elementor-element elementor-element-2cadd3d elementor-widget elementor-widget-heading" data-id="2cadd3d" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+					<span class="elementor-heading-title elementor-size-default">Copyright © 2026 Designed by We Reach. All rights reserved.</span>				</div>
+					</div>
+		</div>
+					</div>
+		</section>
+					</div>
+		</div>
+					</div>
+		</section>
+				</div>
+					
+		</div> <!-- Ova Wrapper -->	
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/constrau/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<style id="elementor-post-7">.elementor-kit-7{--e-global-color-primary:#6EC1E4;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#61CE70;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}</style><script id="wc-no-js">
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+		
+</script>
+<link rel='stylesheet' id='widget-heading-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='swiper-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5' media='all' />
+<link rel='stylesheet' id='e-swiper-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='widget-image-gallery-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/css/widget-image-gallery.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='font-awesome-5-all-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='font-awesome-4-shim-css' href='https://aamirainfraventure.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.4.1' media='all' />
+<link rel='stylesheet' id='elementor-gf-roboto-css' href='https://fonts.googleapis.com/css?family=Roboto:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<link rel='stylesheet' id='elementor-gf-robotoslab-css' href='https://fonts.googleapis.com/css?family=Roboto+Slab:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&#038;display=swap' media='all' />
+<script id="elementor-project-script-js" src="https://aamirainfraventure.com/wp-content/plugins/ova-project/assets/js/script-elementor.js?ver=7.0.9"></script>
+<script id="wp-hooks-js" src="https://aamirainfraventure.com/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="https://aamirainfraventure.com/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="https://aamirainfraventure.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.6"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/aamirainfraventure.com\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    },
+    "cached": 1
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="https://aamirainfraventure.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.6"></script>
+<script id="ovapo-script-js-extra">
+var ajax_object = {"ajax_url":"https://aamirainfraventure.com/wp-admin/admin-ajax.php"};
+//# sourceURL=ovapo-script-js-extra
+</script>
+<script id="ovapo-script-js" src="https://aamirainfraventure.com/wp-content/plugins/ova-project/assets/js/ovapo-script.js?ver=7.0.9"></script>
+<script data-wp-strategy="defer" defer id="hostinger-reach-embed-js" src="https://cdn-reach.hostinger.com/js/embed.js"></script>
+<script id="bootstrap-js" src="https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script id="video-popup-js" src="https://aamirainfraventure.com/wp-content/themes/constrau/assets/libs/video.popup.js?ver=7.0.9"></script>
+<script id="constrau-script-js" src="https://aamirainfraventure.com/wp-content/themes/constrau/assets/js/script.js"></script>
+<script id="sourcebuster-js-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.min.js?ver=11.3.1"></script>
+<script id="wc-order-attribution-js-extra">
+var wc_order_attribution = {"params":{"lifetime":1.0e-5,"session":30,"base64":false,"ajaxurl":"https://aamirainfraventure.com/wp-admin/admin-ajax.php","prefix":"wc_order_attribution_","allowTracking":true},"fields":{"source_type":"current.typ","referrer":"current_add.rf","utm_campaign":"current.cmp","utm_source":"current.src","utm_medium":"current.mdm","utm_content":"current.cnt","utm_id":"current.id","utm_term":"current.trm","utm_source_platform":"current.plt","utm_creative_format":"current.fmt","utm_marketing_tactic":"current.tct","session_entry":"current_add.ep","session_start_time":"current_add.fd","session_pages":"session.pgs","session_count":"udata.vst","user_agent":"udata.uag"}};
+//# sourceURL=wc-order-attribution-js-extra
+</script>
+<script id="wc-order-attribution-js" src="https://aamirainfraventure.com/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.min.js?ver=11.3.1"></script>
+<script id="elementor-webpack-runtime-js" src="https://aamirainfraventure.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.4.1"></script>
+<script id="elementor-frontend-modules-js" src="https://aamirainfraventure.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.4.1"></script>
+<script id="jquery-ui-core-js" src="https://aamirainfraventure.com/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"https:\/\/aamirainfraventure.com\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/aamirainfraventure.com\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/aamirainfraventure.com\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"f146f3b555","atomicFormsSendForm":"d51f91948d"},"swiperClass":"swiper","settings":{"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description"},"post":{"id":0,"title":"Page not found &#8211; aamirainfraventure.com","excerpt":""}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="https://aamirainfraventure.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.4.1"></script>
+<script id="script-elementor-js" src="https://aamirainfraventure.com/wp-content/plugins/ova-framework/assets/js/script-elementor.js?ver=7.0.9"></script>
+<script id="swiper-js" src="https://aamirainfraventure.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5"></script>
+<script id="font-awesome-4-shim-js" src="https://aamirainfraventure.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.4.1"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://aamirainfraventure.com/wp-includes/js/wp-emoji-release.min.js?ver=7.0.9"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://aamirainfraventure.com/wp-includes/js/wp-emoji-loader.min.js
+</script>
+	</body><!-- /body -->
+</html>
+
+<!-- Page cached by LiteSpeed Cache 7.9.4 on 2026-12-14 06:42:26 -->

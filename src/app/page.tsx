@@ -1,69 +1,540 @@
+import Link from "next/link";
 import Image from "next/image";
+import {
+  ArrowRight,
+  Building2,
+  Compass,
+  HardHat,
+  Layers,
+  MapPin,
+  ShieldCheck,
+} from "lucide-react";
+import { COMPANY } from "@/data/company";
+import { SERVICES } from "@/data/services";
+import { getAllProjects } from "@/lib/content";
+import { HOME_FAQS } from "@/data/faqs";
+import { buildMetadata, faqJsonLd } from "@/data/seo";
+import { HomeHero } from "@/components/home/HomeHero";
+import { StackedServices } from "@/components/home/StackedServices";
+import { SidewaysJourney } from "@/components/home/SidewaysJourney";
+import { GiantTypeBanner } from "@/components/home/GiantTypeBanner";
+import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import {
+  AnimatedCounter,
+  BlueprintRule,
+  GsapReveal,
+  ParallaxFrame,
+} from "@/components/motion/MotionPrimitives";
+import { FaqSection } from "@/components/sections/FaqSection";
+import { SharedCTA } from "@/components/sections/SharedCTA";
+import { QuoteForm } from "@/components/forms/QuoteForm";
+import { JsonLd } from "@/components/sections/JsonLd";
 
-export default function Home() {
+export const metadata = buildMetadata({
+  title: "Aamira Infraventure | Builders in Delhi & Gurgaon NCR",
+  description:
+    "Turnkey construction company in Delhi & Gurgaon NCR. Civil engineering, hospitals, hotels, malls, SCO high streets & infra execution by Aamira Infraventure.",
+  path: "/",
+  keywords: COMPANY.keywords.slice(0, 8),
+});
+
+const FEATURED_SLUGS = [
+  "hospitals-healthcare-construction",
+  "hotels-hospitality-construction",
+  "malls-retail-construction",
+  "design-and-build",
+];
+
+const PILLARS = [
+  {
+    icon: Compass,
+    num: "01",
+    title: "End-to-End Project Execution",
+    desc: "From feasibility and statutory coordination to RCC/PEB framing, MEP services, and final handover, every phase is governed under one accountable schedule.",
+  },
+  {
+    icon: HardHat,
+    num: "02",
+    title: "Experienced Engineering Team",
+    desc: "Led by 14+ years of hands-on civil execution experience, our site engineers enforce strict bar-bending, concrete mix, and safety protocols.",
+  },
+  {
+    icon: ShieldCheck,
+    num: "03",
+    title: "Quality Built To Last",
+    desc: "Seismic Zone-IV detailing, multi-coat crystalline waterproofing, and accredited material lab testing ensure long-term structural performance.",
+  },
+];
+
+const PROCESS_STEPS = [
+  {
+    step: "01",
+    title: "Site & Feasibility Audit",
+    desc: "Soil, topography, FAR/bylaws & capex viability study.",
+  },
+  {
+    step: "02",
+    title: "Value-Engineered Design",
+    desc: "Architectural, structural & clash-free MEP alignment.",
+  },
+  {
+    step: "03",
+    title: "Locked BOQ & Schedule",
+    desc: "Transparent specs, mill-certified steel & S-curve milestones.",
+  },
+  {
+    step: "04",
+    title: "Disciplined Execution",
+    desc: "Daily QA/QC inspections, weekly reports & safety gates.",
+  },
+  {
+    step: "05",
+    title: "Commissioning & Keys",
+    desc: "Testing, snag closure, as-built dossiers & handover.",
+  },
+];
+
+export default function HomePage() {
+  const projects = getAllProjects();
+  const featuredServices = FEATURED_SLUGS.map((slug) =>
+    SERVICES.find((s) => s.slug === slug)
+  ).filter((s): s is (typeof SERVICES)[number] => Boolean(s));
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <JsonLd data={faqJsonLd(HOME_FAQS)} />
+
+      {/* 1. Hero: visible instantly, gentle image scale only */}
+      <HomeHero />
+
+      {/* 2. Stats Strip (includes relocated engineering desk & Zone-IV facts) */}
+      <section className="border-y border-[#d4af37]/30 bg-[#0b2249] py-10 text-white">
+        <div className="mx-auto max-w-7xl space-y-6 px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-2 gap-6 lg:grid-cols-4">
+            {COMPANY.stats.map((st) => (
+              <div
+                key={st.label}
+                className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-center sm:text-left"
+              >
+                <div className="font-display text-3xl font-bold text-[#e6c86b] sm:text-4xl">
+                  <AnimatedCounter value={st.value} suffix={st.suffix} />
+                </div>
+                <div className="mt-1 text-sm font-semibold text-white">
+                  {st.label}
+                </div>
+                <div className="mt-0.5 text-xs text-slate-300">{st.sub}</div>
+              </div>
+            ))}
+          </div>
+
+          <div className="flex flex-col gap-4 rounded-2xl border border-[#d4af37]/25 bg-[#061124]/60 px-6 py-4 text-xs text-slate-200 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex items-start gap-2.5 sm:items-center">
+              <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37] sm:mt-0" />
+              <span>
+                <strong className="text-[#e6c86b]">
+                  Zone-IV IS-Code Structural Rigor
+                </strong>{" "}
+                &bull; {COMPANY.legalName} — Civil construction, turnkey Design
+                &amp; Build, and infrastructure across Delhi NCR &amp; North India
+              </span>
+            </div>
+            <div className="flex items-start gap-2 text-slate-300 sm:items-center lg:shrink-0">
+              <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37] sm:mt-0" />
+              <span>703, Palm Court, Mehrauli Road, Gurugram – 122007</span>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      </section>
+
+      {/* 3. Stacked Sticky Panels (Hospitals, Hotels, Malls, Design & Build) + All 9 Services */}
+      <StackedServices
+        featuredServices={featuredServices}
+        allServices={SERVICES}
+      />
+
+      <GoldSwooshDivider dark />
+
+      {/* 4. Sideways Journey: 5 Process Steps (Horizontal pinned on desktop, vertical timeline on mobile) */}
+      <SidewaysJourney steps={PROCESS_STEPS} />
+
+      {/* 5. Giant Type: "Building today, shaping tomorrow" with Gold Swoosh */}
+      <GiantTypeBanner />
+
+      {/* 6a. Projects Portfolio */}
+      <section className="bg-[#f8f7f3] py-24 text-[#0f172a]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div className="max-w-2xl space-y-3">
+              <p className="text-sm font-semibold text-[#9a6e04]">
+                Proven Execution Track Record
+              </p>
+              <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl lg:text-5xl">
+                Projects That Define Our Engineering Work
+              </h2>
+            </div>
+            <Link
+              href="/projects"
+              className="inline-flex items-center gap-2 self-start rounded-full bg-[#0b2249] px-6 py-3 text-xs font-bold tracking-wide text-white transition-colors hover:bg-[#163870] md:self-auto"
+            >
+              View All Projects{" "}
+              <ArrowRight className="h-4 w-4 text-[#d4af37]" />
+            </Link>
+          </div>
+
+          <GsapReveal
+            stagger={0.08}
+            className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            {projects.map((proj, idx) => (
+              <Link
+                key={proj.slug}
+                href={`/projects/${proj.slug}`}
+                className={`group flex flex-col overflow-hidden rounded-3xl border border-[#e2dfd7] bg-white shadow-sm transition-all hover:-translate-y-1 hover:border-[#d4af37] hover:shadow-xl ${
+                  idx === 0 ? "md:col-span-2 lg:col-span-2" : ""
+                }`}
+              >
+                <div
+                  className={`relative w-full overflow-hidden ${
+                    idx === 0 ? "h-72" : "h-56"
+                  }`}
+                >
+                  <Image
+                    src={proj.image}
+                    alt={
+                      proj.isIllustrative
+                        ? `Illustrative visual for ${proj.title}`
+                        : `${proj.title} — ${proj.location}`
+                    }
+                    fill
+                    loading="lazy"
+                    sizes={
+                      idx === 0
+                        ? "(max-width: 768px) 100vw, (max-width: 1024px) 100vw, 66vw"
+                        : "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    }
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 card-scrim" />
+                  {proj.isIllustrative && (
+                    <span className="absolute right-3 top-3 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
+                      Illustrative image
+                    </span>
+                  )}
+                  <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-white">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-[#061124]/80 px-3 py-1 text-xs text-[#e6c86b]">
+                      <MapPin className="h-3 w-3" /> {proj.location}
+                    </span>
+                    <span className="rounded-full bg-[#d4af37] px-2.5 py-0.5 text-[11px] font-bold text-[#061124]">
+                      {proj.status}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="flex flex-1 flex-col justify-between space-y-3 p-6">
+                  <div>
+                    <span className="text-xs font-semibold text-[#9a6e04]">
+                      {proj.category}
+                    </span>
+                    <h3 className="mt-1 font-display text-xl font-semibold text-[#0b2249] transition-colors group-hover:text-[#9a6e04]">
+                      {proj.title}
+                    </h3>
+                    <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-600">
+                      {proj.summary}
+                    </p>
+                  </div>
+                  <div className="inline-flex items-center gap-1.5 text-xs font-bold tracking-wide text-[#0b2249]">
+                    Read Case Study{" "}
+                    <ArrowRight className="h-3.5 w-3.5 text-[#9a6e04]" />
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </GsapReveal>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <GoldSwooshDivider />
+
+      {/* 6b. Who We Are + Founder Spotlight + Service Corridors */}
+      <section className="bg-blueprint-light py-24 text-[#0f172a]">
+        <div className="mx-auto max-w-7xl space-y-20 px-4 sm:px-6 lg:px-8">
+          {/* Who We Are + 3 Pillars */}
+          <div className="grid items-center gap-12 lg:grid-cols-12">
+            <GsapReveal className="space-y-6 lg:col-span-6">
+              <div className="inline-flex items-center gap-2 text-sm font-semibold text-[#9a6e04]">
+                <Layers className="h-4 w-4" />
+                Who We Are &bull; Aamira Infraventure
+              </div>
+              <h2 className="font-display text-3xl font-semibold leading-tight text-[#0b2249] sm:text-4xl lg:text-5xl">
+                A New Perspective on Construction &amp; Development
+              </h2>
+              <BlueprintRule />
+              <p className="text-base leading-relaxed text-slate-700 sm:text-lg">
+                {COMPANY.about.intro}
+              </p>
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                {COMPANY.about.extendedIntro}
+              </p>
+              <blockquote className="rounded-2xl border-l-4 border-[#d4af37] bg-white p-5 shadow-sm">
+                <p className="font-display text-lg font-medium text-[#0b2249]">
+                  &ldquo;{COMPANY.philosophy}&rdquo;
+                </p>
+              </blockquote>
+              <div className="flex flex-wrap gap-4 pt-2">
+                <Link
+                  href="/about-us"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#0b2249] px-6 py-3.5 text-xs font-bold tracking-wide text-white transition-colors hover:bg-[#163870]"
+                >
+                  About Aamira <ArrowRight className="h-4 w-4 text-[#d4af37]" />
+                </Link>
+                <Link
+                  href="/leadership"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#0b2249]/25 bg-white px-6 py-3.5 text-xs font-bold tracking-wide text-[#0b2249] hover:border-[#9a6e04]"
+                >
+                  Meet Leadership
+                </Link>
+              </div>
+            </GsapReveal>
+
+            <div className="space-y-6 lg:col-span-6">
+              <div className="relative">
+                <ParallaxFrame className="relative h-72 w-full rounded-3xl shadow-xl sm:h-80">
+                  <Image
+                    src="/images/services/design-and-build.jpg"
+                    alt="Architectural render illustrating turnkey commercial building design and construction"
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 50vw"
+                    className="object-cover"
+                  />
+                </ParallaxFrame>
+                <span className="absolute bottom-4 right-4 rounded-full border border-white/20 bg-[#061124]/80 px-3 py-1 text-[11px] font-medium text-slate-200">
+                  Illustrative image
+                </span>
+              </div>
+
+              <GsapReveal stagger={0.1} className="grid gap-4 sm:grid-cols-3">
+                {PILLARS.map((p) => {
+                  const Icon = p.icon;
+                  return (
+                    <div
+                      key={p.num}
+                      className="rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm transition-all hover:-translate-y-1 hover:border-[#d4af37]"
+                    >
+                      <div className="flex items-center justify-between">
+                        <Icon className="h-5 w-5 text-[#9a6e04]" />
+                        <span className="text-xs font-semibold text-slate-400">
+                          {p.num}
+                        </span>
+                      </div>
+                      <h3 className="mt-3 text-sm font-bold text-[#0b2249]">
+                        {p.title}
+                      </h3>
+                      <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                        {p.desc}
+                      </p>
+                    </div>
+                  );
+                })}
+              </GsapReveal>
+            </div>
+          </div>
+
+          {/* Founder Leadership Card */}
+          <div className="overflow-hidden rounded-3xl border border-[#d4af37]/30 bg-[#0b2249] text-white shadow-2xl">
+            <div className="grid items-center lg:grid-cols-12">
+              <div className="relative h-80 min-h-[340px] lg:col-span-4 lg:h-full">
+                <Image
+                  src={COMPANY.leadership.image}
+                  alt="Mr. Manish Rai, Founder & Director of Aamira Infraventure"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 33vw"
+                  className="object-cover object-top"
+                />
+              </div>
+              <div className="space-y-5 p-8 sm:p-12 lg:col-span-8">
+                <p className="text-sm font-medium text-[#d4af37]">
+                  Driven By Vision &bull; Guided By 14+ Years Experience
+                </p>
+                <h2 className="font-display text-3xl font-semibold text-white sm:text-4xl">
+                  {COMPANY.leadership.name} — {COMPANY.leadership.role}
+                </h2>
+                <p className="text-sm leading-relaxed text-slate-200 sm:text-base">
+                  {COMPANY.leadership.summary}
+                </p>
+                <p className="border-l-2 border-[#d4af37] pl-4 font-display text-lg text-[#e6c86b]">
+                  &ldquo;{COMPANY.leadership.visionStatement}&rdquo;
+                </p>
+                <Link
+                  href="/leadership"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/50 px-6 py-3 text-xs font-bold tracking-wide text-[#e6c86b] transition-colors hover:bg-[#d4af37] hover:text-[#061124]"
+                >
+                  Read Leadership Profile <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+
+          {/* Service Corridors */}
+          <div className="grid items-start gap-10 lg:grid-cols-12">
+            <div className="space-y-4 lg:col-span-5">
+              <p className="text-sm font-semibold text-[#9a6e04]">
+                Hyperlocal NCR Presence
+              </p>
+              <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
+                Built For Delhi &amp; Gurgaon&apos;s Highest-Growth Corridors
+              </h2>
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                As a Gurugram-headquartered{" "}
+                <Link href="/delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  turnkey construction company in Delhi NCR
+                </Link>
+                , we understand local DTCP/HSVP/MCD approvals, Zone-IV seismic
+                engineering, GRAP compliance, and commercial yield drivers. From{" "}
+                <Link href="/our-services/commercial-high-streets" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  SCO plot construction
+                </Link>{" "}
+                along Dwarka Expressway and Golf Course Extension Road to{" "}
+                <Link href="/our-services/hospitals-healthcare-construction" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  NABH-ready healthcare campuses
+                </Link>
+                , hospitality structures, and{" "}
+                <Link href="/projects/warehouse-fm2-flooring-polish-work" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  FM2 superflat industrial warehouse flooring
+                </Link>{" "}
+                in IMT Manesar, our team aligns design, BOQ cost engineering, and
+                on-site civil supervision under one roof. Review our{" "}
+                <Link href="/insights/turnkey-construction-guide-gurgaon-delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  turnkey Design &amp; Build guide
+                </Link>{" "}
+                for pre-excavation checklists.
+              </p>
+              <Link
+                href="/delhi-ncr"
+                className="inline-flex items-center gap-2 rounded-full bg-[#0b2249] px-6 py-3 text-xs font-bold tracking-wide text-white hover:bg-[#163870]"
+              >
+                Explore Delhi &amp; Gurgaon Coverage{" "}
+                <ArrowRight className="h-4 w-4 text-[#d4af37]" />
+              </Link>
+            </div>
+
+            <GsapReveal
+              stagger={0.08}
+              className="grid gap-4 sm:grid-cols-2 lg:col-span-7"
+            >
+              {COMPANY.ncrCorridors.map((c) => (
+                <div
+                  key={c.name}
+                  className="rounded-2xl border border-[#e2dfd7] bg-white p-6 shadow-sm"
+                >
+                  <div className="flex items-center gap-2 text-[#9a6e04]">
+                    <Building2 className="h-4 w-4" />
+                    <span className="text-xs font-semibold">Active Corridor</span>
+                  </div>
+                  <h3 className="mt-2 font-display text-lg font-semibold text-[#0b2249]">
+                    {c.name}
+                  </h3>
+                  <p className="mt-1 text-xs font-medium text-slate-700">
+                    {c.zones}
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                    {c.focus}
+                  </p>
+                </div>
+              ))}
+            </GsapReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 6c. Engineering Capabilities & Regional Depth (SEO Editorial Matrix) */}
+      <section className="border-t border-[#e2dfd7] bg-white py-20 text-[#0f172a]">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl space-y-3">
+            <p className="text-sm font-semibold text-[#9a6e04]">
+              Technical Scope Across Gurgaon, Delhi NCR &amp; North India
+            </p>
+            <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
+              Single-Window Civil Engineering, Design &amp; Build, and Asset Delivery
+            </h2>
+            <BlueprintRule />
+          </div>
+
+          <GsapReveal stagger={0.08} className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-2.5">
+              <h3 className="font-display text-lg font-semibold text-[#0b2249]">
+                Turnkey Commercial &amp; High-Street Builders
+              </h3>
+              <p className="text-sm leading-relaxed text-slate-600">
+                Acting as a dedicated design and build construction firm in Gurugram, we deliver commercial high street retail plazas, SCO plot construction in Gurgaon, shopping mall structures, and mixed-use residential high streets across Dwarka Expressway, Golf Course Extension Road, and Sohna Road.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-2.5">
+              <h3 className="font-display text-lg font-semibold text-[#0b2249]">
+                Healthcare, Hospitality &amp; Campus Specialists
+              </h3>
+              <p className="text-sm leading-relaxed text-slate-600">
+                From NABH-compliant multi-specialty hospital construction in Delhi NCR and North India to luxury hotel construction contractors in Gurgaon and school or university campus construction, every slab, MEP shaft, and acoustic partition is coordinated prior to pour.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-2.5">
+              <h3 className="font-display text-lg font-semibold text-[#0b2249]">
+                PMC, Retrofitting &amp; Industrial Infrastructure
+              </h3>
+              <p className="text-sm leading-relaxed text-slate-600">
+                We provide construction project management consultancy in Delhi NCR, NDT structural retrofitting and commercial building expansion in Gurgaon, TR34 industrial warehouse FM2 superflat flooring in IMT Manesar, prefabricated industrial buildings, and Ductile Iron (DI) water pipeline laying.
+              </p>
+            </div>
+          </GsapReveal>
+        </div>
+      </section>
+
+      {/* 6d. Construction & Development FAQs */}
+      <FaqSection
+        title="Construction & Development FAQs"
+        subtitle="Key answers for landowners, corporate promoters, and institutional clients across Delhi NCR."
+        faqs={HOME_FAQS}
+        theme="light"
+      />
+
+      {/* 6d. Quick Project Request Section */}
+      <section
+        id="quote-section"
+        className="scroll-mt-28 border-t border-[#e2dfd7] bg-white py-24"
+      >
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="grid items-start gap-12 lg:grid-cols-12">
+            <div className="space-y-5 lg:col-span-5">
+              <p className="text-sm font-semibold text-[#9a6e04]">
+                Request A Quote
+              </p>
+              <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
+                Let&apos;s Discuss Your Next Construction Project
+              </h2>
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                Planning a commercial high street, hospital, hotel, school
+                campus, warehouse floor, or turnkey building in Gurgaon or Delhi
+                NCR? Share your project scope for a structured technical review.
+              </p>
+              <div className="space-y-2 rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-5 text-sm text-slate-700">
+                <div className="font-bold text-[#0b2249]">
+                  Gurugram Corporate Desk
+                </div>
+                <div>{COMPANY.corporateOffice.full}</div>
+                <div className="text-xs font-semibold text-[#9a6e04]">
+                  {COMPANY.phoneDisplay} &bull; {COMPANY.emailPrimary}
+                </div>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 shadow-sm sm:p-8 lg:col-span-7">
+              <QuoteForm />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 6e. Shared Strategic CTA */}
+      <SharedCTA />
+    </>
   );
 }

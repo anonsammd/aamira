@@ -1,0 +1,87 @@
+import Link from "next/link";
+import { ArrowRight, BookOpen, Clock } from "lucide-react";
+import { getAllInsights } from "@/lib/content";
+import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
+import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
+import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { SharedCTA } from "@/components/sections/SharedCTA";
+import { JsonLd } from "@/components/sections/JsonLd";
+
+export const metadata = buildMetadata({
+  title: "Construction & Infra Insights NCR | Aamira Infraventure",
+  description:
+    "Engineering guides for Delhi & Gurgaon builders: turnkey Design & Build checklists, TR34 FM2 warehouse flooring & NABH hospital construction standards.",
+  path: "/insights",
+  keywords: [
+    "turnkey construction Delhi NCR guide",
+    "FM2 warehouse flooring Gurgaon",
+    "NABH hospital construction checklist India",
+  ],
+});
+
+export default function InsightsPage() {
+  const insights = getAllInsights();
+  return (
+    <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Insights", path: "/insights" },
+        ])}
+      />
+
+      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-4">
+          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+            <BookOpen className="h-4 w-4" /> Engineering Knowledge Hub
+          </div>
+          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">
+            Construction &amp; Infrastructure Insights for Delhi NCR
+          </h1>
+          <BlueprintRule className="max-w-xl" />
+          <p className="max-w-2xl text-base text-slate-300">
+            Practical engineering notes, technical checklists, and market feasibility guidance for landowners, healthcare promoters, and logistics developers.
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <GsapReveal stagger={0.08} className="grid gap-8 md:grid-cols-3">
+            {insights.map((art) => (
+              <Link
+                key={art.slug}
+                href={`/insights/${art.slug}`}
+                className="group flex flex-col justify-between rounded-3xl border border-[#e2dfd7] bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-[#d4af37] hover:shadow-xl"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between text-xs text-[#9a6e04]">
+                    <span>{art.category}</span>
+                    <span className="inline-flex items-center gap-1 text-slate-500">
+                      <Clock className="h-3.5 w-3.5" /> {art.readTime}
+                    </span>
+                  </div>
+                  <h2 className="font-display text-xl font-semibold text-[#0b2249] group-hover:text-[#9a6e04]">
+                    {art.title}
+                  </h2>
+                  <p className="text-sm leading-relaxed text-slate-600">
+                    {art.excerpt}
+                  </p>
+                </div>
+
+                <div className="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-[#0b2249]">
+                  <span>Read Guide</span>
+                  <ArrowRight className="h-4 w-4 text-[#9a6e04]" />
+                </div>
+              </Link>
+            ))}
+          </GsapReveal>
+        </div>
+      </section>
+
+      <GoldSwooshDivider />
+
+      <SharedCTA />
+    </>
+  );
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://m3mindia.com/assets/css/frontend/pages/404.css" />
+    <style>
+        .banner {
+            height: 100vh;
+            background: url("https://d2dy9w7mmecm6m.cloudfront.net/assets/images/pages/contact-us/404-banner.jpg") no-repeat center center/cover;
+        }
+        @media (max-width: 767px) {
+            .banner {
+                background: url("https://d2dy9w7mmecm6m.cloudfront.net/assets/images/pages/contact-us/404-banner.jpg") no-repeat center center/cover;
+            }
+        }
+    </style>
+
+    <!-- Google Tag Manager -->
+    <script async>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-M58RXFQL');</script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-242BJXPZQN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-242BJXPZQN');
+    </script>
+    <!-- End Google Tag Manager -->
+
+</head>
+<body>
+    <!-- Banner Section Start -->
+    <section class="banner parallax-banner">
+        <div class="container banner-content">
+            <div class="row">
+                <div class="col-lg-12 d-flex flex-column align-items-center justify-content-center">
+                    <div class="banner-subHeading">404</div>
+                    <div class="message">Oops! This page is still under construction.
+                    </div>
+                    <div class="message">Just like our premium projects,<br> this page needs a little more time.<br> Let us guide you back home.
+                    </div>
+                    <a href="/" class="home-button">Back to Homepage</a>
+                </div>
+            </div>
+        </div>
+    </section>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a69b3a678d5f9610',t:'MTc5NzIzMDU0Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a69b3a678d5f9610',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"f3068fbd1b624fb592ecd97a6025ce06","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

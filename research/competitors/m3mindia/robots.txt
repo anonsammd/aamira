@@ -1,0 +1,24 @@
+User-agent: *
+
+Disallow: /app/
+Disallow: /bootstrap/
+Disallow: /config/
+Disallow: /database/
+Disallow: /resources/
+Disallow: /routes/
+Disallow: /vendor/
+
+
+Disallow: /get-fetch-Configration-images
+Disallow: /get-pricerange-by-city
+Disallow: /filter-jobs
+Disallow: /career-job-apply
+Disallow: /frontend/Porject/EnqueryForm
+Disallow: /frontend/Porject/GetCallBack
+Disallow: /Project-Link-In-SideBar-InHeader/:projectId
+Disallow: /get-locations-by-projectname
+Disallow: /index.php/get-fetch-Configration-images
+Disallow: /lp/*
+
+
+Sitemap: https://m3mindia.com/sitemap.xml

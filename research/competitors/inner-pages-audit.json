@@ -1,0 +1,266 @@
+﻿{
+  "total_urls": 46,
+  "concurrency": 6,
+  "total_time_ms": 22576,
+  "avg_time_ms": 490.7826086956522,
+  "results": [
+    {
+      "url": "https://www.lntrealty.com/residential-projects/",
+      "title": "Error 404 | Page not found",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 4892,
+      "worker": 0
+    },
+    {
+      "url": "https://www.lntrealty.com/commercial-projects/",
+      "title": "Error 404 | Page not found",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 4846,
+      "worker": 1
+    },
+    {
+      "url": "https://www.lntrealty.com/about-us/",
+      "title": "About L&T Realty",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 19511,
+      "worker": 2
+    },
+    {
+      "url": "https://www.larsentoubro.com/corporate/about-lt-group/",
+      "title": "Overview | L&T Corporate",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 4900,
+      "worker": 3
+    },
+    {
+      "url": "https://www.sobha.com/city/flats-in-delhi-ncr/",
+      "title": "Flats in Delhi, Luxury Apartments & Villas for Sale in Delhi, NCR | SOBHA Limited",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 7366,
+      "worker": 4
+    },
+    {
+      "url": "https://www.sobha.com/delhi-ncr/sobha-altus-sector-106-gurgaon/",
+      "title": "SOBHA Altus: Ultra-luxe Abodes in Sector 106, Gurugram",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 7141,
+      "worker": 5
+    },
+    {
+      "url": "https://www.sobha.com/contracting/",
+      "title": "Contracting - SOBHA Limited",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 8008,
+      "worker": 6
+    },
+    {
+      "url": "https://m3mindia.com/residential-projects/gurugram",
+      "title": "M3M Flats for Sale in Gurgaon | 2, 3 & 4 BHK Homes",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 6528,
+      "worker": 7
+    },
+    {
+      "url": "https://m3mindia.com/commercial-projects/gurugram",
+      "title": "Commercial Property for Sale in Gurgaon | M3M India",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 7203,
+      "worker": 8
+    },
+    {
+      "url": "https://www.blkashyap.com/projects/",
+      "title": "Page not found – blkashyap",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 6247,
+      "worker": 9
+    },
+    {
+      "url": "https://www.blkashyap.com/about-us/",
+      "title": "About-us – blkashyap",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 6285,
+      "worker": 10
+    },
+    {
+      "url": "https://www.blkashyap.com/expertise/",
+      "title": "Page not found – blkashyap",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 7504,
+      "worker": 11
+    },
+    {
+      "url": "https://raheja.com/projects/",
+      "title": "Raheja Developers - Top Real Estate Builders in Gurgaon",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 10436,
+      "worker": 12
+    },
+    {
+      "url": "https://www.dlf.in/homes/",
+      "title": "Luxury Flats in Gurgaon & Luxury Apartments in Delhi | DLF",
+      "eval": "SyntaxError: Unexpected end of input",
+      "time_ms": 9612,
+      "worker": 13
+    },
+    {
+      "url": "JSON.parse(s.textContent);}catch(e){return",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 39
+    },
+    {
+      "url": "s.textContent.slice(0,200);}});",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 28
+    },
+    {
+      "url": "var",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 29
+    },
+    {
+      "url": "metas={};",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 30
+    },
+    {
+      "url": "qa('meta').forEach(function(m){var",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 54
+    },
+    {
+      "url": "k=m.getAttribute('name')||m.getAttribute('property');",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 44
+    },
+    {
+      "url": "if(k)",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 39
+    },
+    {
+      "url": "metas[k]=m.getAttribute('content');});",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 43
+    },
+    {
+      "url": "return",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 47
+    },
+    {
+      "url": "{",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 43
+    },
+    {
+      "url": "url:",
+      "error": "Network error: Network error: Forbidden URL scheme 'url' - only http, https, and file are allowed",
+      "time_ms": 44
+    },
+    {
+      "url": "location.href,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 27
+    },
+    {
+      "url": "title:",
+      "error": "Network error: Network error: Forbidden URL scheme 'title' - only http, https, and file are allowed",
+      "time_ms": 26
+    },
+    {
+      "url": "document.title,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 28
+    },
+    {
+      "url": "h1:",
+      "error": "Network error: Network error: Forbidden URL scheme 'h1' - only http, https, and file are allowed",
+      "time_ms": 28
+    },
+    {
+      "url": "qa('h1').map(function(e){return",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 32
+    },
+    {
+      "url": "e.textContent.trim();}),",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 29
+    },
+    {
+      "url": "h2:",
+      "error": "Network error: Network error: Forbidden URL scheme 'h2' - only http, https, and file are allowed",
+      "time_ms": 28
+    },
+    {
+      "url": "qa('h2').map(function(e){return",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 29
+    },
+    {
+      "url": "e.textContent.trim();}).slice(0,15),",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 27
+    },
+    {
+      "url": "canonical:",
+      "error": "Network error: Network error: Forbidden URL scheme 'canonical' - only http, https, and file are allowed",
+      "time_ms": 26
+    },
+    {
+      "url": "(document.querySelector('link[rel=canonical]')||{}).href||null,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 23
+    },
+    {
+      "url": "description:",
+      "error": "Network error: Network error: Forbidden URL scheme 'description' - only http, https, and file are allowed",
+      "time_ms": 25
+    },
+    {
+      "url": "metas.description||null,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 25
+    },
+    {
+      "url": "jsonLd:",
+      "error": "Network error: Network error: Forbidden URL scheme 'jsonld' - only http, https, and file are allowed",
+      "time_ms": 29
+    },
+    {
+      "url": "jld,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 31
+    },
+    {
+      "url": "forms:",
+      "error": "Network error: Network error: Forbidden URL scheme 'forms' - only http, https, and file are allowed",
+      "time_ms": 34
+    },
+    {
+      "url": "qa('form').length,",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 33
+    },
+    {
+      "url": "wordCount:",
+      "error": "Network error: Network error: Forbidden URL scheme 'wordcount' - only http, https, and file are allowed",
+      "time_ms": 37
+    },
+    {
+      "url": "(document.body.innerText||'').trim().split(/\\s+/).length",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 43
+    },
+    {
+      "url": "};",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 42
+    },
+    {
+      "url": "})()",
+      "error": "Invalid URL: relative URL without a base",
+      "time_ms": 48
+    }
+  ]
+}

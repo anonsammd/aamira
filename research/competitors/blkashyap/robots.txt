@@ -1,0 +1,9 @@
+
+User-agent: Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot
+Allow: /
+Disallow:/wp-admin
+
+User-agent: *
+Allow: /
+Disallow:/wp-admin
+

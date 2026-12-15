@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<base href="https://www.dlf.in/"/>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+<title>404 - Page Not Found | DLF India</title>
+<meta name="description" content="At DLF, we take pride in our uncompromising integrity in customer engagement and quality assurance, and throughout our 72 years legacy we have made it our core mission to provide real-estate development, management, and investment services of the highest calibre." />
+<meta name="keywords" content="About DLF, DLF company, DLF real estate, DLF properties, About DLF Company, DLF Founder " />
+<meta name="image" content="https://www.dlf.in/images/Founder.jpg">
+<!-- Schema.org for Google -->
+<meta itemprop="name" content="About Founder DLF | Life at DLF - DLF India">
+<meta itemprop="description" content="At DLF, we take pride in our uncompromising integrity in customer engagement and quality assurance, and throughout our 72 years legacy we have made it our core mission to provide real-estate development, management, and investment services of the highest calibre.">
+<meta itemprop="image" content="https://www.dlf.in/images/Founder.jpg">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About Founder DLF | Life at DLF - DLF India">
+<meta name="twitter:description" content="At DLF, we take pride in our uncompromising integrity in customer engagement and quality assurance, and throughout our 72 years legacy we have made it our core mission to provide real-estate development, management, and investment services of the highest calibre.">
+<!-- Open Graph general (Facebook, Pinterest & Google+) -->
+<meta name="og:title" content="About Founder DLF | Life at DLF - DLF India">
+<meta name="og:description" content="At DLF, we take pride in our uncompromising integrity in customer engagement and quality assurance, and throughout our 72 years legacy we have made it our core mission to provide real-estate development, management, and investment services of the highest calibre.">
+<meta name="og:type" content="website">	
+<meta name="generator" content="DLF India" />
+<meta name="audience" content="all">
+<meta name="revisit-after" content="4 days">
+<meta name="content-Language" content="English">
+<meta name="distribution" content="global">
+<meta name="robots" content="noindex, follow">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="format-detection" content="telephone=no">
+	<meta name="google-site-verification" content="fKvGZdWPbzPLN4G7H0u0wLBxOvuKT5qYLs-YUl6pnnw" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" type="text/css" href="css/responsive.css">
+    <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css">
+    <link rel="stylesheet" type="text/css" href="css/slick.min.css">
+    <link rel="stylesheet" type="text/css" href="css/slick-theme.css">
+    <link rel="stylesheet" type="text/css" href="css/hover.css">
+    <link rel="stylesheet" type="text/css" href="css/animate.css">
+    <link rel="stylesheet" type="text/css" href="css/webslidemenu.css">
+    <link rel="stylesheet" type="text/css" href="css/demo.css">
+    <link rel="stylesheet" type="text/css" href="css/jquery.fancybox.min.css">
+    <!-- <link rel="stylesheet" type="text/css" href="css/fade-down.css"> -->
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <!-- Le HTML5 shim, for IE6-8 support of HTML5 elements -->
+    <!--[if lt IE 9]>
+    <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+</head>
+
+<body class="inner_menu">
+
+    <section class="lisitng-wrapper top130 pad120 error-404" >
+      
+		
+			<div class="container text-center">
+				<h1 class="headingtag error-msg-404">Oops! The page can’t be found.</h1>
+				<p>It looks like nothing was found at this location.</p>
+			</div>
+		
+
+        
+    </section>
+    <!-- video_banner -->
+    
+    
+   
+
+   
+	
+	
+
+
+<script>
+
+    
+    
+    
+
+
+
+</script>
+</body>
+</html>

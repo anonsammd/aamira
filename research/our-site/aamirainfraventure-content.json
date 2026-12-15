@@ -1,0 +1,241 @@
+{
+  "company": {
+    "legalName": "Aamira Infraventure Private Limited",
+    "brandName": "Aamira Infraventure",
+    "cin": "U42909HR2026PTC140790",
+    "incorporationDate": "2026-01-20",
+    "roc": "RoC-Delhi",
+    "domain": "https://aamirainfraventure.com",
+    "tagline": "Think Beyond. Develop Better. Create Lasting Value.",
+    "footerSummary": "Building dependable spaces and infrastructure through quality construction, disciplined execution, and a commitment to lasting value.",
+    "offices": {
+      "corporate": "7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007, India",
+      "registered": "House No. 27, Street No. 4, Ashoka Vihar Phase 3, Sadar Bazar, Gurugram, Haryana – 122001, India"
+    },
+    "contact": {
+      "phone": "+91 75038-15376",
+      "phoneRaw": "+917503815376",
+      "emails": ["info@aamirainfra.com", "manishrai@aamirainfra.com"],
+      "hours": "Mon - Sat: 11:00 AM - 8:00 PM"
+    },
+    "social": {
+      "note": "Current website has placeholder '#' links for Twitter, Pinterest, Facebook, Instagram — real official social handles should be connected or created."
+    }
+  },
+  "leadership": [
+    {
+      "name": "Mr. Manish Rai",
+      "role": "Founder & Director",
+      "experienceYears": "14+",
+      "focusAreas": [
+        "Civil Construction",
+        "Infrastructure Development",
+        "Project Execution"
+      ],
+      "bio": "Mr. Manish Rai brings over 14 years of industry experience across civil construction, infrastructure development, and project execution. As Founder & Director of Aamira Infraventure Pvt. Ltd., he combines technical expertise, entrepreneurial vision, project management capabilities, and extensive on-ground construction experience to guide the company's growth and project delivery.",
+      "handsOnApproach": "Mr. Rai's experience covers the complete project lifecycle—from planning and site development to structural works, infrastructure, specialised flooring, finishing, and final handover.",
+      "roleAtAamira": "Actively involved in business strategy, project planning, client relationships, execution oversight, quality management, and overall development direction.",
+      "statement": "Vision Without Execution Is Only an Idea. Execution Without Vision Is Only Activity. We Bring Both Together."
+    },
+    {
+      "name": "Amrita Kumari",
+      "role": "Director",
+      "source": "Public MCA/RoC corporate registry"
+    }
+  ],
+  "heroSlides": [
+    {
+      "headline": "BUILDING WITH PURPOSE. DELIVERING WITH PRECISION.",
+      "subheadline": "Aamira Infraventures brings ideas to life through thoughtful planning, quality construction, and disciplined project execution.",
+      "ctas": [
+        { "label": "VIEW PROJECTS", "href": "/projects" },
+        { "label": "GET IN TOUCH", "href": "/contact-us" }
+      ]
+    },
+    {
+      "headline": "FROM VISION TO REALITY.",
+      "subheadline": "Every project is approached with attention to detail, responsible execution, and a commitment to creating lasting value.",
+      "ctas": [
+        { "label": "OUR SERVICES", "href": "/our-services" },
+        { "label": "ABOUT US", "href": "/about-us" }
+      ]
+    },
+    {
+      "headline": "BUILDING TODAY. SHAPING TOMORROW.",
+      "subheadline": "We create spaces and infrastructure designed to serve people, businesses, and communities for years to come.",
+      "ctas": [
+        { "label": "VIEW PROJECTS", "href": "/projects" },
+        { "label": "CONTACT US", "href": "/contact-us" }
+      ]
+    }
+  ],
+  "pillars": [
+    {
+      "title": "END-TO-END PROJECT EXECUTION",
+      "description": "From planning and coordination to construction and final delivery, we manage every stage with a focus on efficiency, quality, and timely execution."
+    },
+    {
+      "title": "EXPERIENCED PROJECT TEAM",
+      "description": "Our team combines technical expertise, practical experience, and disciplined on-site execution to deliver projects with consistency and precision."
+    },
+    {
+      "title": "QUALITY BUILT TO LAST",
+      "description": "We focus on durable construction, reliable standards, and attention to detail to create spaces and infrastructure designed for long-term performance."
+    }
+  ],
+  "about": {
+    "intro": "Aamira Infraventure Pvt. Ltd. is a progressive construction and development company focused on identifying opportunities, creating strategic solutions, and delivering high-quality projects with a strong emphasis on functionality, innovation, execution, and long-term value.",
+    "extendedIntro": "With expertise spanning civil construction, infrastructure, real estate, commercial development, hospitality, and project management, we bring together strategic thinking, technical knowledge, design coordination, and professional execution to transform ideas into sustainable assets.",
+    "vision": "To Build What Tomorrow Needs. Aamira Infraventure aims to become a trusted and progressive name in construction, infrastructure, real estate, and development by creating projects that are innovative, responsible, commercially relevant, and built for long-term value.",
+    "mission": "To Create With Purpose. Deliver With Excellence. Aamira Infraventure is committed to creating meaningful developments through strategic planning, innovative thinking, professional execution, and strong project management, with a consistent focus on quality, efficiency, functionality, and long-term value.",
+    "values": "At Aamira Infraventure, our values are rooted in integrity, excellence, innovation, responsibility, collaboration, and long-term thinking, guiding the way we approach every project, partnership, and business decision.",
+    "sustainability": "Aamira Infraventure believes that responsible development must balance growth with efficient resource utilisation, thoughtful planning, and long-term environmental considerations. We continue to explore energy-conscious planning, smart infrastructure, efficient construction practices, and future-ready solutions.",
+    "future": "We don't just see what exists. We see what can exist.",
+    "highlights": [
+      "12+ Years Industry Experience (14+ years leadership experience)",
+      "Multi Sector Project Expertise",
+      "End-to-End Project Execution",
+      "Quality-Led Delivery Approach"
+    ]
+  },
+  "services": [
+    {
+      "slug": "design-and-build",
+      "title": "Design & Build",
+      "description": "We provide integrated design and construction solutions that bring planning, coordination, and execution into one streamlined process. From early concepts and technical planning to construction and final handover, our team focuses on quality, efficiency, functionality, and dependable overall project delivery."
+    },
+    {
+      "slug": "construction-consultancy",
+      "title": "Construction Consultancy",
+      "description": "Our construction consultancy services support clients through every key stage of a project. We provide practical guidance in planning, technical coordination, cost management, execution strategy, quality control, and site operations to keep projects efficient, coordinated, and aligned with defined objectives."
+    },
+    {
+      "slug": "renovation-and-expansion",
+      "title": "Renovation & Expansion",
+      "description": "We undertake renovation, refurbishment, and expansion projects for existing buildings and facilities. Our approach improves functionality, extends usable space, upgrades infrastructure, and enhances total performance while maintaining structural integrity, quality workmanship, and efficient project execution."
+    },
+    {
+      "slug": "hospitals",
+      "title": "Hospitals & Healthcare Infrastructure",
+      "description": "We provide construction and development solutions for healthcare facilities with a strong focus on functionality, safety, quality, and operational efficiency. Our approach combines technical expertise, careful planning, and disciplined execution to create reliable healthcare environments designed to support modern medical requirements and long-term performance."
+    },
+    {
+      "slug": "hotels",
+      "title": "Hotels & Hospitality",
+      "description": "We deliver hospitality construction solutions focused on creating well-planned, efficient, and experience-driven spaces. From structural development to finishing and execution, our approach ensures quality workmanship, attention to detail, and seamless project delivery aligned with the operational needs of modern hospitality destinations."
+    },
+    {
+      "slug": "malls",
+      "title": "Malls & Retail Destinations",
+      "description": "We undertake commercial development solutions for retail destinations with a focus on functionality, customer experience, structural reliability, and efficient execution. Our expertise supports the creation of well-planned retail environments that combine quality construction, modern infrastructure, and long-term commercial value."
+    },
+    {
+      "slug": "commercial-high-streets",
+      "title": "Commercial High Streets",
+      "description": "We develop commercial high street spaces designed to support businesses, brands, and customer engagement. Through strategic planning, quality construction practices, and efficient execution, we create vibrant commercial environments that deliver functionality, accessibility, and long-term value for stakeholders."
+    },
+    {
+      "slug": "residential-high-streets",
+      "title": "Residential High Streets",
+      "description": "We create thoughtfully planned residential high street developments that combine convenience, accessibility, and modern infrastructure. Our approach focuses on quality construction, efficient planning, and creating integrated spaces that enhance everyday living while delivering sustainable value."
+    },
+    {
+      "slug": "schools-universities",
+      "title": "Schools & Universities",
+      "description": "We provide construction and development solutions for schools, universities, and institutional campuses with a focus on safety, functionality, durability, and future-ready planning. Our approach combines quality execution, strategic planning, and technical expertise to create well-designed educational environments that support effective learning and long-term institutional growth."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Construction of Prefabricated Buildings at NUPPL, Ghatampur Site",
+      "oldSlug": "/project/prefabricated-building-nuppl/",
+      "category": "Industrial & Infrastructure Development",
+      "location": "Ghatampur, Uttar Pradesh",
+      "image": "research/our-site/assets/Untitled-design-15-640x480.png",
+      "needsRealCopy": true
+    },
+    {
+      "title": "Laying of DI Pipe Line",
+      "oldSlug": "/project/laying-di-pipe-line/",
+      "category": "Water & Utility Infrastructure",
+      "location": "TBD",
+      "image": "research/our-site/assets/Untitled-design-16-640x480.png",
+      "needsRealCopy": true
+    },
+    {
+      "title": "Warehouse FM2 Flooring & Polish Work",
+      "oldSlug": "/project/smart-apartment/",
+      "category": "Industrial Flooring & Warehouse Infrastructure",
+      "location": "TBD",
+      "image": "research/our-site/assets/Untitled-design-17-640x480.png",
+      "needsRealCopy": true,
+      "note": "Old WordPress slug was /project/smart-apartment/ (leftover demo slug) — rename to /projects/warehouse-fm2-flooring-polish-work and add 301 redirect."
+    },
+    {
+      "title": "Milion Hope Hospital at Aurangabad, Bihar",
+      "oldSlug": "/project/milion-hope-hospital/",
+      "category": "Healthcare Infrastructure",
+      "location": "Aurangabad, Bihar",
+      "image": "research/our-site/assets/Untitled-design-18-640x480.png",
+      "needsRealCopy": true
+    },
+    {
+      "title": "Shalyam Hospital, Gopalganj",
+      "oldSlug": "/project/shalyam-hospital/",
+      "category": "Healthcare Infrastructure",
+      "location": "Gopalganj, Bihar",
+      "image": "research/our-site/assets/Untitled-design-21-640x480.png",
+      "needsRealCopy": true
+    },
+    {
+      "title": "Construction of Staff Accommodation Building at Rajgarh Fort for OBERIO Group",
+      "oldSlug": "/project/construction-of-staff-accommodation-building/",
+      "category": "Hospitality Infrastructure",
+      "location": "Rajgarh Fort",
+      "client": "OBERIO Group (verify spelling: Oberoi Group)",
+      "image": "research/our-site/assets/Untitled-design-22-640x480.png",
+      "needsRealCopy": true
+    },
+    {
+      "title": "HAYAAT Hotel Structure Concept Design",
+      "oldSlug": "/project/hayaat-hotel-structure-concept-design/",
+      "category": "Hospitality Design & Structural Planning",
+      "location": "TBD",
+      "client": "HAYAAT (verify spelling: Hyatt)",
+      "image": "research/our-site/assets/Untitled-design-25-640x480.png",
+      "needsRealCopy": true
+    }
+  ],
+  "partnerships": [
+    {
+      "title": "Development & Investment Partnerships",
+      "audience": "Landowners • Investors • Developers",
+      "description": "We collaborate with landowners, investors, and developers to identify promising opportunities, develop strategic solutions, and create commercially sustainable projects with long-term value."
+    },
+    {
+      "title": "Project & Strategic Partnerships",
+      "audience": "Institutions • Consultants • Construction Partners",
+      "description": "We work with institutions, architects, consultants, contractors, and strategic partners to bring together expertise, resources, and execution capabilities for successful project development and delivery."
+    }
+  ],
+  "quoteForm": {
+    "fields": [
+      "Your Name *",
+      "Phone Number *",
+      "Your Email *",
+      "Project Type",
+      "Project Location",
+      "Project Requirement",
+      "Your Message"
+    ],
+    "projectTypes": [
+      "Residential Construction",
+      "Commercial Construction",
+      "Industrial Construction",
+      "Infrastructure Development",
+      "Renovation & Remodeling",
+      "Turnkey Project",
+      "Other"
+    ]
+  }
+}

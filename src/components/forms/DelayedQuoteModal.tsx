@@ -1,0 +1,188 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import { CheckCircle2, ShieldCheck, X } from "lucide-react";
+import { QuoteForm } from "@/components/forms/QuoteForm";
+
+const MODAL_SEEN_KEY = "aamira_quote_modal_seen";
+const DELAY_MS = 4000;
+const SKIP_PATHS = new Set([
+  "/contact-us",
+  "/offline",
+  "/privacy-policy",
+  "/terms-of-service",
+]);
+
+export function DelayedQuoteModal() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeBtnRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (SKIP_PATHS.has(pathname)) return;
+
+    try {
+      if (localStorage.getItem(MODAL_SEEN_KEY) === "1") {
+        return;
+      }
+    } catch {
+      return;
+    }
+
+    const timer = window.setTimeout(() => {
+      // Do not interrupt if the visitor already scrolled directly to the quote form
+      const quoteSection = document.getElementById("quote-section");
+      if (quoteSection) {
+        const rect = quoteSection.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+          return;
+        }
+      }
+
+      try {
+        localStorage.setItem(MODAL_SEEN_KEY, "1");
+      } catch {
+        // Ignore storage errors
+      }
+      setOpen(true);
+    }, DELAY_MS);
+
+    return () => window.clearTimeout(timer);
+  }, [pathname]);
+
+  useEffect(() => {
+    if (!open) return;
+
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeBtnRef.current?.focus();
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        setOpen(false);
+        return;
+      }
+
+      if (e.key === "Tab" && dialogRef.current) {
+        const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), input:not([type="hidden"]):not([tabindex="-1"]), select, textarea, [tabindex]:not([tabindex="-1"])'
+        );
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        const active = document.activeElement as HTMLElement | null;
+
+        if (e.shiftKey) {
+          if (!active || active === first || !dialogRef.current.contains(active)) {
+            e.preventDefault();
+            last.focus();
+          }
+        } else if (!active || active === last || !dialogRef.current.contains(active)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
+  if (!open) {
+    return null;
+  }
+
+  return (
+    <div
+      className="fixed inset-0 z-[90] flex items-center justify-center bg-[#061124]/80 p-3 backdrop-blur-sm sm:p-6"
+      onMouseDown={(e) => {
+        if (e.target === e.currentTarget) {
+          setOpen(false);
+        }
+      }}
+    >
+      <div
+        ref={dialogRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="delayed-quote-title"
+        data-lenis-prevent
+        className="relative max-h-[92vh] w-full max-w-4xl overflow-y-auto rounded-3xl border border-[#d4af37]/35 bg-[#f8f7f3] text-[#0f172a] shadow-2xl"
+      >
+        <button
+          ref={closeBtnRef}
+          type="button"
+          onClick={() => setOpen(false)}
+          aria-label="Close consultation modal"
+          className="absolute right-4 top-4 z-20 inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-[#061124]/90 text-white shadow-md transition-colors hover:border-[#d4af37] hover:text-[#e6c86b]"
+        >
+          <X className="h-5 w-5" />
+        </button>
+
+        <div className="grid lg:grid-cols-12">
+          {/* Left Psychological Framing Band */}
+          <div className="flex flex-col justify-between bg-[#061124] p-7 text-white sm:p-8 lg:col-span-5">
+            <div className="space-y-4">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#0b2249]/80 px-3 py-1 text-xs font-medium text-[#e6c86b]">
+                <ShieldCheck className="h-3.5 w-3.5 text-[#d4af37]" />
+                Delhi &amp; Gurugram Engineering Desk
+              </div>
+
+              <h2
+                id="delayed-quote-title"
+                className="font-display text-2xl font-semibold leading-snug text-white sm:text-3xl"
+              >
+                Before You Lock Your Construction Budget…
+              </h2>
+
+              <p className="text-sm leading-relaxed text-slate-300">
+                Most costly site overruns start before excavation—from
+                uncoordinated MEP sleeves, unverified BOQ quantities, or missed
+                DTCP, HSVP, and MCD technical checks.
+              </p>
+
+              <p className="text-sm leading-relaxed text-[#e6c86b]">
+                Request a structured engineering &amp; cost-feasibility review
+                from our Gurugram team within 1 business day.
+              </p>
+            </div>
+
+            <ul className="mt-6 space-y-2.5 border-t border-white/10 pt-5 text-xs text-slate-200">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <span>14+ years hands-on civil &amp; turnkey leadership</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <span>IS 1893 Seismic Zone-IV structural &amp; BOQ rigor</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <span>Serving South Delhi, Central NCR, Gurgaon &amp; North India</span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Right Form */}
+          <div className="p-6 sm:p-8 lg:col-span-7">
+            <div className="mb-4 pr-8">
+              <h3 className="font-display text-xl font-semibold text-[#0b2249]">
+                Get Your Feasibility &amp; Quote Review
+              </h3>
+              <p className="mt-1 text-xs text-slate-600">
+                No obligation—share your plot or asset scope for direct technical guidance.
+              </p>
+            </div>
+            <QuoteForm compact />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

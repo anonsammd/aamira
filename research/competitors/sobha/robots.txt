@@ -1,0 +1,50 @@
+User-agent: *
+Allow: /wp-admin/admin-ajax.php
+Disallow: /wp-admin/
+Disallow: /*.pdf
+Disallow: /wp-content/news/
+Disallow: /blog/?paged=*$
+Disallow: /*.zip$
+Disallow: /*.docx$
+Disallow: /*.mp3$
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+Disallow: /wp-content/plugins/
+Disallow: /wp-content/themes/
+
+
+# ----- AI / LLM crawlers -----
+# OpenAI
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# Google AI 
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+User-agent: Meta-WebIndexer
+Allow: /
+
+# Common Crawl / others
+User-agent: CCBot
+User-agent: Amazonbot
+User-agent: Diffbot
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://www.sobha.com/sitemap_index.xml
+Sitemap: https://www.sobha.com/blog/sitemap_index.xml

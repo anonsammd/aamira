@@ -1,0 +1,177 @@
+import Link from "next/link";
+import Image from "next/image";
+import { MapPin, Phone, Mail, Clock, ArrowUpRight } from "lucide-react";
+import { COMPANY } from "@/data/company";
+import { SERVICES } from "@/data/services";
+
+export function Footer() {
+  return (
+    <footer className="bg-blueprint-dark border-t border-[#d4af37]/25 text-slate-300">
+      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="grid gap-10 lg:grid-cols-12">
+          {/* Brand Column */}
+          <div className="lg:col-span-4 space-y-5">
+            <Link href="/" className="inline-block">
+              <Image
+                src="/brand/logo-light.png"
+                alt="Aamira Infraventure Private Limited"
+                width={240}
+                height={82}
+                className="h-14 w-auto object-contain"
+              />
+            </Link>
+            <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
+              Building dependable spaces and infrastructure across Delhi, Gurugram, and North India through disciplined engineering, quality construction, and long-term value creation.
+            </p>
+            <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-xs space-y-1">
+              <div className="text-[#d4af37]">{COMPANY.legalName}</div>
+              <div className="text-slate-400">
+                CIN: {COMPANY.cin} &bull; {COMPANY.roc}
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-2.5 pt-1">
+              {[
+                { label: "LinkedIn", href: COMPANY.social.linkedin },
+                { label: "Instagram", href: COMPANY.social.instagram },
+                { label: "YouTube", href: COMPANY.social.youtube },
+                { label: "Facebook", href: COMPANY.social.facebook },
+              ].map((s) => (
+                <a
+                  key={s.label}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded-full border border-[#d4af37]/30 px-3 py-1.5 text-xs font-medium text-slate-200 transition-colors hover:border-[#d4af37] hover:text-[#d4af37]"
+                >
+                  {s.label}
+                  <ArrowUpRight className="h-3 w-3" />
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Services Column */}
+          <div className="lg:col-span-3">
+            <h2 className="font-display text-sm font-semibold uppercase tracking-widest text-[#d4af37]">
+              Construction Verticals
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              {SERVICES.map((svc) => (
+                <li key={svc.slug}>
+                  <Link
+                    href={`/our-services/${svc.slug}`}
+                    className="text-slate-300 transition-colors hover:text-[#e6c86b]"
+                  >
+                    {svc.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Company Links Column */}
+          <div className="lg:col-span-2">
+            <h2 className="font-display text-sm font-semibold uppercase tracking-widest text-[#d4af37]">
+              Company
+            </h2>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link href="/about-us" className="hover:text-[#e6c86b] transition-colors">
+                  About Us
+                </Link>
+              </li>
+              <li>
+                <Link href="/leadership" className="hover:text-[#e6c86b] transition-colors">
+                  Leadership
+                </Link>
+              </li>
+              <li>
+                <Link href="/projects" className="hover:text-[#e6c86b] transition-colors">
+                  Projects Portfolio
+                </Link>
+              </li>
+              <li>
+                <Link href="/delhi-ncr" className="hover:text-[#e6c86b] transition-colors">
+                  Delhi &amp; Gurgaon Hub
+                </Link>
+              </li>
+              <li>
+                <Link href="/partnership" className="hover:text-[#e6c86b] transition-colors">
+                  Partnerships &amp; JVs
+                </Link>
+              </li>
+              <li>
+                <Link href="/insights" className="hover:text-[#e6c86b] transition-colors">
+                  Engineering Insights
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact-us" className="hover:text-[#e6c86b] transition-colors">
+                  Contact &amp; Quote
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          {/* Contact Info Column */}
+          <div className="lg:col-span-3 space-y-4">
+            <h2 className="font-display text-sm font-semibold uppercase tracking-widest text-[#d4af37]">
+              Gurugram HQ
+            </h2>
+            <div className="space-y-3 text-sm">
+              <div className="flex items-start gap-2.5">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <span>{COMPANY.corporateOffice.full}</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Phone className="h-4 w-4 shrink-0 text-[#d4af37]" />
+                <a href={COMPANY.phoneHref} className="hover:text-[#e6c86b] transition-colors">
+                  {COMPANY.phoneDisplay}
+                </a>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <div className="flex flex-col">
+                  <a
+                    href={`mailto:${COMPANY.emailPrimary}`}
+                    className="hover:text-[#e6c86b] transition-colors"
+                  >
+                    {COMPANY.emailPrimary}
+                  </a>
+                  <a
+                    href={`mailto:${COMPANY.emailDirector}`}
+                    className="hover:text-[#e6c86b] transition-colors text-slate-400"
+                  >
+                    {COMPANY.emailDirector}
+                  </a>
+                </div>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Clock className="h-4 w-4 shrink-0 text-[#d4af37]" />
+                <span>{COMPANY.hours}</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Bottom Legal Strip */}
+        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 pb-20 text-xs text-slate-400 sm:flex-row md:pb-0">
+          <p>
+            &copy; {new Date().getFullYear()} {COMPANY.legalName}. All rights reserved.
+          </p>
+          <div className="flex items-center gap-6">
+            <Link href="/privacy-policy" className="hover:text-[#d4af37] transition-colors">
+              Privacy Policy
+            </Link>
+            <Link href="/terms-of-service" className="hover:text-[#d4af37] transition-colors">
+              Terms of Service
+            </Link>
+            <Link href="/llms.txt" className="hover:text-[#d4af37] transition-colors">
+              llms.txt
+            </Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

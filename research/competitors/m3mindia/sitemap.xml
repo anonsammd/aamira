@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-core.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-locations.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-residential.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-retail.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-office.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-service-apartments.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-careers.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://m3mindia.com/sitemaps/sitemap-blog.xml</loc>
+  </sitemap>
+</sitemapindex>
