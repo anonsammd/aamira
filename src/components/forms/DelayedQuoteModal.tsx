@@ -179,7 +179,7 @@ export function DelayedQuoteModal() {
                 No obligation—share your plot or asset scope for direct technical guidance.
               </p>
             </div>
-            <QuoteForm compact />
+            <QuoteForm compact formType="Consultation Modal Form" />
           </div>
         </div>
       </div>

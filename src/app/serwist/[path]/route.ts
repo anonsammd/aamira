@@ -3,11 +3,19 @@ import fs from "node:fs";
 import path from "node:path";
 import { createSerwistRoute } from "@serwist/turbopack";
 
-const offlineRevision = crypto
-  .createHash("sha256")
-  .update(fs.readFileSync(path.resolve("src/app/offline/page.tsx")))
-  .digest("hex")
-  .slice(0, 12);
+let offlineRevision = "offline-v1";
+try {
+  const offlinePagePath = path.resolve("src/app/offline/page.tsx");
+  if (fs.existsSync(offlinePagePath)) {
+    offlineRevision = crypto
+      .createHash("sha256")
+      .update(fs.readFileSync(offlinePagePath))
+      .digest("hex")
+      .slice(0, 12);
+  }
+} catch {
+  // Fallback revision when source files are unavailable in edge/worker runtime
+}
 
 export const { dynamic, dynamicParams, revalidate, generateStaticParams, GET } =
   createSerwistRoute({

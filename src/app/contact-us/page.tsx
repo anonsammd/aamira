@@ -147,7 +147,7 @@ export default function ContactUsPage() {
                   Receive a feasibility call and preliminary engineering guidance from our Gurugram team.
                 </p>
               </div>
-              <QuoteForm />
+              <QuoteForm formType="Contact Page Quote Form" />
             </GsapReveal>
           </div>
         </div>

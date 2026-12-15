@@ -527,7 +527,7 @@ export default function HomePage() {
             </div>
 
             <div className="rounded-3xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 shadow-sm sm:p-8 lg:col-span-7">
-              <QuoteForm />
+              <QuoteForm formType="Home Page Quote Form" />
             </div>
           </div>
         </div>

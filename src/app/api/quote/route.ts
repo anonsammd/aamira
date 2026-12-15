@@ -1,15 +1,8 @@
-import { createHash } from "node:crypto";
-import { eq } from "drizzle-orm";
-import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
-import { getDb, leads } from "@/db";
-
-export const runtime = "nodejs";
 
 const TURNSTILE_VERIFY_URL =
   "https://challenges.cloudflare.com/turnstile/v0/siteverify";
-const TOKEN_TTL_MS = 10 * 60 * 1000;
-const usedTokenHashes = new Map<string, number>();
+const MAX_BODY_BYTES = 32 * 1024; // 32 KB
 
 interface ValidatedQuotePayload {
   name: string;
@@ -19,23 +12,17 @@ interface ValidatedQuotePayload {
   location: string;
   requirement: string;
   message: string;
+  formType: string;
+  sourceUrl: string;
   turnstileToken: string;
 }
 
-function hashToken(token: string): string {
-  return createHash("sha256").update(token).digest("hex");
+function stripControlChars(value: string): string {
+  return value.replace(/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/g, "");
 }
 
-function pruneUsedTokens(now: number) {
-  for (const [hash, expiresAt] of usedTokenHashes.entries()) {
-    if (expiresAt <= now) {
-      usedTokenHashes.delete(hash);
-    }
-  }
-  if (usedTokenHashes.size > 1000) {
-    const oldestKey = usedTokenHashes.keys().next().value;
-    if (oldestKey) usedTokenHashes.delete(oldestKey);
-  }
+function stripLineBreaks(value: string): string {
+  return stripControlChars(value).replace(/[\r\n]+/g, " ").trim();
 }
 
 function readStringField(
@@ -50,11 +37,28 @@ function readStringField(
   if (typeof val !== "string") {
     return null;
   }
-  return val.trim();
+  return stripControlChars(val).trim();
 }
 
 function hasLineBreak(value: string): boolean {
   return /[\r\n]/.test(value);
+}
+
+function sanitizeSourceUrl(raw: string): string {
+  if (!raw) return "";
+  const cleaned = stripLineBreaks(raw).slice(0, 500);
+  if (cleaned.startsWith("/")) {
+    return cleaned;
+  }
+  try {
+    const parsed = new URL(cleaned);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.toString();
+    }
+  } catch {
+    return "";
+  }
+  return "";
 }
 
 function validatePayload(
@@ -79,6 +83,8 @@ function validatePayload(
   const location = readStringField(obj, "location");
   const requirement = readStringField(obj, "requirement");
   const message = readStringField(obj, "message");
+  const formTypeRaw = readStringField(obj, "formType");
+  const sourceUrlRaw = readStringField(obj, "sourceUrl");
   const turnstileToken = readStringField(obj, "turnstileToken", true);
 
   if (
@@ -89,6 +95,8 @@ function validatePayload(
     location === null ||
     requirement === null ||
     message === null ||
+    formTypeRaw === null ||
+    sourceUrlRaw === null ||
     turnstileToken === null
   ) {
     return { ok: false, error: "All form fields must be valid text." };
@@ -111,15 +119,19 @@ function validatePayload(
   if (name.length > 120) {
     return { ok: false, error: "Name must be 120 characters or fewer." };
   }
-  if (phone.length > 30 || !/^[+\d\s().-]+$/.test(phone) || phone.replace(/\D/g, "").length < 7) {
+  if (
+    phone.length > 30 ||
+    !/^[+\d\s().-]+$/.test(phone) ||
+    phone.replace(/\D/g, "").length < 7
+  ) {
     return { ok: false, error: "Please enter a valid phone number." };
   }
   if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return { ok: false, error: "Please enter a valid email address." };
   }
 
-  const projectType = projectTypeRaw || "Commercial Construction";
-  if (hasLineBreak(projectType) || projectType.length > 100) {
+  const projectType = stripLineBreaks(projectTypeRaw) || "Commercial Construction";
+  if (projectType.length > 100) {
     return { ok: false, error: "Please select a valid project type." };
   }
   if (location.length > 200) {
@@ -131,7 +143,11 @@ function validatePayload(
   if (message.length > 4000) {
     return { ok: false, error: "Message must be 4000 characters or fewer." };
   }
-  if (!turnstileToken || turnstileToken.length > 2048) {
+
+  const formType = stripLineBreaks(formTypeRaw).slice(0, 80) || "Website Quote Form";
+  const sourceUrl = sanitizeSourceUrl(sourceUrlRaw);
+
+  if (!turnstileToken || turnstileToken.length > 2048 || hasLineBreak(turnstileToken)) {
     return {
       ok: false,
       error: "Please complete the security verification check.",
@@ -145,9 +161,11 @@ function validatePayload(
       phone,
       email,
       projectType,
-      location,
-      requirement,
+      location: stripLineBreaks(location),
+      requirement: stripLineBreaks(requirement),
       message,
+      formType,
+      sourceUrl,
       turnstileToken,
     },
   };
@@ -156,23 +174,14 @@ function validatePayload(
 async function verifyTurnstileToken(
   token: string,
   remoteIp: string | null
-): Promise<{ ok: boolean; error?: string }> {
+): Promise<{ ok: boolean; error?: string; status?: number }> {
   const secret = process.env.TURNSTILE_SECRET_KEY;
   if (!secret) {
     console.error("[quote] TURNSTILE_SECRET_KEY is not configured.");
     return {
       ok: false,
-      error: "Verification service is currently unavailable.",
-    };
-  }
-
-  const now = Date.now();
-  pruneUsedTokens(now);
-  const tokenHash = hashToken(token);
-  if (usedTokenHashes.has(tokenHash)) {
-    return {
-      ok: false,
-      error: "Verification token has already been used. Please retry.",
+      error: "Security verification service is currently unavailable.",
+      status: 503,
     };
   }
 
@@ -194,6 +203,7 @@ async function verifyTurnstileToken(
     return {
       ok: false,
       error: "Could not verify security check. Please try again.",
+      status: 502,
     };
   }
 
@@ -203,26 +213,53 @@ async function verifyTurnstileToken(
   };
 
   if (!verifyJson.success) {
+    const codes = verifyJson["error-codes"] ?? [];
+    if (codes.includes("timeout-or-duplicate")) {
+      return {
+        ok: false,
+        error: "Security verification expired or was already used. Please retry.",
+        status: 400,
+      };
+    }
     return {
       ok: false,
-      error: "Security verification failed or expired. Please try again.",
+      error: "Security verification failed. Please complete the check and try again.",
+      status: 400,
     };
   }
 
-  usedTokenHashes.set(tokenHash, now + TOKEN_TTL_MS);
   return { ok: true };
+}
+
+function formatIstTimestamp(isoDate: string): string {
+  try {
+    return new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      dateStyle: "medium",
+      timeStyle: "medium",
+      hour12: true,
+    }).format(new Date(isoDate));
+  } catch {
+    return isoDate;
+  }
+}
+
+function buildReferenceId(): string {
+  const rand = Math.floor(1000 + Math.random() * 9000);
+  const ts = Date.now().toString().slice(-4);
+  return `AAM-${ts}${rand}`;
 }
 
 async function sendLeadEmail(
   data: ValidatedQuotePayload,
-  leadId: number | null,
+  reference: string,
   receivedAt: string
 ): Promise<void> {
-  const host = process.env.SMTP_HOST;
-  const portRaw = process.env.SMTP_PORT ?? "465";
-  const user = process.env.SMTP_USER;
+  const host = process.env.SMTP_HOST?.trim();
+  const portRaw = process.env.SMTP_PORT?.trim() ?? "465";
+  const user = process.env.SMTP_USER?.trim();
   const pass = process.env.SMTP_PASS;
-  const to = process.env.LEAD_TO_EMAIL;
+  const to = process.env.LEAD_TO_EMAIL?.trim();
 
   if (!host || !user || !pass || !to) {
     throw new Error("SMTP configuration is incomplete.");
@@ -233,48 +270,137 @@ async function sendLeadEmail(
     throw new Error("SMTP_PORT must be 465 (SSL) or 587 (STARTTLS).");
   }
 
+  const safeSubjectName = stripLineBreaks(data.name).slice(0, 60);
+  const safeSubjectType = stripLineBreaks(data.projectType).slice(0, 60);
+  const istTime = formatIstTimestamp(receivedAt);
+  const subject = `New Website Enquiry – Aamira Infraventure (${safeSubjectType} - ${safeSubjectName}) [${reference}]`;
+
+  const plainTextBody = [
+    "New Website Enquiry – Aamira Infraventure",
+    "================================================",
+    `Company:         Aamira Infraventure`,
+    `Reference:       ${reference}`,
+    `Form Type:       ${data.formType}`,
+    `Submitted At:    ${istTime} IST (${receivedAt})`,
+    `Page/Source URL: ${data.sourceUrl || "Not provided"}`,
+    "",
+    "Visitor Details",
+    "------------------------------------------------",
+    `Name:            ${data.name}`,
+    `Email:           ${data.email}`,
+    `Phone:           ${data.phone}`,
+    "",
+    "Project Enquiry Details",
+    "------------------------------------------------",
+    `Project Type:    ${data.projectType}`,
+    `Location:        ${data.location || "Not specified"}`,
+    `Scale / Scope:   ${data.requirement || "Not specified"}`,
+    "",
+    "Message:",
+    data.message || "No additional notes provided.",
+  ].join("\n");
+
+  const recipients = to
+    .split(",")
+    .map((entry) => entry.trim())
+    .filter(Boolean);
+
+  if (recipients.length === 0) {
+    throw new Error("LEAD_TO_EMAIL has no valid recipient address.");
+  }
+
+  const isCloudflareWorker =
+    typeof navigator !== "undefined" &&
+    navigator.userAgent === "Cloudflare-Workers";
+
+  if (isCloudflareWorker) {
+    const { LogLevel, WorkerMailer } = await import("worker-mailer");
+    const mailer = await WorkerMailer.connect({
+      host,
+      port,
+      secure: port === 465,
+      startTls: port === 587,
+      authType: ["plain", "login", "cram-md5"],
+      credentials: {
+        username: user,
+        password: pass,
+      },
+      socketTimeoutMs: 15000,
+      responseTimeoutMs: 20000,
+      logLevel: LogLevel.ERROR,
+    });
+
+    try {
+      await mailer.send({
+        from: { name: "Aamira Infraventure Website", email: user },
+        to: recipients.length === 1 ? recipients[0] : recipients,
+        reply: { name: safeSubjectName, email: data.email },
+        subject,
+        text: plainTextBody,
+      });
+    } finally {
+      await mailer.close().catch(() => {});
+    }
+    return;
+  }
+
+  const nodemailer = (await import("nodemailer")).default;
   const transporter = nodemailer.createTransport({
     host,
     port,
     secure: port === 465,
     requireTLS: port === 587,
     auth: { user, pass },
+    connectionTimeout: 15000,
+    greetingTimeout: 15000,
+    socketTimeout: 20000,
   });
 
-  const reference =
-    leadId !== null
-      ? `AAM-${String(leadId).padStart(5, "0")}`
-      : `AAM-${Date.now().toString().slice(-6)}`;
-
-  const plainTextBody = [
-    "New Project Quote Inquiry — Aamira Infraventure",
-    "================================================",
-    `Reference:    ${reference}`,
-    `Received At:  ${receivedAt}`,
-    `Name:         ${data.name}`,
-    `Phone:        ${data.phone}`,
-    `Email:        ${data.email}`,
-    `Project Type: ${data.projectType}`,
-    `Location:     ${data.location || "Not specified"}`,
-    `Scale/Scope:  ${data.requirement || "Not specified"}`,
-    "",
-    "Message:",
-    data.message || "No additional notes provided.",
-  ].join("\n");
-
-  await transporter.sendMail({
-    from: user,
-    to,
+  const info = await transporter.sendMail({
+    from: `"Aamira Infraventure Website" <${user}>`,
+    to: recipients.join(", "),
     replyTo: data.email,
-    subject: `Quote Request (${reference}): ${data.projectType} - ${data.name}`,
+    subject,
     text: plainTextBody,
   });
+
+  if (!info.accepted || info.accepted.length === 0) {
+    throw new Error("SMTP server did not accept any recipients.");
+  }
 }
 
 export async function POST(request: Request) {
+  const contentLengthHeader = request.headers.get("content-length");
+  if (contentLengthHeader) {
+    const contentLength = Number.parseInt(contentLengthHeader, 10);
+    if (Number.isFinite(contentLength) && contentLength > MAX_BODY_BYTES) {
+      return NextResponse.json(
+        { error: "Request payload is too large." },
+        { status: 413 }
+      );
+    }
+  }
+
+  let rawText: string;
+  try {
+    rawText = await request.text();
+  } catch {
+    return NextResponse.json(
+      { error: "Invalid request payload." },
+      { status: 400 }
+    );
+  }
+
+  if (new TextEncoder().encode(rawText).byteLength > MAX_BODY_BYTES) {
+    return NextResponse.json(
+      { error: "Request payload is too large." },
+      { status: 413 }
+    );
+  }
+
   let rawBody: unknown;
   try {
-    rawBody = await request.json();
+    rawBody = JSON.parse(rawText);
   } catch {
     return NextResponse.json(
       { error: "Invalid request payload." },
@@ -287,10 +413,13 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: validation.error }, { status: 400 });
   }
 
+  const cfIp = request.headers.get("cf-connecting-ip");
   const forwardedFor = request.headers.get("x-forwarded-for");
-  const remoteIp = forwardedFor
-    ? forwardedFor.split(",")[0]?.trim() || null
-    : request.headers.get("x-real-ip");
+  const remoteIp =
+    cfIp?.trim() ||
+    forwardedFor?.split(",")[0]?.trim() ||
+    request.headers.get("x-real-ip")?.trim() ||
+    null;
 
   try {
     const turnstile = await verifyTurnstileToken(
@@ -300,14 +429,11 @@ export async function POST(request: Request) {
     if (!turnstile.ok) {
       return NextResponse.json(
         { error: turnstile.error || "Security verification failed." },
-        { status: 400 }
+        { status: turnstile.status ?? 400 }
       );
     }
-  } catch (err) {
-    console.error(
-      "[quote] Turnstile verification request failed:",
-      err instanceof Error ? err.message : "Unknown error"
-    );
+  } catch {
+    console.error("[quote] Turnstile verification request failed.");
     return NextResponse.json(
       { error: "Unable to complete security verification. Please try again." },
       { status: 502 }
@@ -316,79 +442,23 @@ export async function POST(request: Request) {
 
   const { data } = validation;
   const receivedAt = new Date().toISOString();
-  let leadId: number | null = null;
-  let dbSaved = false;
-  let emailSent = false;
+  const reference = buildReferenceId();
 
-  // 1. Save lead to Neon Postgres first
   try {
-    const db = getDb();
-    const inserted = await db
-      .insert(leads)
-      .values({
-        name: data.name,
-        phone: data.phone,
-        email: data.email,
-        projectType: data.projectType,
-        location: data.location,
-        requirement: data.requirement,
-        message: data.message,
-        emailSent: false,
-        status: "new",
-      })
-      .returning({ id: leads.id });
-
-    leadId = inserted[0]?.id ?? null;
-    dbSaved = leadId !== null;
+    await sendLeadEmail(data, reference, receivedAt);
   } catch (err) {
     console.error(
-      "[quote] Failed to persist lead:",
-      err instanceof Error ? err.message : "Unknown database error"
-    );
-  }
-
-  // 2. Send email via company SMTP mailbox
-  try {
-    await sendLeadEmail(data, leadId, receivedAt);
-    emailSent = true;
-  } catch (err) {
-    console.error(
-      "[quote] Failed to send lead email:",
+      "[quote] SMTP delivery failed:",
       err instanceof Error ? err.message : "Unknown SMTP error"
     );
-  }
-
-  // 3. Mark email_sent = true if both DB insert and SMTP succeeded
-  if (emailSent && leadId !== null) {
-    try {
-      const db = getDb();
-      await db
-        .update(leads)
-        .set({ emailSent: true })
-        .where(eq(leads.id, leadId));
-    } catch (err) {
-      console.error(
-        "[quote] Failed to update email_sent flag:",
-        err instanceof Error ? err.message : "Unknown database error"
-      );
-    }
-  }
-
-  // 4. Succeed if either persistence or email succeeded; fail only if both failed
-  if (!dbSaved && !emailSent) {
     return NextResponse.json(
       {
         error:
-          "We could not submit your request right now. Please contact our Gurugram desk directly via WhatsApp or phone.",
+          "We could not send your enquiry right now. Please contact our Gurugram desk directly via WhatsApp or phone.",
       },
       { status: 502 }
     );
   }
-
-  const reference =
-    leadId !== null
-      ? `AAM-${String(leadId).padStart(5, "0")}`
-      : `AAM-${Date.now().toString().slice(-6)}`;
 
   return NextResponse.json({
     ok: true,

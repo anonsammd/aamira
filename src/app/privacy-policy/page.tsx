@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
           {COMPANY.legalName} &bull; Effective 2026
         </p>
         <p className="text-base leading-relaxed text-slate-700">
-          {COMPANY.legalName} respects the privacy of clients, landowners, vendors, and website visitors. Information submitted via our Request a Quote or Contact forms (including name, phone number, email address, project type, location, scale/requirement, and project scope) is stored securely in our database and forwarded to our engineering desk solely to review, track, and respond to your construction, consultancy, or partnership inquiry.
+          {COMPANY.legalName} respects the privacy of clients, landowners, vendors, and website visitors. Information submitted via our Request a Quote or Contact forms (including name, phone number, email address, project type, location, scale/requirement, and project scope) is forwarded directly via email to our engineering desk solely to review and respond to your construction, consultancy, or partnership inquiry, and is not stored in a website database.
         </p>
         <p className="text-base leading-relaxed text-slate-700">
           Our inquiry forms use Cloudflare Turnstile to protect against automated spam and abuse. We do not sell, rent, or trade contact details to third parties, and we retain inquiry records only as long as necessary for project communication or applicable legal requirements.

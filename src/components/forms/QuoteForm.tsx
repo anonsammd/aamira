@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import {
   CheckCircle2,
   Loader2,
@@ -50,12 +50,15 @@ declare global {
 export function QuoteForm({
   dark = false,
   compact = false,
+  formType = "Website Quote Form",
   onSuccess,
 }: {
   dark?: boolean;
   compact?: boolean;
+  formType?: string;
   onSuccess?: () => void;
 }) {
+  const uid = useId();
   const siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
   const [status, setStatus] = useState<
     "idle" | "submitting" | "success" | "error"
@@ -63,6 +66,7 @@ export function QuoteForm({
   const [errorMsg, setErrorMsg] = useState("");
   const [reference, setReference] = useState("");
   const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileError, setTurnstileError] = useState(false);
   const [shouldLoadTurnstile, setShouldLoadTurnstile] = useState(false);
 
   const formRef = useRef<HTMLFormElement>(null);
@@ -131,6 +135,7 @@ export function QuoteForm({
           sitekey: siteKey,
           theme: dark ? "dark" : "light",
           callback: (token: string) => {
+            setTurnstileError(false);
             setTurnstileToken(token);
           },
           "expired-callback": () => {
@@ -138,9 +143,16 @@ export function QuoteForm({
           },
           "error-callback": () => {
             setTurnstileToken("");
+            setTurnstileError(true);
           },
         }
       );
+    };
+
+    const handleScriptError = () => {
+      if (!cancelled) {
+        setTurnstileError(true);
+      }
     };
 
     if (window.turnstile) {
@@ -157,9 +169,11 @@ export function QuoteForm({
         document.head.appendChild(script);
       }
       script.addEventListener("load", renderWidget);
+      script.addEventListener("error", handleScriptError);
       return () => {
         cancelled = true;
         script?.removeEventListener("load", renderWidget);
+        script?.removeEventListener("error", handleScriptError);
         if (widgetIdRef.current !== null && window.turnstile) {
           window.turnstile.remove(widgetIdRef.current);
           widgetIdRef.current = null;
@@ -185,13 +199,54 @@ export function QuoteForm({
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
+    if (status === "submitting") {
+      return;
+    }
+
     setShouldLoadTurnstile(true);
     setErrorMsg("");
+
+    const trimmedName = form.name.trim();
+    const trimmedPhone = form.phone.trim();
+    const trimmedEmail = form.email.trim();
+
+    if (!trimmedName || !trimmedPhone || !trimmedEmail) {
+      setStatus("error");
+      setErrorMsg("Name, phone number, and email address are required.");
+      return;
+    }
+
+    if (
+      trimmedPhone.length > 30 ||
+      !/^[+\d\s().-]+$/.test(trimmedPhone) ||
+      trimmedPhone.replace(/\D/g, "").length < 7
+    ) {
+      setStatus("error");
+      setErrorMsg("Please enter a valid phone number.");
+      return;
+    }
+
+    if (
+      trimmedEmail.length > 254 ||
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)
+    ) {
+      setStatus("error");
+      setErrorMsg("Please enter a valid email address.");
+      return;
+    }
 
     if (!siteKey) {
       setStatus("error");
       setErrorMsg(
         "Security verification is not configured yet. Please contact us directly on WhatsApp or phone."
+      );
+      return;
+    }
+
+    if (turnstileError) {
+      setStatus("error");
+      setErrorMsg(
+        "Security verification could not load. Please refresh the page or contact us via WhatsApp or phone."
       );
       return;
     }
@@ -205,12 +260,19 @@ export function QuoteForm({
     setStatus("submitting");
 
     try {
+      const sourceUrl =
+        typeof window !== "undefined" ? window.location.href : "";
       const res = await fetch("/api/quote", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, turnstileToken }),
+        body: JSON.stringify({
+          ...form,
+          formType,
+          sourceUrl,
+          turnstileToken,
+        }),
       });
-      const json = (await res.json()) as {
+      const json = (await res.json().catch(() => ({}))) as {
         error?: string;
         reference?: string;
       };
@@ -222,7 +284,11 @@ export function QuoteForm({
       onSuccess?.();
     } catch (err) {
       setStatus("error");
-      setErrorMsg(err instanceof Error ? err.message : "Submission failed.");
+      setErrorMsg(
+        err instanceof Error
+          ? err.message
+          : "Network error while submitting. Please try again."
+      );
     } finally {
       resetTurnstile();
     }
@@ -298,9 +364,9 @@ export function QuoteForm({
         aria-hidden="true"
         className="pointer-events-none absolute -left-[9999px] h-0 w-0 overflow-hidden opacity-0"
       >
-        <label htmlFor="quote-website">Website</label>
+        <label htmlFor={`${uid}-website`}>Website</label>
         <input
-          id="quote-website"
+          id={`${uid}-website`}
           name="website"
           type="text"
           tabIndex={-1}
@@ -312,11 +378,11 @@ export function QuoteForm({
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="quote-name" className={labelCls}>
+          <label htmlFor={`${uid}-name`} className={labelCls}>
             Your Name *
           </label>
           <input
-            id="quote-name"
+            id={`${uid}-name`}
             required
             maxLength={120}
             type="text"
@@ -327,11 +393,11 @@ export function QuoteForm({
           />
         </div>
         <div>
-          <label htmlFor="quote-phone" className={labelCls}>
+          <label htmlFor={`${uid}-phone`} className={labelCls}>
             Phone Number *
           </label>
           <input
-            id="quote-phone"
+            id={`${uid}-phone`}
             required
             maxLength={30}
             type="tel"
@@ -345,11 +411,11 @@ export function QuoteForm({
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="quote-email" className={labelCls}>
+          <label htmlFor={`${uid}-email`} className={labelCls}>
             Email Address *
           </label>
           <input
-            id="quote-email"
+            id={`${uid}-email`}
             required
             maxLength={254}
             type="email"
@@ -360,11 +426,11 @@ export function QuoteForm({
           />
         </div>
         <div>
-          <label htmlFor="quote-type" className={labelCls}>
+          <label htmlFor={`${uid}-type`} className={labelCls}>
             Project Type
           </label>
           <select
-            id="quote-type"
+            id={`${uid}-type`}
             value={form.projectType}
             onChange={(e) => setForm({ ...form, projectType: e.target.value })}
             className={inputCls}
@@ -380,11 +446,11 @@ export function QuoteForm({
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label htmlFor="quote-location" className={labelCls}>
+          <label htmlFor={`${uid}-location`} className={labelCls}>
             Project Location
           </label>
           <input
-            id="quote-location"
+            id={`${uid}-location`}
             maxLength={200}
             type="text"
             placeholder="e.g., Sector 65 Gurgaon / South Delhi"
@@ -394,11 +460,11 @@ export function QuoteForm({
           />
         </div>
         <div>
-          <label htmlFor="quote-requirement" className={labelCls}>
+          <label htmlFor={`${uid}-requirement`} className={labelCls}>
             Scale / Requirement
           </label>
           <input
-            id="quote-requirement"
+            id={`${uid}-requirement`}
             maxLength={200}
             type="text"
             placeholder="e.g., 45,000 sq.ft. Turnkey / PMC"
@@ -410,11 +476,11 @@ export function QuoteForm({
       </div>
 
       <div>
-        <label htmlFor="quote-message" className={labelCls}>
+        <label htmlFor={`${uid}-message`} className={labelCls}>
           Project Scope &amp; Timeline
         </label>
         <textarea
-          id="quote-message"
+          id={`${uid}-message`}
           rows={compact ? 2 : 4}
           maxLength={4000}
           placeholder="Tell us about your plot status, drawings readiness, or project goals..."
