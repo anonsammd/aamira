@@ -11,6 +11,7 @@ import {
   Phone,
   ArrowUpRight,
   Building2,
+  Download,
 } from "lucide-react";
 import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
@@ -262,7 +263,15 @@ export function Navbar() {
         </div>
 
         {/* Desktop CTA */}
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-2.5 lg:flex">
+          <a
+            href="/Aamira-Infraventure-Company-Profile.pdf"
+            download="Aamira-Infraventure-Company-Profile.pdf"
+            className="inline-flex items-center gap-1.5 rounded-full border border-[#d4af37]/50 bg-white/5 px-4 py-2.5 text-xs font-semibold tracking-wide text-[#e6c86b] transition-colors hover:border-[#d4af37] hover:bg-[#d4af37]/15"
+          >
+            <Download className="h-3.5 w-3.5" />
+            Company Profile
+          </a>
           <Link
             href="/contact-us"
             className="inline-flex items-center gap-2 rounded-full btn-gold px-5 py-2.5 text-xs font-bold tracking-wide shadow-lg shadow-[#d4af37]/20 transition-transform hover:scale-[1.03] active:scale-[0.98]"
@@ -344,6 +353,15 @@ export function Navbar() {
             </div>
 
             <div className="flex flex-col gap-2 pt-2">
+              <a
+                href="/Aamira-Infraventure-Company-Profile.pdf"
+                download="Aamira-Infraventure-Company-Profile.pdf"
+                onClick={() => setMobileOpenPath(null)}
+                className="flex w-full items-center justify-center gap-2 rounded-full border border-[#d4af37]/50 bg-[#d4af37]/10 px-5 py-2.5 text-sm font-semibold text-[#e6c86b]"
+              >
+                <Download className="h-4 w-4" />
+                Download Company Profile (PDF)
+              </a>
               <Link
                 href="/contact-us"
                 onClick={() => setMobileOpenPath(null)}

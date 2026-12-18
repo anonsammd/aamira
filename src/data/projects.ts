@@ -123,14 +123,14 @@ export const PROJECTS: ProjectItem[] = [
     category: "Educational & Institutional",
     location: "Awanti, District Chandauli, Uttar Pradesh",
     client: "UP Government",
-    status: "Ongoing",
+    status: "Completed",
     seoTitle: "Govt School & Hostel Construction Chandauli | Aamira",
     seoDescription:
-      "Ongoing construction of Government School and Hostel building at Awanti, Chandauli, UP for UP Government by Aamira Infraventure.",
+      "Completed construction of Government School and Hostel building at Awanti, Chandauli, UP for UP Government by Aamira Infraventure.",
     primaryKeyword: "school and university campus construction contractors in India",
     image: "/images/projects/school-campus.jpg",
     summary:
-      "Ongoing institutional construction of a Government School and residential Hostel Building at Awanti, District Chandauli, Uttar Pradesh for the UP Government—engineered for student safety, daylighting, and long-term durability.",
+      "Completed institutional construction of a Government School and residential Hostel Building at Awanti, District Chandauli, Uttar Pradesh for the UP Government—engineered for student safety, daylighting, and long-term durability.",
     challenge:
       "Public educational and residential hostel campuses demand strict government quality audits, high-durability finishes, hygienic sanitation blocks, and timely milestone execution in semi-urban terrain.",
     solution:
@@ -144,7 +144,7 @@ export const PROJECTS: ProjectItem[] = [
     specs: [
       { label: "Client", value: "UP Government" },
       { label: "Location", value: "Awanti, Chandauli, Uttar Pradesh" },
-      { label: "Status", value: "Ongoing (Projects Running)" },
+      { label: "Status", value: "Completed (Projects Done)" },
       { label: "Sector", value: "Educational & Institutional Infrastructure" },
       { label: "Execution Scope", value: "Academic Block, Hostel RCC Structure & Utilities" },
     ],

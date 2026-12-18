@@ -14,7 +14,7 @@ import { JsonLd } from "@/components/sections/JsonLd";
 export const metadata = buildMetadata({
   title: "Projects Running | Ongoing Works India | Aamira Infra",
   description:
-    "Projects Running by Aamira Infraventure: The Grand Dreams (AroraCrest Holdings, Delhi), RS Healthcare (Dehri-on-Son) & UP Govt School & Hostel.",
+    "Projects Running by Aamira Infraventure: The Grand Dreams (AroraCrest Holdings, Delhi) & RS Healthcare Hospital (Dehri-on-Son, Sasaram, Bihar).",
   path: "/projects/running",
   keywords: [
     "ongoing construction projects India",
@@ -49,7 +49,7 @@ export default function ProjectsRunningPage() {
             </h1>
             <BlueprintRule />
             <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-              Currently mobilized across New Delhi, Bihar, and Uttar Pradesh—our active project sites include The Grand Dreams hotel and banquet complex for AroraCrest Holdings (GD Hotel, Kapashera, Delhi), RS Healthcare&apos;s multi-specialty hospital at Dehri-on-Son (Sasaram, Bihar), and the Government School &amp; Hostel Building at Awanti, Chandauli for the UP Government.
+              Currently mobilized across New Delhi and Bihar—our active project sites include The Grand Dreams hotel and banquet complex for AroraCrest Holdings (GD Hotel, Kapashera, Delhi) and RS Healthcare&apos;s multi-specialty hospital at Dehri-on-Son (Sasaram, Bihar).
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/50 bg-[#d4af37]/20 px-5 py-2.5 text-sm font-semibold text-[#f3cf7a]">
