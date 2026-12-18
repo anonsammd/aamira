@@ -321,7 +321,7 @@ export function QuoteForm({
           </p>
         )}
         <p className="mt-2 text-sm opacity-85">
-          Thank you, {form.name}. Our Gurugram engineering desk will review your{" "}
+          Thank you, {form.name}. Our Pan-India engineering desk will review your{" "}
           <strong>{form.projectType}</strong> requirements and connect within 1
           business day.
         </p>
@@ -453,7 +453,7 @@ export function QuoteForm({
             id={`${uid}-location`}
             maxLength={200}
             type="text"
-            placeholder="e.g., Sector 65 Gurgaon / South Delhi"
+            placeholder="e.g., New Delhi / Lucknow / Patna / Mumbai / Bengaluru"
             value={form.location}
             onChange={(e) => setForm({ ...form, location: e.target.value })}
             className={inputCls}

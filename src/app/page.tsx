@@ -18,6 +18,7 @@ import { HomeHero } from "@/components/home/HomeHero";
 import { StackedServices } from "@/components/home/StackedServices";
 import { SidewaysJourney } from "@/components/home/SidewaysJourney";
 import { GiantTypeBanner } from "@/components/home/GiantTypeBanner";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import {
   AnimatedCounter,
@@ -25,15 +26,16 @@ import {
   GsapReveal,
   ParallaxFrame,
 } from "@/components/motion/MotionPrimitives";
+import { OurTeamSection } from "@/components/sections/OurTeamSection";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Aamira Infraventure | Builders in Delhi & Gurgaon NCR",
+  title: "Aamira Infraventure | Turnkey Construction Company India",
   description:
-    "Turnkey construction company in Delhi & Gurgaon NCR. Civil engineering, hospitals, hotels, malls, SCO high streets & infra execution by Aamira Infraventure.",
+    "Turnkey construction company in India. Civil construction, PEB warehouses, hospitals, hotels, malls & Design-Build EPC contractors by Aamira Infraventure.",
   path: "/",
   keywords: COMPANY.keywords.slice(0, 8),
 });
@@ -132,15 +134,16 @@ export default function HomePage() {
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37] sm:mt-0" />
               <span>
                 <strong className="text-[#e6c86b]">
-                  Zone-IV IS-Code Structural Rigor
+                  IS-Code Structural &amp; EHS Rigor
                 </strong>{" "}
-                &bull; {COMPANY.legalName} — Civil construction, turnkey Design
-                &amp; Build, and infrastructure across Delhi NCR &amp; North India
+                &bull; {COMPANY.legalName} — Pan-India turnkey construction
+                company, Design &amp; Build EPC, and civil infrastructure up to{" "}
+                {COMPANY.contractCapacity}
               </span>
             </div>
             <div className="flex items-start gap-2 text-slate-300 sm:items-center lg:shrink-0">
               <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37] sm:mt-0" />
-              <span>703, Palm Court, Mehrauli Road, Gurugram – 122007</span>
+              <span>Pan-India Execution &bull; Evolved from MR Infratech Projects (Est. 2018)</span>
             </div>
           </div>
         </div>
@@ -172,13 +175,20 @@ export default function HomePage() {
                 Projects That Define Our Engineering Work
               </h2>
             </div>
-            <Link
-              href="/projects"
-              className="inline-flex items-center gap-2 self-start rounded-full bg-[#0b2249] px-6 py-3 text-xs font-bold tracking-wide text-white transition-colors hover:bg-[#163870] md:self-auto"
-            >
-              View All Projects{" "}
-              <ArrowRight className="h-4 w-4 text-[#d4af37]" />
-            </Link>
+            <div className="flex flex-wrap gap-3 self-start md:self-auto">
+              <Link
+                href="/projects/done"
+                className="inline-flex items-center gap-2 rounded-full bg-[#0b2249] px-5 py-3 text-xs font-bold tracking-wide text-white transition-colors hover:bg-[#163870]"
+              >
+                Projects Done <ArrowRight className="h-3.5 w-3.5 text-[#d4af37]" />
+              </Link>
+              <Link
+                href="/projects/running"
+                className="inline-flex items-center gap-2 rounded-full border border-[#0b2249]/25 bg-white px-5 py-3 text-xs font-bold tracking-wide text-[#0b2249] transition-colors hover:border-[#d4af37]"
+              >
+                Projects Running <ArrowRight className="h-3.5 w-3.5 text-[#9a6e04]" />
+              </Link>
+            </div>
           </div>
 
           <GsapReveal
@@ -198,34 +208,26 @@ export default function HomePage() {
                     idx === 0 ? "h-72" : "h-56"
                   }`}
                 >
-                  <Image
+                  <ArchitecturalFrame
                     src={proj.image}
-                    alt={
-                      proj.isIllustrative
-                        ? `Illustrative visual for ${proj.title}`
-                        : `${proj.title} — ${proj.location}`
-                    }
-                    fill
-                    loading="lazy"
+                    alt={`${proj.title} — ${proj.location}`}
+                    label={proj.shortTitle}
+                    sublabel="Site Photography Slot Prepared"
                     sizes={
                       idx === 0
                         ? "(max-width: 768px) 100vw, (max-width: 1024px) 100vw, 66vw"
                         : "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     }
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full"
+                    imgClassName="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 card-scrim" />
-                  {proj.isIllustrative && (
-                    <span className="absolute right-3 top-3 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
-                      Illustrative image
-                    </span>
-                  )}
+                  <div className="pointer-events-none absolute inset-0 card-scrim" />
                   <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-white">
                     <span className="inline-flex items-center gap-1 rounded-full bg-[#061124]/80 px-3 py-1 text-xs text-[#e6c86b]">
                       <MapPin className="h-3 w-3" /> {proj.location}
                     </span>
                     <span className="rounded-full bg-[#d4af37] px-2.5 py-0.5 text-[11px] font-bold text-[#061124]">
-                      {proj.status}
+                      {proj.status === "Ongoing" ? "Running" : "Completed"}
                     </span>
                   </div>
                 </div>
@@ -300,15 +302,15 @@ export default function HomePage() {
               <div className="relative">
                 <ParallaxFrame className="relative h-72 w-full rounded-3xl shadow-xl sm:h-80">
                   <Image
-                    src="/images/services/design-and-build.jpg"
-                    alt="Architectural render illustrating turnkey commercial building design and construction"
+                    src="/images/team/team-dedication-works.jpg"
+                    alt="Aamira Infraventure engineering team supervising reinforcement and civil execution"
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover"
                   />
                 </ParallaxFrame>
                 <span className="absolute bottom-4 right-4 rounded-full border border-white/20 bg-[#061124]/80 px-3 py-1 text-[11px] font-medium text-slate-200">
-                  Illustrative image
+                  On-Site Engineering Supervision
                 </span>
               </div>
 
@@ -378,41 +380,40 @@ export default function HomePage() {
           <div className="grid items-start gap-10 lg:grid-cols-12">
             <div className="space-y-4 lg:col-span-5">
               <p className="text-sm font-semibold text-[#9a6e04]">
-                Hyperlocal NCR Presence
+                Pan-India Execution Footprint
               </p>
               <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
-                Built For Delhi &amp; Gurgaon&apos;s Highest-Growth Corridors
+                Built For India&apos;s Fastest-Growing Infrastructure Corridors
               </h2>
               <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                As a Gurugram-headquartered{" "}
-                <Link href="/delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  turnkey construction company in Delhi NCR
+                As a Pan-India{" "}
+                <Link href="/pan-india" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  turnkey construction company in India
                 </Link>
-                , we understand local DTCP/HSVP/MCD approvals, Zone-IV seismic
-                engineering, GRAP compliance, and commercial yield drivers. From{" "}
+                , we deliver civil construction, IS-code seismic engineering,
+                PEB structures, and commercial yield optimization nationwide. From{" "}
                 <Link href="/our-services/commercial-high-streets" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  SCO plot construction
+                  commercial high-street &amp; office builds
                 </Link>{" "}
-                along Dwarka Expressway and Golf Course Extension Road to{" "}
+                and{" "}
                 <Link href="/our-services/hospitals-healthcare-construction" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  NABH-ready healthcare campuses
-                </Link>
-                , hospitality structures, and{" "}
-                <Link href="/projects/warehouse-fm2-flooring-polish-work" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  FM2 superflat industrial warehouse flooring
+                  NABH-ready hospital construction
                 </Link>{" "}
-                in IMT Manesar, our team aligns design, BOQ cost engineering, and
-                on-site civil supervision under one roof. Review our{" "}
-                <Link href="/insights/turnkey-construction-guide-gurgaon-delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  turnkey Design &amp; Build guide
+                to luxury hospitality complexes and{" "}
+                <Link href="/projects/warehouse-fm2-flooring-polish-work" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  TR34 FM2 superflat industrial warehouse flooring
+                </Link>
+                , our 50+ member team aligns design, BOQ cost control, and on-site civil supervision under one roof. Review our{" "}
+                <Link href="/insights/turnkey-construction-guide-india" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  turnkey Design &amp; Build EPC guide
                 </Link>{" "}
                 for pre-excavation checklists.
               </p>
               <Link
-                href="/delhi-ncr"
+                href="/pan-india"
                 className="inline-flex items-center gap-2 rounded-full bg-[#0b2249] px-6 py-3 text-xs font-bold tracking-wide text-white hover:bg-[#163870]"
               >
-                Explore Delhi &amp; Gurgaon Coverage{" "}
+                Explore Pan-India Coverage{" "}
                 <ArrowRight className="h-4 w-4 text-[#d4af37]" />
               </Link>
             </div>
@@ -421,7 +422,7 @@ export default function HomePage() {
               stagger={0.08}
               className="grid gap-4 sm:grid-cols-2 lg:col-span-7"
             >
-              {COMPANY.ncrCorridors.map((c) => (
+              {COMPANY.panIndiaCorridors.map((c) => (
                 <div
                   key={c.name}
                   className="rounded-2xl border border-[#e2dfd7] bg-white p-6 shadow-sm"
@@ -446,15 +447,18 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* 6b-2. Our Team — Our Strength */}
+      <OurTeamSection />
+
       {/* 6c. Engineering Capabilities & Regional Depth (SEO Editorial Matrix) */}
       <section className="border-t border-[#e2dfd7] bg-white py-20 text-[#0f172a]">
         <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-3">
             <p className="text-sm font-semibold text-[#9a6e04]">
-              Technical Scope Across Gurgaon, Delhi NCR &amp; North India
+              Technical Scope Across India
             </p>
             <h2 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
-              Single-Window Civil Engineering, Design &amp; Build, and Asset Delivery
+              Single-Window Civil Construction, Design &amp; Build EPC, and Asset Delivery
             </h2>
             <BlueprintRule />
           </div>
@@ -465,7 +469,7 @@ export default function HomePage() {
                 Turnkey Commercial &amp; High-Street Builders
               </h3>
               <p className="text-sm leading-relaxed text-slate-600">
-                Acting as a dedicated design and build construction firm in Gurugram, we deliver commercial high street retail plazas, SCO plot construction in Gurgaon, shopping mall structures, and mixed-use residential high streets across Dwarka Expressway, Golf Course Extension Road, and Sohna Road.
+                Acting as dedicated design and build EPC contractors in India, we deliver commercial high street retail plazas, Grade-A office complexes, shopping mall structures, banking vaults, and mixed-use residential high streets nationwide.
               </p>
             </div>
             <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-2.5">
@@ -473,15 +477,15 @@ export default function HomePage() {
                 Healthcare, Hospitality &amp; Campus Specialists
               </h3>
               <p className="text-sm leading-relaxed text-slate-600">
-                From NABH-compliant multi-specialty hospital construction in Delhi NCR and North India to luxury hotel construction contractors in Gurgaon and school or university campus construction, every slab, MEP shaft, and acoustic partition is coordinated prior to pour.
+                As a trusted hospital and healthcare construction company in India, we deliver NABH-ready multi-specialty hospitals alongside luxury hotel and banquet construction contractors in India and K-12 school and hostel campuses.
               </p>
             </div>
             <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-2.5">
               <h3 className="font-display text-lg font-semibold text-[#0b2249]">
-                PMC, Retrofitting &amp; Industrial Infrastructure
+                PMC, PEB Warehouses &amp; Civil Infrastructure
               </h3>
               <p className="text-sm leading-relaxed text-slate-600">
-                We provide construction project management consultancy in Delhi NCR, NDT structural retrofitting and commercial building expansion in Gurgaon, TR34 industrial warehouse FM2 superflat flooring in IMT Manesar, prefabricated industrial buildings, and Ductile Iron (DI) water pipeline laying.
+                We provide construction project management consultancy in India, PEB and industrial warehouse construction with TR34 FM2 superflat flooring, SLRB bridges, culverts, CC/bituminous roads, and Ductile Iron (DI) water pipeline laying.
               </p>
             </div>
           </GsapReveal>
@@ -491,7 +495,7 @@ export default function HomePage() {
       {/* 6d. Construction & Development FAQs */}
       <FaqSection
         title="Construction & Development FAQs"
-        subtitle="Key answers for landowners, corporate promoters, and institutional clients across Delhi NCR."
+        subtitle="Key answers for landowners, corporate promoters, and institutional clients across India."
         faqs={HOME_FAQS}
         theme="light"
       />
@@ -511,13 +515,13 @@ export default function HomePage() {
                 Let&apos;s Discuss Your Next Construction Project
               </h2>
               <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-                Planning a commercial high street, hospital, hotel, school
-                campus, warehouse floor, or turnkey building in Gurgaon or Delhi
-                NCR? Share your project scope for a structured technical review.
+                Planning a hospital, hotel, commercial high street, school
+                campus, PEB warehouse floor, bridge, or turnkey building anywhere
+                in India? Share your project scope for a structured technical review.
               </p>
               <div className="space-y-2 rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-5 text-sm text-slate-700">
                 <div className="font-bold text-[#0b2249]">
-                  Gurugram Corporate Desk
+                  Pan-India Engineering Desk
                 </div>
                 <div>{COMPANY.corporateOffice.full}</div>
                 <div className="text-xs font-semibold text-[#9a6e04]">

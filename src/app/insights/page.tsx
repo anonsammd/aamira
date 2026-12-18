@@ -4,17 +4,18 @@ import { getAllInsights } from "@/lib/content";
 import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Construction & Infra Insights NCR | Aamira Infraventure",
+  title: "Construction & Infra Insights India | Aamira Infraventure",
   description:
-    "Engineering guides for Delhi & Gurgaon builders: turnkey Design & Build checklists, TR34 FM2 warehouse flooring & NABH hospital construction standards.",
+    "Engineering guides for India's builders: turnkey Design & Build EPC checklists, TR34 FM2 warehouse flooring & NABH hospital construction standards.",
   path: "/insights",
   keywords: [
-    "turnkey construction Delhi NCR guide",
-    "FM2 warehouse flooring Gurgaon",
+    "turnkey construction guide India",
+    "FM2 warehouse flooring standards India",
     "NABH hospital construction checklist India",
   ],
 });
@@ -36,7 +37,7 @@ export default function InsightsPage() {
             <BookOpen className="h-4 w-4" /> Engineering Knowledge Hub
           </div>
           <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">
-            Construction &amp; Infrastructure Insights for Delhi NCR
+            Construction &amp; Infrastructure Insights Across India
           </h1>
           <BlueprintRule className="max-w-xl" />
           <p className="max-w-2xl text-base text-slate-300">
@@ -80,6 +81,11 @@ export default function InsightsPage() {
       </section>
 
       <GoldSwooshDivider />
+
+      <PanIndiaScopeBlock
+        title="Engineering & Turnkey Construction Domains Covered Across India"
+        intro="Explore the core civil, industrial, healthcare, hospitality, and commercial execution verticals behind our technical field guides."
+      />
 
       <SharedCTA />
     </>

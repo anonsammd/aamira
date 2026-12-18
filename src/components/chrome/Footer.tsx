@@ -21,7 +21,7 @@ export function Footer() {
               />
             </Link>
             <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
-              Building dependable spaces and infrastructure across Delhi, Gurugram, and North India through disciplined engineering, quality construction, and long-term value creation.
+              Building dependable spaces and infrastructure Pan-India through disciplined engineering, quality construction, and long-term value creation.
             </p>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-xs space-y-1">
               <div className="text-[#d4af37]">{COMPANY.legalName}</div>
@@ -87,12 +87,22 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/projects" className="hover:text-[#e6c86b] transition-colors">
-                  Projects Portfolio
+                  All Projects
                 </Link>
               </li>
               <li>
-                <Link href="/delhi-ncr" className="hover:text-[#e6c86b] transition-colors">
-                  Delhi &amp; Gurgaon Hub
+                <Link href="/projects/done" className="hover:text-[#e6c86b] transition-colors">
+                  Projects Done
+                </Link>
+              </li>
+              <li>
+                <Link href="/projects/running" className="hover:text-[#e6c86b] transition-colors">
+                  Projects Running
+                </Link>
+              </li>
+              <li>
+                <Link href="/pan-india" className="hover:text-[#e6c86b] transition-colors">
+                  Pan-India Execution
                 </Link>
               </li>
               <li>
@@ -116,18 +126,23 @@ export function Footer() {
           {/* Contact Info Column */}
           <div className="lg:col-span-3 space-y-4">
             <h2 className="font-display text-sm font-semibold uppercase tracking-widest text-[#d4af37]">
-              Gurugram HQ
+              Corporate Office (India)
             </h2>
             <div className="space-y-3 text-sm">
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                 <span>{COMPANY.corporateOffice.full}</span>
               </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 shrink-0 text-[#d4af37]" />
-                <a href={COMPANY.phoneHref} className="hover:text-[#e6c86b] transition-colors">
-                  {COMPANY.phoneDisplay}
-                </a>
+              <div className="flex items-start gap-2.5">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
+                <div className="flex flex-col gap-0.5">
+                  <a href={COMPANY.phoneHref} className="hover:text-[#e6c86b] transition-colors">
+                    {COMPANY.phoneDisplay}
+                  </a>
+                  <a href={COMPANY.phoneAltHref} className="text-xs text-slate-400 hover:text-[#e6c86b] transition-colors">
+                    {COMPANY.phoneAltDisplay} (Backup)
+                  </a>
+                </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />

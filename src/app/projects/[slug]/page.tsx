@@ -1,6 +1,5 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowLeft, ArrowRight, CheckCircle2, MapPin } from "lucide-react";
 import {
   getAllProjects,
@@ -16,6 +15,7 @@ import {
   GsapReveal,
   ParallaxFrame,
 } from "@/components/motion/MotionPrimitives";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
@@ -37,8 +37,8 @@ export async function generateMetadata({
     title: proj.seoTitle,
     description: proj.seoDescription,
     path: `/projects/${proj.slug}`,
-    keywords: [proj.primaryKeyword, proj.category, proj.location],
-    ogImage: proj.image,
+    keywords: [proj.primaryKeyword, proj.category, proj.location, "Pan-India construction company"],
+    ogImage: proj.image || undefined,
   });
 }
 
@@ -63,7 +63,7 @@ export default async function ProjectDetailPage({
     name: proj.title,
     description: proj.summary,
     url: `${SITE_URL}/projects/${proj.slug}`,
-    image: `${SITE_URL}${proj.image}`,
+    image: proj.image ? `${SITE_URL}${proj.image}` : `${SITE_URL}/opengraph-image`,
     creator: { "@id": `${SITE_URL}/#organization` },
     locationCreated: proj.location,
   };
@@ -114,25 +114,17 @@ export default async function ProjectDetailPage({
             <div className="lg:col-span-5">
               <div className="relative">
                 <ParallaxFrame className="relative h-72 w-full overflow-hidden rounded-3xl border border-[#d4af37]/30 shadow-2xl sm:h-80">
-                  <Image
+                  <ArchitecturalFrame
                     src={proj.image}
-                    alt={
-                      proj.isIllustrative
-                        ? `Illustrative visual for ${proj.title}`
-                        : `${proj.title} in ${proj.location}`
-                    }
-                    fill
-                    preload
-                    fetchPriority="high"
+                    alt={`${proj.title} in ${proj.location}`}
+                    label={proj.shortTitle}
+                    sublabel="Site Photography Slot Prepared"
+                    priority
                     sizes="(max-width: 1024px) 100vw, 45vw"
-                    className="hero-image-scale object-cover"
+                    className="h-full w-full"
+                    imgClassName="hero-image-scale object-cover"
                   />
                 </ParallaxFrame>
-                {proj.isIllustrative && (
-                  <span className="absolute right-3 bottom-3 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
-                    Illustrative image
-                  </span>
-                )}
               </div>
             </div>
           </div>
@@ -233,10 +225,10 @@ export default async function ProjectDetailPage({
               ))}{" "}
               capabilities, coordinated from our{" "}
               <Link
-                href="/delhi-ncr"
+                href="/pan-india"
                 className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]"
               >
-                Gurgaon &amp; Delhi NCR engineering hub
+                Pan-India engineering hub
               </Link>
               {relatedInsights[0] && (
                 <>
@@ -276,18 +268,14 @@ export default async function ProjectDetailPage({
                   className="group overflow-hidden rounded-2xl border border-[#e2dfd7] bg-white hover:border-[#d4af37]"
                 >
                   <div className="relative h-44 w-full">
-                    <Image
+                    <ArchitecturalFrame
                       src={o.image}
-                      alt={o.isIllustrative ? `Illustrative visual for ${o.title}` : o.title}
-                      fill
+                      alt={o.title}
+                      label={o.shortTitle}
+                      sublabel="Site Photography Slot"
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover"
+                      className="h-full w-full"
                     />
-                    {o.isIllustrative && (
-                      <span className="absolute right-2 bottom-2 rounded-full border border-white/15 bg-[#061124]/75 px-2 py-0.5 text-[10px] font-medium text-slate-200">
-                        Illustrative image
-                      </span>
-                    )}
                   </div>
                   <div className="p-4">
                     <div className=" text-[10px] uppercase text-[#9a6e04]">

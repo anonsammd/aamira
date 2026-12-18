@@ -5,18 +5,19 @@ import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import { QuoteForm } from "@/components/forms/QuoteForm";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Contact Aamira Infraventure | Gurugram Construction Desk",
+  title: "Contact Aamira Infraventure | Pan-India Construction Desk",
   description:
-    "Contact Aamira Infraventure at 703 Palm Court, Mehrauli Road, Gurugram. Request a construction quote, PMC proposal, or JV discussion (+91 75038-15376).",
+    "Contact Aamira Infraventure for Pan-India turnkey construction, PEB warehouses, hospitals, hotels, PMC proposals & JV discussions (+91 98525-90489).",
   path: "/contact-us",
   keywords: [
-    "contact Aamira Infraventure Gurgaon",
-    "construction quote Delhi NCR",
-    "builders office Mehrauli Road Gurugram",
+    "contact Aamira Infraventure India",
+    "turnkey construction quote India",
+    "civil construction contractors India",
   ],
 });
 
@@ -44,7 +45,7 @@ export default function ContactUsPage() {
             </h1>
             <BlueprintRule />
             <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-              Whether you are planning a commercial high street or SCO plot in Gurgaon, a multi-specialty NABH-ready hospital, luxury hotel, university campus, commercial building expansion, or industrial warehouse FM2 flooring project in Delhi NCR, connect with our Gurugram engineering desk.
+              Whether you are planning a multi-specialty NABH-ready hospital, luxury hotel, commercial high street, university campus, PEB warehouse with FM2 flooring, bridge, or DI pipeline anywhere in India, connect with our Pan-India engineering desk.
             </p>
           </div>
         </div>
@@ -83,12 +84,20 @@ export default function ContactUsPage() {
                     <Phone className="mt-1 h-5 w-5 shrink-0 text-[#9a6e04]" />
                     <div>
                       <div className="font-bold text-[#0b2249]">Phone</div>
-                      <a
-                        href={COMPANY.phoneHref}
-                        className="text-sm hover:text-[#9a6e04]"
-                      >
-                        {COMPANY.phoneDisplay}
-                      </a>
+                      <div className="flex flex-col gap-0.5">
+                        <a
+                          href={COMPANY.phoneHref}
+                          className="text-sm font-semibold hover:text-[#9a6e04]"
+                        >
+                          {COMPANY.phoneDisplay} (Primary)
+                        </a>
+                        <a
+                          href={COMPANY.phoneAltHref}
+                          className="text-xs text-slate-500 hover:text-[#9a6e04]"
+                        >
+                          {COMPANY.phoneAltDisplay} (Backup)
+                        </a>
+                      </div>
                     </div>
                   </div>
 
@@ -144,7 +153,7 @@ export default function ContactUsPage() {
                   Share Your Project Scope
                 </h2>
                 <p className="text-sm text-slate-600">
-                  Receive a feasibility call and preliminary engineering guidance from our Gurugram team.
+                  Receive a feasibility call and preliminary engineering guidance from our Pan-India team.
                 </p>
               </div>
               <QuoteForm formType="Contact Page Quote Form" />
@@ -154,6 +163,11 @@ export default function ContactUsPage() {
       </section>
 
       <GoldSwooshDivider />
+
+      <PanIndiaScopeBlock
+        title="Services & Tenders You Can Enquire About Pan-India"
+        intro="Call +91 98525-90489 (Primary) or +91 75038-15376 (Backup) for turnkey Design & Build EPC, PMC, hospital, hotel, warehouse, or civil infrastructure proposals."
+      />
 
       <FaqSection title="Project Inquiry & Onboarding FAQs" faqs={HOME_FAQS} />
     </>

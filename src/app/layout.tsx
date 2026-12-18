@@ -31,11 +31,11 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Aamira Infraventure | Builders in Delhi & Gurgaon NCR",
+    default: "Aamira Infraventure | Turnkey Construction Company in India",
     template: "%s",
   },
   description:
-    "Turnkey construction company in Delhi & Gurgaon NCR. Civil engineering, hospitals, hotels, malls, SCO high streets & infra execution by Aamira Infraventure.",
+    "Turnkey construction company in India. Civil construction, PEB warehouses, hospitals, hotels, malls & Design-Build EPC contractors by Aamira Infraventure.",
   authors: [{ name: COMPANY.leadership.name, url: `${SITE_URL}/leadership` }],
   creator: COMPANY.legalName,
   publisher: COMPANY.legalName,

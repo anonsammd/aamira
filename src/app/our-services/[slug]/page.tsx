@@ -1,6 +1,5 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowLeft, ArrowRight, CheckCircle2, Clock, Layers, ShieldCheck } from "lucide-react";
 import { SERVICES, getServiceBySlug } from "@/data/services";
 import { getInsightsBySlugs, getProjectsBySlugs } from "@/lib/content";
@@ -11,7 +10,9 @@ import {
   serviceJsonLd,
 } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
@@ -34,7 +35,7 @@ export async function generateMetadata({
     description: svc.seoDescription,
     path: `/our-services/${svc.slug}`,
     keywords: [svc.primaryKeyword, ...svc.secondaryKeywords],
-    ogImage: svc.image,
+    ogImage: svc.image || undefined,
   });
 }
 
@@ -74,20 +75,17 @@ export default async function ServiceDetailPage({
       {/* Hero Section */}
       <section className="relative overflow-hidden bg-[#061124] pt-36 pb-20 text-white">
         <div className="absolute inset-0">
-          <Image
+          <ArchitecturalFrame
             src={svc.image}
-            alt={`Illustrative architectural render for ${svc.title}`}
-            fill
-            preload
-            fetchPriority="high"
+            alt={`${svc.title} execution across India`}
+            label=""
+            sublabel=""
+            priority
             sizes="100vw"
-            className="hero-image-scale object-cover opacity-30"
+            className="h-full w-full opacity-35"
           />
           <div className="absolute inset-0 hero-scrim" />
         </div>
-        <span className="absolute top-24 right-4 z-10 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200 md:top-auto md:bottom-4 md:right-6">
-          Illustrative image
-        </span>
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
@@ -113,7 +111,7 @@ export default async function ServiceDetailPage({
             <div className="lg:col-span-4">
               <div className="glass-navy rounded-2xl p-5 space-y-3">
                 <div className=" text-[11px] uppercase tracking-widest text-[#d4af37]">
-                  Primary NCR Focus
+                  Primary Pan-India Focus
                 </div>
                 <div className="text-sm font-semibold text-white capitalize">
                   {svc.primaryKeyword}
@@ -156,8 +154,8 @@ export default async function ServiceDetailPage({
 
               <p className="text-sm leading-relaxed text-slate-600">
                 Explore how this capability integrates with our{" "}
-                <Link href="/delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                  Gurgaon and Delhi NCR construction operations
+                <Link href="/pan-india" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                  Pan-India civil construction and EPC operations
                 </Link>
                 {relatedProjects[0] && (
                   <>
@@ -318,18 +316,14 @@ export default async function ServiceDetailPage({
                     className="group flex flex-col sm:flex-row overflow-hidden rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] hover:border-[#d4af37]"
                   >
                     <div className="relative h-44 w-full sm:h-auto sm:w-48 shrink-0">
-                      <Image
+                      <ArchitecturalFrame
                         src={p.image}
-                        alt={p.isIllustrative ? `Illustrative visual for ${p.title}` : p.title}
-                        fill
+                        alt={p.title}
+                        label={p.shortTitle}
+                        sublabel="Site Photography Slot"
                         sizes="(max-width: 640px) 100vw, 200px"
-                        className="object-cover"
+                        className="h-full w-full"
                       />
-                      {p.isIllustrative && (
-                        <span className="absolute right-2 bottom-2 rounded-full border border-white/15 bg-[#061124]/75 px-2 py-0.5 text-[10px] font-medium text-slate-200">
-                          Illustrative image
-                        </span>
-                      )}
                     </div>
                     <div className="p-5 space-y-1.5">
                       <div className=" text-[11px] uppercase text-[#9a6e04]">
@@ -372,17 +366,23 @@ export default async function ServiceDetailPage({
         </div>
       </section>
 
+      <PanIndiaScopeBlock
+        eyebrow={`${svc.title} • Pan-India Capability`}
+        title={`${svc.title} Across North, East, West & South India`}
+        intro={`Aamira Infraventure executes ${svc.primaryKeyword} and ${svc.secondaryKeywords.join(", ")} with single-contract capacity up to Rs. 25 Crore and a 50+ member engineering team.`}
+      />
+
       {/* 7 Service-Specific AEO FAQs */}
       <FaqSection
         title={`${svc.shortTitle} FAQs`}
-        subtitle={`Technical, regulatory, and commercial answers for ${svc.title.toLowerCase()} in Gurgaon and Delhi NCR.`}
+        subtitle={`Technical, regulatory, and commercial answers for ${svc.title.toLowerCase()} across India.`}
         faqs={svc.faqs}
       />
 
       <SharedCTA
         eyebrow={`PLANNING A ${svc.shortTitle.toUpperCase()} PROJECT?`}
         heading={`Build Your ${svc.shortTitle} Asset With Aamira Infraventure`}
-        description="Speak directly with our Gurugram civil engineering team for BOQ guidance, feasibility assessment, and turnkey execution timelines."
+        description="Speak directly with our Pan-India civil engineering team for BOQ guidance, feasibility assessment, and turnkey execution timelines up to Rs. 25 Cr."
       />
     </>
   );

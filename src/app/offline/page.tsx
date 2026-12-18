@@ -33,7 +33,7 @@ export default function OfflinePage() {
 
         <p className="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
           Your device has lost internet connectivity. Once you reconnect,
-          refresh to load the latest pages, or contact our Gurugram engineering
+          refresh to load the latest pages, or contact our Pan-India engineering
           desk directly below.
         </p>
 

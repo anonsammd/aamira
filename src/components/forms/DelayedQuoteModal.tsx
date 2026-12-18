@@ -131,7 +131,7 @@ export function DelayedQuoteModal() {
             <div className="space-y-4">
               <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#0b2249]/80 px-3 py-1 text-xs font-medium text-[#e6c86b]">
                 <ShieldCheck className="h-3.5 w-3.5 text-[#d4af37]" />
-                Delhi &amp; Gurugram Engineering Desk
+                Pan-India Engineering &amp; EPC Desk
               </div>
 
               <h2
@@ -149,7 +149,7 @@ export function DelayedQuoteModal() {
 
               <p className="text-sm leading-relaxed text-[#e6c86b]">
                 Request a structured engineering &amp; cost-feasibility review
-                from our Gurugram team within 1 business day.
+                from our Pan-India engineering team within 1 business day.
               </p>
             </div>
 
@@ -164,7 +164,7 @@ export function DelayedQuoteModal() {
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
-                <span>Serving South Delhi, Central NCR, Gurgaon &amp; North India</span>
+                <span>Serving Commercial, Healthcare, Hospitality &amp; Industrial Sites Pan-India</span>
               </li>
             </ul>
           </div>

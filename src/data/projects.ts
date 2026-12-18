@@ -4,20 +4,23 @@ export interface ProjectItem {
   title: string;
   shortTitle: string;
   category:
-    | "Industrial & Infrastructure"
-    | "Water & Utility Infrastructure"
-    | "Industrial Flooring & Warehousing"
     | "Healthcare Infrastructure"
-    | "Hospitality Infrastructure";
+    | "Hospitality Infrastructure"
+    | "Industrial Flooring & Warehousing"
+    | "Water & Utility Infrastructure"
+    | "Bridges & Public Infrastructure"
+    | "Educational & Institutional"
+    | "Commercial & Banking";
   location: string;
-  client?: string;
-  status: "Completed" | "Delivered Concept & Design" | "Executed Works";
+  client: string;
+  ownerFirm?: string;
+  status: "Completed" | "Ongoing";
   seoTitle: string; // Strictly < 60 chars
   seoDescription: string; // Strictly < 160 chars
   primaryKeyword: string;
-  image: string;
-  isIllustrative?: boolean;
-  legacyThumb: string;
+  image: string; // Empty string "" when real site photography is pending (no AI images)
+  gallery?: string[];
+  legacyThumb?: string;
   summary: string;
   challenge: string;
   solution: string;
@@ -31,268 +34,438 @@ export interface ProjectItem {
 }
 
 export const PROJECTS: ProjectItem[] = [
+  // ========================
+  // ONGOING PROJECTS (PROJECTS RUNNING)
+  // ========================
   {
-    slug: "prefabricated-building-nuppl",
-    oldSlug: "/project/prefabricated-building-nuppl",
-    title: "Construction of Prefabricated Buildings at NUPPL, Ghatampur Site",
-    shortTitle: "NUPPL Ghatampur Prefab Buildings",
-    category: "Industrial & Infrastructure",
-    location: "Ghatampur, Uttar Pradesh",
-    client: "NUPPL Thermal Power Project Site",
-    status: "Executed Works",
-    seoTitle: "Prefabricated Buildings at NUPPL Ghatampur | Aamira",
+    slug: "the-grand-dreams-hotel-kapashera-delhi",
+    oldSlug: "/project/hayaat-hotel-structure-concept-design",
+    title: "The Grand Dreams — Hotel & Banquet Building at GD Hotel, Kapashera, Delhi",
+    shortTitle: "The Grand Dreams (GD Hotel, Kapashera)",
+    category: "Hospitality Infrastructure",
+    location: "GD Hotel, Kapashera, New Delhi",
+    client: "AroraCrest Holdings",
+    ownerFirm: "AroraCrest Holdings",
+    status: "Ongoing",
+    seoTitle: "The Grand Dreams Hotel Construction Delhi | Aamira",
     seoDescription:
-      "Execution of industrial prefabricated buildings at NUPPL Ghatampur site, UP. Fast-track steel & PEB civil infrastructure delivered by Aamira Infraventure.",
-    primaryKeyword: "prefabricated industrial building construction contractor India",
-    image: "/images/projects/nuppl-ghatampur.png",
-    legacyThumb: "/images/projects/nuppl-ghatampur.png",
+      "Ongoing turnkey hotel and banquet construction for The Grand Dreams (AroraCrest Holdings) at GD Hotel, Kapashera, Delhi by Aamira Infraventure.",
+    primaryKeyword: "luxury hotel and hospitality construction contractors in India",
+    image: "/images/projects/grand-dreams-site.png",
+    gallery: [
+      "/images/projects/grand-dreams-site.png",
+      "/images/projects/grand-dreams-concept.jpg",
+    ],
+    legacyThumb: "/images/projects/grand-dreams-concept.jpg",
     summary:
-      "Fast-track design, foundation engineering, and erection of multi-utility prefabricated industrial buildings supporting power-plant operations at the NUPPL Ghatampur site in Uttar Pradesh.",
+      "Active RCC superstructure and hospitality infrastructure execution for The Grand Dreams—a flagship hotel and banquet destination owned by AroraCrest Holdings at GD Hotel, Kapashera, New Delhi.",
     challenge:
-      "Industrial power-project sites require rapid, weather-tight administrative, storage, and operational buildings under tight mobilization schedules without compromising structural wind-load and thermal durability.",
+      "Hospitality and large-span banquet complexes require column-free ballroom geometry, multi-level basement waterproofing, high-load acoustic floor assemblies, and synchronized MEP risers for HVAC, fire-fighting, and kitchen exhausts.",
     solution:
-      "Executed precision RCC plinths and anchor-bolted prefabricated superstructures with insulated wall/roof panels, integrated electrical/HVAC provisions, and industrial-grade site drainage.",
+      "Executing deep foundation and multi-tier RCC structural framing with tower-crane logistics, precision reinforcement detailing, structural 3D concept modeling, and integrated hospitality MEP coordination.",
     highlights: [
-      "Rapid off-site structural fabrication paired with synchronized RCC foundation readiness",
-      "Thermal-insulated sandwich wall and roof cladding suited for peak North Indian summers",
-      "Full compliance with industrial plant safety (EHS) and heavy-site access protocols",
-      "Turnkey electrical, lighting, and utility readiness for immediate site team occupancy",
+      "Large-span column-free banquet halls engineered with high-capacity RCC transfer beams",
+      "Tower-crane assisted vertical construction with strict site EHS and safety barriers",
+      "Dedicated service shafts for centralized VRV/chiller HVAC, kitchen exhaust & fire suppression",
+      "3D structural concept modeling aligned with AroraCrest Holdings hospitality standards",
     ],
     specs: [
-      { label: "Location", value: "Ghatampur, Uttar Pradesh" },
-      { label: "Sector", value: "Industrial & Infrastructure Development" },
-      { label: "Construction System", value: "RCC Plinth + Prefabricated Steel/Panel Structure" },
-      { label: "Execution Scope", value: "Civil Foundations, Erection, Insulation & Utilities" },
+      { label: "Project Name", value: "The Grand Dreams" },
+      { label: "Owner Firm", value: "AroraCrest Holdings" },
+      { label: "Site Location", value: "GD Hotel, Kapashera, Delhi" },
+      { label: "Status", value: "Ongoing (Projects Running)" },
+      { label: "Execution Scope", value: "RCC Structure, Banquet Halls, Basement & MEP Infra" },
     ],
-    updatedAt: "2026-12-15",
-    relatedServiceSlugs: ["design-and-build", "schools-universities-construction"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["hotels-hospitality-construction", "design-and-build"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
   },
   {
-    slug: "laying-di-pipe-line",
-    oldSlug: "/project/laying-di-pipe-line",
-    title: "Laying of Ductile Iron (DI) Water & Utility Pipe Line",
-    shortTitle: "Laying of DI Pipe Line",
-    category: "Water & Utility Infrastructure",
-    location: "North India Infrastructure Corridor",
-    status: "Executed Works",
-    seoTitle: "Ductile Iron (DI) Pipeline Laying Project | Aamira",
+    slug: "rs-healthcare-hospital-dehri-on-son-sasaram",
+    title: "Construction of Hospital Building for RS Healthcare at Dehri-on-Son, Sasaram",
+    shortTitle: "RS Healthcare Hospital, Dehri-on-Son",
+    category: "Healthcare Infrastructure",
+    location: "Dehri-on-Son, Sasaram, Bihar",
+    client: "RS Healthcare",
+    status: "Ongoing",
+    seoTitle: "RS Healthcare Hospital Dehri-on-Son | Aamira Infra",
     seoDescription:
-      "Heavy civil utility execution for Ductile Iron (DI) water pipeline laying, trenching, hydro-testing & thrust blocks by Aamira Infraventure.",
-    primaryKeyword: "ductile iron DI water pipeline laying contractor Delhi NCR",
-    image: "/images/stock/pipeline-infra.jpg",
-    isIllustrative: true,
-    legacyThumb: "/images/projects/di-pipeline.png",
+      "Ongoing multi-specialty hospital construction for RS Healthcare at Dehri-on-Son, Sasaram, Bihar by Aamira Infraventure.",
+    primaryKeyword: "hospital and healthcare construction company in India",
+    image: "/images/projects/rs-healthcare-structure.jpg",
     summary:
-      "End-to-end civil trenching, bedding, alignment, jointing, thrust-block concreting, and hydrostatic pressure testing of high-durability Ductile Iron (DI) water supply pipelines.",
+      "Ongoing multi-specialty hospital building construction for RS Healthcare at Dehri-on-Son, District Sasaram, Bihar—continuing our trusted healthcare partnership after successful delivery in Aurangabad.",
     challenge:
-      "Long-distance DI pipeline corridors demand exact invert-level gradients, soil stabilization during deep trenching, leak-proof push-on/flanged jointing, and zero disruption to adjacent utility lines.",
+      "Delivering a clinical-grade hospital structure in regional Bihar requires reliable material logistics, seismic-compliant RCC framing, and strict adherence to NABH-ready spatial and MEP clearances.",
     solution:
-      "Deployed laser-guided trench excavation, granular sand bedding, precision pipe lowering, RCC thrust blocks at bends/tees, and stage-wise hydrostatic pressure validation before backfilling.",
+      "Deploying Aamira Infraventure's dedicated regional civil and engineering team for continuous RCC framing, wide stretcher corridors, lift-core precision, and pre-planned medical gas and HVAC sleeves.",
     highlights: [
-      "Precision laser-level alignment and compacted sand-cushion pipe bedding",
-      "Engineered RCC thrust blocks at horizontal and vertical bends to resist surge loads",
-      "Strict hydrostatic leak-testing and chlorination/flushing protocols prior to commissioning",
-      "Safe shoring, traffic barricading, and full trench reinstatement",
+      "Repeat institutional order from RS Healthcare following timely Aurangabad hospital delivery",
+      "NABH-aligned clinical circulation with wide OPD, IPD, ICU, and OT floor zoning",
+      "Seismic-resistant RCC frame with dedicated vertical risers for medical gases and power",
+      "Strict quality assurance on concrete mix, reinforcement detailing, and curing cycles",
     ],
     specs: [
-      { label: "Sector", value: "Water & Utility Infrastructure" },
-      { label: "Pipe Material", value: "Ductile Iron (DI) Pressure & Utility Mains" },
-      { label: "QA Standard", value: "IS 8329 / Hydrostatic Pressure Testing" },
-      { label: "Execution Scope", value: "Excavation, Bedding, Jointing, Thrust Blocks & Testing" },
+      { label: "Client", value: "RS Healthcare" },
+      { label: "Location", value: "Dehri-on-Son, Sasaram, Bihar" },
+      { label: "Status", value: "Ongoing (Projects Running)" },
+      { label: "Sector", value: "Healthcare Infrastructure" },
+      { label: "Execution Scope", value: "RCC Superstructure, Clinical Civil & MEP Readiness" },
     ],
-    updatedAt: "2026-12-15",
-    relatedServiceSlugs: ["design-and-build", "residential-high-streets"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["hospitals-healthcare-construction", "construction-consultancy"],
+    relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
   {
-    slug: "warehouse-fm2-flooring-polish-work",
-    oldSlug: "/project/smart-apartment",
-    title: "Warehouse FM2 Superflat Flooring & Concrete Polish Work",
-    shortTitle: "Warehouse FM2 Flooring & Polish",
-    category: "Industrial Flooring & Warehousing",
-    location: "Industrial Logistics Hub",
-    status: "Executed Works",
-    seoTitle: "Warehouse FM2 Flooring & Polish Work | Aamira Infra",
+    slug: "government-school-hostel-awanti-chandauli",
+    title: "Construction of Government School & Hostel Building at Awanti, Chandauli",
+    shortTitle: "Govt. School & Hostel, Chandauli UP",
+    category: "Educational & Institutional",
+    location: "Awanti, District Chandauli, Uttar Pradesh",
+    client: "UP Government",
+    status: "Ongoing",
+    seoTitle: "Govt School & Hostel Construction Chandauli | Aamira",
     seoDescription:
-      "Precision industrial warehouse FM2 superflat flooring, laser-screed concrete & densified polish execution for high-bay logistics hubs by Aamira Infraventure.",
-    primaryKeyword: "industrial warehouse FM2 flooring and polish contractor Gurgaon",
-    image: "/images/stock/warehouse-fm2.jpg",
-    isIllustrative: true,
-    legacyThumb: "/images/projects/warehouse-fm2.png",
+      "Ongoing construction of Government School and Hostel building at Awanti, Chandauli, UP for UP Government by Aamira Infraventure.",
+    primaryKeyword: "school and university campus construction contractors in India",
+    image: "/images/projects/school-campus.jpg",
     summary:
-      "Precision construction and diamond-densified polishing of FM2-tolerance industrial warehouse flooring engineered for high-bay racking and very-narrow-aisle (VNA) MHE forklift traffic.",
+      "Ongoing institutional construction of a Government School and residential Hostel Building at Awanti, District Chandauli, Uttar Pradesh for the UP Government—engineered for student safety, daylighting, and long-term durability.",
     challenge:
-      "Modern high-bay logistics warehouses cannot tolerate slab curling, surface dusting, or micro-undulations that destabilize tall forklifts and heavy pallet racking.",
+      "Public educational and residential hostel campuses demand strict government quality audits, high-durability finishes, hygienic sanitation blocks, and timely milestone execution in semi-urban terrain.",
     solution:
-      "Executed controlled-shrinkage slab pours with steel/armored construction joints, laser-guided flatness verification to FM2 limits, lithium/silicate chemical densification, and multi-grit mechanical polishing.",
+      "Mobilized an on-site civil engineering and skilled masonry team executing foundation, RCC superstructures, classroom wings, dormitory blocks, and utility infrastructure under strict schedule tracking.",
     highlights: [
-      "TR34 FM2 flatness & levelness tolerances suitable for high-rack warehouse operations",
-      "Armored construction joints & dowel-bar load transfer eliminating edge spalling",
-      "Dust-proof, abrasion-resistant silicate-densified mirror-polish surface",
-      "High point-load bearing capacity designed for heavy racking legs and MHE fleets",
+      "Public-sector institutional compliance with NBC fire, ventilation, and daylight norms",
+      "Integrated classroom academic block and multi-capacity residential student hostel",
+      "Heavy-duty sanitary, plumbing, and rainwater drainage infrastructure",
+      "Milestone-driven schedule control aligned with UP Government engineering audits",
     ],
     specs: [
-      { label: "Sector", value: "Industrial Flooring & Warehouse Infrastructure" },
-      { label: "Tolerance Standard", value: "TR34 FM2 Industrial Floor Flatness" },
-      { label: "Surface Treatment", value: "Chemical Densification & Multi-Stage Diamond Polish" },
-      { label: "Application", value: "High-Bay Logistics, 3PL & Manufacturing Hubs" },
+      { label: "Client", value: "UP Government" },
+      { label: "Location", value: "Awanti, Chandauli, Uttar Pradesh" },
+      { label: "Status", value: "Ongoing (Projects Running)" },
+      { label: "Sector", value: "Educational & Institutional Infrastructure" },
+      { label: "Execution Scope", value: "Academic Block, Hostel RCC Structure & Utilities" },
     ],
-    updatedAt: "2026-12-15",
-    relatedServiceSlugs: ["renovation-and-expansion", "malls-retail-construction"],
-    relatedInsightSlugs: ["fm2-superflat-warehouse-flooring-standards-manesar"],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["schools-universities-construction", "design-and-build"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
   },
+
+  // ========================
+  // COMPLETED PROJECTS (PROJECTS DONE)
+  // ========================
   {
-    slug: "milion-hope-hospital",
+    slug: "rs-healthcare-hospital-aurangabad",
     oldSlug: "/project/milion-hope-hospital",
-    title: "Milion Hope Hospital at Aurangabad, Bihar",
-    shortTitle: "Milion Hope Hospital, Aurangabad",
+    title: "Construction of Hospital (UG+6) for RS Healthcare at Aurangabad, Bihar",
+    shortTitle: "RS Healthcare (UG+6), Aurangabad",
     category: "Healthcare Infrastructure",
     location: "Aurangabad, Bihar",
-    client: "Milion Hope Healthcare",
-    status: "Executed Works",
-    seoTitle: "Milion Hope Hospital Construction Bihar | Aamira Infra",
+    client: "RS Healthcare",
+    status: "Completed",
+    seoTitle: "RS Healthcare UG+6 Hospital Aurangabad | Aamira Infra",
     seoDescription:
-      "Healthcare infrastructure construction for Milion Hope Hospital at Aurangabad, Bihar. Clinical civil engineering & MEP-ready hospital execution by Aamira.",
-    primaryKeyword: "hospital and healthcare facility construction company in Delhi NCR",
-    image: "/images/services/hospitals.jpg",
-    isIllustrative: true,
-    legacyThumb: "/images/projects/milion-hope-hospital.png",
+      "Completed UG+6 multi-specialty hospital building for RS Healthcare at Aurangabad, Bihar. End-to-end civil & MEP-ready delivery by Aamira Infraventure.",
+    primaryKeyword: "hospital and healthcare construction company in India",
+    image: "/images/projects/rs-healthcare-aurangabad.jpg",
+    gallery: [
+      "/images/projects/rs-healthcare-aurangabad.jpg",
+      "/images/projects/rs-healthcare-structure.jpg",
+    ],
+    legacyThumb: "/images/projects/rs-healthcare-aurangabad.jpg",
     summary:
-      "Multi-specialty healthcare facility civil construction and infrastructure delivery at Aurangabad, Bihar—engineered for clinical hygiene, patient accessibility, and dependable hospital operations.",
+      "Completed UG+6 multi-specialty hospital building for RS Healthcare at Aurangabad, Bihar—delivered from RCC structural frame through facade cladding, clinical interior readiness, and utility commissioning.",
     challenge:
-      "Regional healthcare infrastructure requires modern clinical layouts, wide bed-circulation shafts, infection-resistant surfaces, and robust utility readiness within disciplined regional supply chains.",
+      "Constructing a 7-level (Lower Ground + 6 floors) acute-care hospital in Aurangabad required deep foundation stability, wide stretcher-accessible lift cores, and seamless coordination of clinical MEP shafts.",
     solution:
-      "Delivered a structured RCC hospital frame with dedicated MEP service shafts, wide fire-compliant staircases, ramped emergency access, and durable clinical-grade civil finishes.",
+      "Delivered a seismic-compliant UG+6 RCC superstructure, weather-resistant ACP & exterior facade, dedicated MEP risers for medical gases and HVAC, fire-compliant staircases, and hygienic clinical finishes.",
     highlights: [
-      "Patient-centric vertical and horizontal circulation for OPD, IPD, and emergency wings",
-      "Pre-planned MEP sleeves for medical gases, HVAC, and backup generator synchronization",
-      "Fire and life-safety compliant stairways and wide stretcher-compatible corridors",
-      "Moisture-protected wet cores and hygienic wall/floor substrate preparation",
+      "Complete UG+6 multi-specialty hospital civil structure and exterior facade delivered on time",
+      "Patient-centric circulation for emergency, OPD, diagnostics, surgical OT, and IPD wards",
+      "Pre-planned MEP sleeves for medical gas pipelines, DG synchronization, and HVAC",
+      "Earned repeat hospital construction mandate from RS Healthcare at Dehri-on-Son",
     ],
     specs: [
+      { label: "Client", value: "RS Healthcare" },
+      { label: "Configuration", value: "UG + 6 Floors (7 Levels)" },
       { label: "Location", value: "Aurangabad, Bihar" },
-      { label: "Sector", value: "Healthcare Infrastructure" },
-      { label: "Facility Type", value: "Multi-Specialty Hospital Building" },
-      { label: "Execution Scope", value: "Civil Structure, Clinical Zoning & Infrastructure Works" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Execution Scope", value: "Civil Structure, Facade, Clinical Zoning & Utilities" },
     ],
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-18",
     relatedServiceSlugs: ["hospitals-healthcare-construction", "construction-consultancy"],
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
   {
     slug: "shalyam-hospital",
     oldSlug: "/project/shalyam-hospital",
-    title: "Shalyam Hospital, Gopalganj",
-    shortTitle: "Shalyam Hospital, Gopalganj",
+    title: "Construction of Hospital Building (G+3) at Gopalganj, Bihar",
+    shortTitle: "Shalyam Hospital (G+3), Gopalganj",
     category: "Healthcare Infrastructure",
     location: "Gopalganj, Bihar",
-    client: "Shalyam Healthcare",
-    status: "Executed Works",
-    seoTitle: "Shalyam Hospital Gopalganj Construction | Aamira Infra",
+    client: "Shalyam Hospital",
+    status: "Completed",
+    seoTitle: "Shalyam Hospital G+3 Gopalganj | Aamira Infraventure",
     seoDescription:
-      "Civil construction & healthcare infra delivery for Shalyam Hospital in Gopalganj, Bihar—engineered for clinical safety & surgical readiness by Aamira.",
-    primaryKeyword: "hospital and healthcare facility construction company in Delhi NCR",
-    image: "/images/projects/shalyam-hospital.png",
-    legacyThumb: "/images/projects/shalyam-hospital.png",
+      "Completed G+3 surgical & acute-care hospital construction for Shalyam Hospital in Gopalganj, Bihar by Aamira Infraventure.",
+    primaryKeyword: "hospital and healthcare construction company in India",
+    image: "/images/projects/shalyam-hospital.jpg",
+    legacyThumb: "/images/projects/shalyam-hospital.jpg",
     summary:
-      "Dedicated healthcare infrastructure build for Shalyam Hospital in Gopalganj, Bihar, delivering resilient structural works, clinical zoning, and MEP-ready surgical and inpatient spaces.",
+      "Completed G+3 surgical and multi-specialty hospital building for Shalyam Hospital in Gopalganj, Bihar—delivering resilient RCC structural works, modern glass & ACP elevation, and clinical-grade interiors.",
     challenge:
-      "Surgical and acute-care hospital facilities demand vibration-free slabs, stringent sanitary drainage gradients, and clean separation of outpatient traffic from sterile operating zones.",
+      "Surgical and acute-care facilities demand vibration-free operating theatre slabs, strict sanitary drainage gradients, and clean separation of outpatient traffic from sterile zones.",
     solution:
-      "Executed high-precision RCC structural work, compartmentalized masonry and service shafts, dedicated diagnostic equipment prep, and durable clinical finishing.",
+      "Executed high-precision G+3 RCC structural framing, architectural glazing and facade detailing, compartmentalized MEP shafts, and barrier-free ambulance and patient entry aprons.",
     highlights: [
-      "Purpose-built surgical and diagnostic floor geometry with clear MEP clearances",
-      "Seismic-resistant reinforced concrete framing with strict material QA checks",
+      "G+3 surgical and diagnostic hospital geometry with clear MEP service clearances",
+      "Modern architectural facade combining structural glazing and perforated CNC panels",
       "Clean utility shaft separation for electrical, medical gas, and plumbing risers",
-      "Smooth ambulance approach, parking apron, and barrier-free patient entry",
+      "Barrier-free patient entry, ramp gradients, and dedicated ambulance bay",
     ],
     specs: [
+      { label: "Client", value: "Shalyam Hospital" },
+      { label: "Configuration", value: "G + 3 Floors" },
       { label: "Location", value: "Gopalganj, Bihar" },
-      { label: "Sector", value: "Healthcare Infrastructure" },
-      { label: "Facility Type", value: "Surgical & Acute-Care Hospital" },
-      { label: "Execution Scope", value: "Civil Superstructure, Clinical Zoning & Finishing" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Execution Scope", value: "Civil Superstructure, Facade & Clinical Finishing" },
     ],
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-18",
     relatedServiceSlugs: ["hospitals-healthcare-construction", "design-and-build"],
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
   {
     slug: "construction-of-staff-accommodation-building",
     oldSlug: "/project/construction-of-staff-accommodation-building",
-    title: "Staff Accommodation Building at Rajgarh Fort for Oberoi Group",
+    title: "Staff Accommodation Building at Rajgarh Fort for Oberoi Group, Khajuraho",
     shortTitle: "Rajgarh Fort Staff Housing (Oberoi)",
     category: "Hospitality Infrastructure",
-    location: "Rajgarh Fort, Madhya Pradesh",
-    client: "Oberoi Group (OBERIO Group)",
-    status: "Executed Works",
+    location: "Rajgarh Fort, Khajuraho, Madhya Pradesh",
+    client: "Stainless Buildtech Pvt. Ltd. (Oberoi Group)",
+    status: "Completed",
     seoTitle: "Oberoi Group Rajgarh Fort Staff Building | Aamira Infra",
     seoDescription:
-      "Staff accommodation construction at Rajgarh Fort for Oberoi Group. Precision hospitality back-of-house civil works delivered by Aamira Infraventure.",
-    primaryKeyword: "luxury hotel and hospitality construction contractors in Gurgaon",
-    image: "/images/projects/oberoi-rajgarh-fort.png",
-    legacyThumb: "/images/projects/oberoi-rajgarh-fort.png",
+      "Completed staff accommodation building at Rajgarh Fort for Oberoi Group in Khajuraho, MP. Luxury hospitality civil works by Aamira Infraventure.",
+    primaryKeyword: "luxury hotel and hospitality construction contractors in India",
+    image: "/images/projects/oberoi-rajgarh-fort.jpg",
+    gallery: [
+      "/images/projects/oberoi-rajgarh-fort.jpg",
+      "/images/projects/oberoi-rajgarh-aerial.jpg",
+    ],
+    legacyThumb: "/images/projects/oberoi-rajgarh-fort.jpg",
     summary:
-      "Civil construction and finishing of dedicated hospitality staff accommodation infrastructure at Rajgarh Fort for the Oberoi Group, upholding five-star safety, durability, and heritage-site discipline.",
+      "Completed civil construction and finishing of dedicated hospitality staff accommodation wings at Rajgarh Fort, Khajuraho, Madhya Pradesh for the Oberoi Group (through Stainless Buildtech Pvt. Ltd.).",
     challenge:
       "Executing institutional-grade residential quarters near a luxury heritage fort resort required strict site-cleanliness protocols, zero disruption to surrounding heritage fabric, and five-star operator QA compliance.",
     solution:
-      "Mobilized disciplined site teams to deliver robust RCC residential blocks, multi-layer wet-area waterproofing, durable ventilation-friendly finishes, and reliable plumbing/electrical networks.",
+      "Mobilized disciplined site teams to deliver symmetrical multi-wing RCC residential blocks, landscaped central courtyard paving, multi-layer wet-area waterproofing, and durable MEP utility cores.",
     highlights: [
       "Executed to stringent luxury hospitality group EHS and quality benchmarks",
       "Heritage-sensitive site logistics, dust suppression, and material staging",
       "Durable residential utility cores engineered for round-the-clock staff occupancy",
-      "Comprehensive waterproofing and weather-resistant exterior envelope",
+      "Interlocking paver driveway, perimeter boundary wall, and weather-resistant exterior envelope",
     ],
     specs: [
-      { label: "Location", value: "Rajgarh Fort" },
-      { label: "Client", value: "Oberoi Group" },
+      { label: "Location", value: "Rajgarh Fort, Khajuraho, MP" },
+      { label: "Client", value: "Stainless Buildtech Pvt. Ltd. / Oberoi Group" },
+      { label: "Status", value: "Completed (Projects Done)" },
       { label: "Sector", value: "Hospitality Infrastructure" },
-      { label: "Execution Scope", value: "Civil Construction, Waterproofing & Utility Finishes" },
+      { label: "Execution Scope", value: "RCC Blocks, Waterproofing, Roads & Finishing" },
     ],
-    updatedAt: "2026-12-15",
-    relatedServiceSlugs: ["hotels-hospitality-construction", "design-and-build"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["hotels-hospitality-construction", "residential-high-streets"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
   },
   {
-    slug: "hayaat-hotel-structure-concept-design",
-    oldSlug: "/project/hayaat-hotel-structure-concept-design",
-    title: "Hayaat / Hyatt Hotel Structure Concept Design",
-    shortTitle: "Hayaat Hotel Structure Concept",
-    category: "Hospitality Infrastructure",
-    location: "North India Hospitality Corridor",
-    client: "Hospitality Development Group",
-    status: "Delivered Concept & Design",
-    seoTitle: "Hayaat Hotel Structure Concept Design | Aamira Infra",
+    slug: "warehouse-fm2-flooring-polish-work",
+    oldSlug: "/project/smart-apartment",
+    title: "Warehouse Dust-Proof FM2 Superflat Flooring & Polish Work at Ghaziabad",
+    shortTitle: "Warehouse FM2 Flooring, Ghaziabad",
+    category: "Industrial Flooring & Warehousing",
+    location: "Ghaziabad, Uttar Pradesh",
+    client: "LM Steel",
+    status: "Completed",
+    seoTitle: "Warehouse FM2 Flooring & Polish Ghaziabad | Aamira",
     seoDescription:
-      "Structural concept design and engineering planning for Hayaat Hotel—optimizing guestroom grids, long-span banquets & basement parking by Aamira Infraventure.",
-    primaryKeyword: "luxury hotel and hospitality construction contractors in Gurgaon",
-    image: "/images/services/hotels.jpg",
-    isIllustrative: true,
-    legacyThumb: "/images/projects/hyatt-concept.png",
+      "Completed warehouse dust-proof FM2 superflat flooring & concrete polish work for LM Steel at Ghaziabad, UP by Aamira Infraventure.",
+    primaryKeyword: "PEB and industrial warehouse construction company India",
+    image: "/images/projects/warehouse-fm2.jpg",
+    legacyThumb: "/images/projects/warehouse-fm2.jpg",
     summary:
-      "Comprehensive structural concept engineering and architectural grid planning for a modern hospitality development—balancing column-free banquet halls with efficient multi-story guestroom towers.",
+      "Completed precision construction and diamond-densified polishing of dust-proof FM2-tolerance industrial warehouse flooring for LM Steel at Ghaziabad, Uttar Pradesh—engineered for heavy steel storage and forklift traffic.",
     challenge:
-      "Hospitality towers require transitioning wide column-free lobby and banquet spans at podium levels into tight, repetitive modular room grids above without excessive transfer-beam depth or steel waste.",
+      "Heavy industrial and steel warehouses cannot tolerate slab curling, surface dusting, or micro-undulations under high point loads and continuous material-handling equipment (MHE) movement.",
     solution:
-      "Engineered an optimized structural concept incorporating transfer girders, efficient vertical core placement for guest/service lifts, and pre-coordinated MEP riser zones.",
+      "Executed controlled-shrinkage slab pours with armored construction joints, laser-guided flatness verification to TR34 FM2 limits, lithium/silicate chemical densification, and multi-grit mechanical polishing.",
     highlights: [
-      "Optimized podium-to-tower structural load transfer minimizing capex per key",
-      "Column-free banquet, pre-function, and grand lobby spatial geometry",
-      "Dedicated back-of-house service cores and basement plant-room clear heights",
-      "Seismic compliance and value-engineered concrete/rebar consumption ratios",
+      "TR34 FM2 flatness & levelness tolerances suitable for high-bay warehouse operations",
+      "Armored construction joints & dowel-bar load transfer eliminating edge spalling",
+      "Dust-proof, abrasion-resistant silicate-densified mirror-polish surface",
+      "High point-load bearing capacity engineered for LM Steel industrial warehousing",
     ],
     specs: [
-      { label: "Sector", value: "Hospitality Design & Structural Planning" },
-      { label: "Deliverable", value: "Structural Concept & Load-Transfer Planning" },
-      { label: "Focus", value: "Long-Span Banquets + Efficient Room Tower Grid" },
-      { label: "Status", value: "Concept Design Delivered" },
+      { label: "Client", value: "LM Steel" },
+      { label: "Location", value: "Ghaziabad, Uttar Pradesh" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Tolerance Standard", value: "TR34 FM2 Industrial Floor Flatness" },
+      { label: "Surface Treatment", value: "Chemical Densification & Multi-Stage Diamond Polish" },
     ],
-    updatedAt: "2026-12-15",
-    relatedServiceSlugs: ["hotels-hospitality-construction", "construction-consultancy"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["renovation-and-expansion", "malls-retail-construction"],
+    relatedInsightSlugs: ["fm2-superflat-warehouse-flooring-standards-india"],
+  },
+  {
+    slug: "laying-di-pipe-line",
+    oldSlug: "/project/laying-di-pipe-line",
+    title: "Laying of 100mm I/D DI Water Supply Pipeline & JJM Tap Connections, Faridabad",
+    shortTitle: "DI Water Pipeline (JJM), Faridabad",
+    category: "Water & Utility Infrastructure",
+    location: "Faridabad, Haryana",
+    client: "Sarvo Technologies Limited",
+    status: "Completed",
+    seoTitle: "100mm DI Water Pipeline Laying Faridabad | Aamira",
+    seoDescription:
+      "Completed laying of 100mm I/D DI/CI water supply pipeline & functional household tap connections under JJM (PHD) Faridabad for Sarvo Technologies.",
+    primaryKeyword: "civil construction and infrastructure contractors in India",
+    image: "/images/projects/di-pipeline.jpg",
+    legacyThumb: "/images/projects/di-pipeline.jpg",
+    summary:
+      "Completed civil trenching, laying of 100 mm I/D Ductile Iron (DI) / Cast Iron (CI) water supply pipelines, and Functional Household Tap Connections (FHTC) under Jal Jeevan Mission (JJM - PHD) at Faridabad, Haryana for Sarvo Technologies Limited.",
+    challenge:
+      "Active urban and semi-urban pipeline corridors demand exact invert-level gradients, safe rock/concrete breaking, leak-proof jointing, zero disruption to existing utilities, and clean road reinstatement.",
+    solution:
+      "Deployed hydraulic breakers and laser-guided trench excavation, granular sand bedding, precision 100mm DI pipe jointing, RCC thrust blocks, hydrostatic pressure testing, and household tap commissioning.",
+    highlights: [
+      "100 mm I/D DI/CI water supply mains laid with precision laser-level alignment",
+      "Functional Household Tap Connections (FHTC) delivered under Jal Jeevan Mission (JJM)",
+      "Engineered RCC thrust blocks at bends and strict hydrostatic leak testing",
+      "Safe shoring, traffic barricading, and full surface reinstatement",
+    ],
+    specs: [
+      { label: "Client", value: "Sarvo Technologies Limited" },
+      { label: "Location", value: "Faridabad, Haryana (JJM - PHD)" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Pipe Spec", value: "100 mm I/D Ductile Iron (DI) / CI Mains" },
+      { label: "Execution Scope", value: "Excavation, Bedding, Jointing, Testing & Tap Connections" },
+    ],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["design-and-build", "residential-high-streets"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+  },
+  {
+    slug: "slrb-bridges-north-koel-canal-aurangabad",
+    title: "Construction of 2 No. SLRB Bridges at North Koel Canal, Aurangabad, Bihar",
+    shortTitle: "2 No. SLRB Bridges, North Koel Canal",
+    category: "Bridges & Public Infrastructure",
+    location: "North Koel Canal, Aurangabad, Bihar",
+    client: "KAVARI Engineering Projects Pvt. Ltd. (Central Govt. Project)",
+    status: "Completed",
+    seoTitle: "2 No. SLRB Bridges North Koel Canal Bihar | Aamira",
+    seoDescription:
+      "Completed construction of 2 Single Lane Road Bridges (SLRB) at North Koel Canal, Aurangabad, Bihar (Central Government Project) by Aamira Infraventure.",
+    primaryKeyword: "civil construction and infrastructure contractors in India",
+    image: "/images/projects/slrb-bridge.jpg",
+    summary:
+      "Completed heavy civil construction of 2 No. Single Lane Road Bridges (SLRB) across the North Koel Canal in Aurangabad, Bihar under a Central Government infrastructure project for KAVARI Engineering Projects Pvt. Ltd.",
+    challenge:
+      "Canal bridge construction requires hydraulic scour protection, deep abutment and pier foundations adjacent to active water channels, and strict Central Government structural load compliance.",
+    solution:
+      "Executed controlled dewatering, deep RCC abutments and piers, deck slab concreting, expansion joints, and approach road embankments with rigorous cube-strength and reinforcement testing.",
+    highlights: [
+      "Central Government canal infrastructure project executed to IRC bridge standards",
+      "2 complete Single Lane Road Bridges (SLRB) with RCC abutments, piers & deck slabs",
+      "Hydraulic wing walls, apron protection, and approach road stabilization",
+      "Zero-compromise structural concrete QA/QC and safety compliance",
+    ],
+    specs: [
+      { label: "Client", value: "KAVARI Engineering Projects Pvt. Ltd." },
+      { label: "Project Type", value: "Central Government Canal Bridge Project" },
+      { label: "Location", value: "North Koel Canal, Aurangabad, Bihar" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Execution Scope", value: "2 No. SLRB Bridges, Abutments, Decks & Approaches" },
+    ],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["design-and-build", "construction-consultancy"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+  },
+  {
+    slug: "seth-mr-jaipuriya-school-lucknow",
+    title: "Civil & Plumbing Works for Seth MR Jaipuriya School, Gomati Nagar, Lucknow",
+    shortTitle: "Seth MR Jaipuriya School, Lucknow",
+    category: "Educational & Institutional",
+    location: "Gomati Nagar, Lucknow, Uttar Pradesh",
+    client: "Raj Wood Interior Ltd.",
+    status: "Completed",
+    seoTitle: "Seth MR Jaipuriya School Lucknow Civil Works | Aamira",
+    seoDescription:
+      "Completed civil construction & plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow, UP by Aamira Infraventure.",
+    primaryKeyword: "school and university campus construction contractors in India",
+    image: "/images/services/schools-universities.jpg",
+    summary:
+      "Completed precision civil and institutional plumbing works for Seth MR Jaipuriya School at Gomati Nagar, Lucknow, Uttar Pradesh for Raj Wood Interior Ltd.",
+    challenge:
+      "K-12 school campuses require child-safe circulation, leak-proof high-capacity restroom blocks, acoustic classroom partitions, and strict adherence to academic-session handover deadlines.",
+    solution:
+      "Delivered high-grade masonry, plastering, waterproofing, concealed & shafted plumbing networks, and sanitary fixtures synchronized with interior fit-out schedules.",
+    highlights: [
+      "Executed within tight academic-calendar milestones in Gomati Nagar, Lucknow",
+      "High-capacity institutional plumbing, drainage & multi-layer wet-area waterproofing",
+      "Seamless coordination with interior and woodworking teams for zero rework",
+      "Child-safe, durable civil finishes engineered for high daily student footfall",
+    ],
+    specs: [
+      { label: "Client", value: "Raj Wood Interior Ltd." },
+      { label: "Institution", value: "Seth MR Jaipuriya School" },
+      { label: "Location", value: "Gomati Nagar, Lucknow, UP" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Execution Scope", value: "Civil Works, Waterproofing & Institutional Plumbing" },
+    ],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["schools-universities-construction", "renovation-and-expansion"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+  },
+  {
+    slug: "hsbc-bank-vault-room-lajpat-nagar-delhi",
+    title: "Construction of High-Security Vault Room for HSBC Bank, Lajpat Nagar, New Delhi",
+    shortTitle: "HSBC Bank Vault Room, New Delhi",
+    category: "Commercial & Banking",
+    location: "Lajpat Nagar, New Delhi",
+    client: "Raj Wood Interior Ltd.",
+    status: "Completed",
+    seoTitle: "HSBC Bank Vault Room Construction Delhi | Aamira",
+    seoDescription:
+      "Completed high-security reinforced concrete vault room construction for HSBC Bank at Lajpat Nagar, New Delhi by Aamira Infraventure.",
+    primaryKeyword: "turnkey construction company in India",
+    image: "/images/projects/bank-vault.jpg",
+    summary:
+      "Completed high-security, heavy-reinforcement concrete vault room construction for HSBC Bank at Lajpat Nagar, New Delhi—executed to stringent banking security and structural load specifications.",
+    challenge:
+      "Banking vault rooms require ultra-dense double-mat steel reinforcement, high-grade M40+ concrete pours, precision embedded anchor plates for vault doors, and strict security confidentiality in an active urban commercial zone.",
+    solution:
+      "Executed heavy-gauge rebar fabrication, vibration-compacted monolithic concrete walls and slabs, precision vault-door frame grouting, and acoustic/fire-rated commercial finishing.",
+    highlights: [
+      "High-security banking vault specification with dense double-layer reinforcement",
+      "Monolithic high-strength concrete walls, floor, and roof slab execution",
+      "Precision alignment for heavy-duty armored vault door installation",
+      "Completed cleanly inside an active commercial building in Lajpat Nagar, New Delhi",
+    ],
+    specs: [
+      { label: "Client", value: "Raj Wood Interior Ltd." },
+      { label: "End User", value: "HSBC Bank" },
+      { label: "Location", value: "Lajpat Nagar, New Delhi" },
+      { label: "Status", value: "Completed (Projects Done)" },
+      { label: "Execution Scope", value: "High-Security RCC Vault Structure & Finishing" },
+    ],
+    updatedAt: "2026-12-18",
+    relatedServiceSlugs: ["commercial-high-streets", "renovation-and-expansion"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
   },
 ];
+
+export const COMPLETED_PROJECTS = PROJECTS.filter((p) => p.status === "Completed");
+export const ONGOING_PROJECTS = PROJECTS.filter((p) => p.status === "Ongoing");
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
   return PROJECTS.find((p) => p.slug === slug);

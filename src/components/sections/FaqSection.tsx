@@ -14,7 +14,7 @@ interface FaqSectionProps {
 
 export function FaqSection({
   title = "Frequently Asked Questions",
-  subtitle = "Direct engineering, commercial, and execution answers for Delhi NCR promoters & partners.",
+  subtitle = "Direct engineering, commercial, and execution answers for Pan-India promoters & partners.",
   faqs,
   theme = "light",
 }: FaqSectionProps) {

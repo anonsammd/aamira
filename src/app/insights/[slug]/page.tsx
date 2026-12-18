@@ -128,9 +128,9 @@ export default async function InsightArticlePage({
             ))}
 
             <p className="border-t border-[#e2dfd7] pt-6 text-sm leading-relaxed text-slate-600">
-              Planning a build in{" "}
-              <Link href="/delhi-ncr" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
-                Gurgaon or Delhi NCR
+              Planning a build{" "}
+              <Link href="/pan-india" className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]">
+                anywhere in India
               </Link>
               ? Explore our{" "}
               {relatedServices.map((svc, idx) => (

@@ -6,18 +6,19 @@ import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import { DeliveryComparisonInteractive } from "@/components/sections/DeliveryComparisonInteractive";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Joint Venture & Land Partnerships Delhi NCR | Aamira",
+  title: "Joint Venture & Land Partnerships India | Aamira Infra",
   description:
-    "Joint venture land development partners in Delhi, South Delhi & Gurgaon NCR. Partner with Aamira Infraventure across commercial & institutional builds.",
+    "Joint venture land development partners across India. Partner with Aamira Infraventure for commercial, hospitality, healthcare & institutional builds.",
   path: "/partnership",
   keywords: [
-    "joint venture land development partners in South Delhi and Gurgaon",
-    "real estate JV developer Delhi NCR",
+    "joint venture land development partners in India",
+    "real estate JV developer India",
     "construction strategic partnership India",
   ],
 });
@@ -46,7 +47,7 @@ export default function PartnershipPage() {
             </h1>
             <BlueprintRule />
             <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-              We partner with landowners, private investors, healthcare/educational trusts, and architectural studios across Gurgaon and Delhi NCR to transform under-utilized land and briefs into commercially resilient landmarks.
+              We partner with landowners, private investors, healthcare/educational trusts, and architectural studios across India to transform under-utilized land and briefs into commercially resilient landmarks.
             </p>
           </div>
         </div>
@@ -66,7 +67,7 @@ export default function PartnershipPage() {
                 Development &amp; Investment Partnerships
               </h2>
               <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-                Own a prime commercial, SCO, hospitality, or mixed-use plot in Gurugram or Delhi NCR? We collaborate on Joint Venture (JV) / Joint Development models—handling feasibility, bylaw/FAR optimization, Design &amp; Build delivery, and asset value creation without burdening landowners with execution risk.
+                Own a prime commercial, hospitality, healthcare, or mixed-use plot anywhere in India? We collaborate on Joint Venture (JV) / Joint Development models—handling feasibility, bylaw/FAR optimization, Design &amp; Build delivery, and asset value creation without burdening landowners with execution risk.
               </p>
               <Link
                 href="/contact-us"
@@ -108,7 +109,7 @@ export default function PartnershipPage() {
                 For Business Enquiries &amp; Land Proposals
               </h3>
               <p className="text-sm text-slate-600">
-                Direct Gurugram Office &bull; {COMPANY.corporateOffice.street}, {COMPANY.corporateOffice.city}
+                Pan-India Engineering Desk &bull; {COMPANY.corporateOffice.street}, {COMPANY.corporateOffice.state}
               </p>
             </div>
             <div className="flex flex-wrap gap-3 text-xs">
@@ -129,10 +130,10 @@ export default function PartnershipPage() {
 
           <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 space-y-3">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249]">
-              Joint Venture Land Development &amp; Institutional Execution Alliances in Delhi NCR
+              Joint Venture Land Development &amp; Institutional Execution Alliances Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              Whether structuring joint venture land development partnerships in South Delhi, West Delhi, Dwarka, and Gurugram for SCO commercial high streets and mixed-use retail plazas, or collaborating as a turnkey construction partner for hospitals, hospitality resorts, and university campuses across North India, Aamira Infraventure brings transparent BOQ feasibility, MCD/DTCP/HSVP technical alignment, and director-led execution accountability.
+              Whether structuring joint venture land development partnerships across India for commercial high streets and mixed-use retail plazas, or collaborating as a turnkey construction partner for hospitals, hospitality resorts, and university campuses nationwide, Aamira Infraventure brings transparent BOQ feasibility, statutory technical alignment, and director-led execution accountability up to {COMPANY.contractCapacity}.
             </p>
           </GsapReveal>
 
@@ -141,6 +142,11 @@ export default function PartnershipPage() {
       </section>
 
       <GoldSwooshDivider />
+
+      <PanIndiaScopeBlock
+        title="Asset Verticals Covered Under Joint Venture & Turnkey Alliances"
+        intro="Landowners, institutional trusts, and architectural practices partner with Aamira Infraventure across commercial, healthcare, hospitality, and industrial developments Pan-India."
+      />
 
       <FaqSection title="Partnership & Joint Venture FAQs" faqs={PARTNERSHIP_FAQS} />
 

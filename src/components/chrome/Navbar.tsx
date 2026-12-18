@@ -19,11 +19,11 @@ import { cn } from "@/lib/utils";
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
-  { label: "Projects", href: "/projects" },
-  { label: "Delhi NCR", href: "/delhi-ncr" },
+  { label: "Projects Done", href: "/projects/done" },
+  { label: "Projects Running", href: "/projects/running" },
+  { label: "Pan-India", href: "/pan-india" },
   { label: "Partnership", href: "/partnership" },
   { label: "Leadership", href: "/leadership" },
-  { label: "Insights", href: "/insights" },
 ];
 
 export function Navbar() {
@@ -108,7 +108,7 @@ export function Navbar() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-1.5">
           <div className="flex items-center gap-5">
             <span className="font-medium tracking-wide text-[#e6c86b]">
-              Gurugram &bull; Delhi NCR &bull; North India
+              Pan-India &bull; Turnkey EPC &bull; Up to Rs. 25 Cr
             </span>
             <span className="text-slate-400">{COMPANY.hours}</span>
           </div>

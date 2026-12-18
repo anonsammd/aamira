@@ -14,21 +14,23 @@ import {
   GsapReveal,
   ParallaxFrame,
 } from "@/components/motion/MotionPrimitives";
+import { OurTeamSection } from "@/components/sections/OurTeamSection";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Leadership | Mr. Manish Rai – Aamira Infraventure",
+  title: "Leadership & Team | Mr. Manish Kumar Rai – Aamira",
   description:
-    "Meet Mr. Manish Rai, Founder & Director of Aamira Infraventure Pvt. Ltd. — 14+ years driving civil construction, infra & turnkey execution in Delhi NCR.",
+    "Meet Mr. Manish Kumar Rai, Founder & Director of Aamira Infraventure Pvt. Ltd. — 14+ years leading Pan-India civil construction, PEB & turnkey EPC projects.",
   path: "/leadership",
   ogImage: COMPANY.leadership.image,
   keywords: [
-    "Manish Rai Aamira Infraventure",
-    "construction leadership Gurgaon",
-    "best real estate and civil infrastructure developer in Gurugram",
+    "Manish Kumar Rai Aamira Infraventure",
+    "turnkey construction company in India",
+    "civil construction and infrastructure contractors in India",
   ],
 });
 
@@ -117,6 +119,13 @@ export default function LeadershipPage() {
         </div>
       </section>
 
+      <OurTeamSection showCta={false} />
+
+      <PanIndiaScopeBlock
+        title="Director-Led Civil, PEB & Infrastructure Execution Across India"
+        intro="Mr. Manish Kumar Rai oversees engineering QA/QC, BOQ cost control, and on-site execution across every commercial, healthcare, hospitality, and industrial project."
+      />
+
       <GoldSwooshDivider />
 
       <section className="bg-[#f8f7f3] py-24 text-[#0f172a]">
@@ -173,6 +182,13 @@ export default function LeadershipPage() {
           </GsapReveal>
         </div>
       </section>
+
+      <OurTeamSection showCta={false} />
+
+      <PanIndiaScopeBlock
+        title="Director-Led Civil, PEB & Infrastructure Execution Across India"
+        intro="Mr. Manish Kumar Rai oversees engineering QA/QC, BOQ cost control, and on-site execution across every commercial, healthcare, hospitality, and industrial project."
+      />
 
       <GoldSwooshDivider />
 

@@ -42,7 +42,7 @@ export default function OpenGraphImage() {
               color: "#CBD5E1",
             }}
           >
-            GURUGRAM &bull; DELHI NCR
+            PAN-INDIA &bull; TURNKEY EPC &amp; INFRASTRUCTURE
           </div>
         </div>
 
@@ -80,7 +80,7 @@ export default function OpenGraphImage() {
           }}
         >
           <div>aamirainfraventure.com</div>
-          <div>+91 75038-15376 &bull; info@aamirainfra.com</div>
+          <div>+91 98525-90489 &bull; info@aamirainfra.com</div>
         </div>
       </div>
     ),

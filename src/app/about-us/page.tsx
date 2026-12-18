@@ -12,19 +12,21 @@ import {
 } from "@/components/motion/MotionPrimitives";
 import { GiantTypeBanner } from "@/components/home/GiantTypeBanner";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { OurTeamSection } from "@/components/sections/OurTeamSection";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "About Aamira Infraventure | Delhi & Gurgaon Builders",
+  title: "About Aamira Infraventure | Pan-India EPC & Builders",
   description:
-    "About Aamira Infraventure Pvt. Ltd. — turnkey civil construction, real estate development & infrastructure firm serving Delhi, Gurgaon & North India.",
+    "About Aamira Infraventure Pvt. Ltd. (MR Infratech Projects, Est. 2018) — Pan-India turnkey civil construction, PEB & infrastructure up to Rs. 25 Cr.",
   path: "/about-us",
   keywords: [
-    "Aamira Infraventure Pvt Ltd",
-    "construction company in Delhi and Gurgaon",
-    "civil construction and infrastructure contractors in Delhi NCR",
+    "turnkey construction company in India",
+    "civil construction and infrastructure contractors in India",
+    "design and build EPC contractors in India",
   ],
 });
 
@@ -65,8 +67,8 @@ export default function AboutUsPage() {
               <div className="relative">
                 <ParallaxFrame className="relative h-80 w-full overflow-hidden rounded-3xl border border-[#d4af37]/30 shadow-2xl">
                   <Image
-                    src="/images/services/construction-consultancy.jpg"
-                    alt="Illustrative architectural render of engineering and site planning"
+                    src="/images/team/our-strength-team.jpg"
+                    alt="Aamira Infraventure 50+ member engineering and field workforce in India"
                     fill
                     preload
                     fetchPriority="high"
@@ -75,7 +77,7 @@ export default function AboutUsPage() {
                   />
                 </ParallaxFrame>
                 <span className="absolute right-3 bottom-3 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
-                  Illustrative image
+                  Our Strength, Our Team
                 </span>
               </div>
             </div>
@@ -211,17 +213,24 @@ export default function AboutUsPage() {
           {/* Regional & Engineering Specialization */}
           <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-4">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
-              Civil Construction, Turnkey Contracting &amp; Real Estate Development Across Delhi NCR
+              Civil Construction, PEB &amp; Turnkey EPC Execution Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-700">
-              Headquartered on Mehrauli Road in Gurugram, Aamira Infraventure operates as a turnkey construction company in Gurgaon and Delhi NCR—delivering design and build civil contracts, independent construction project management consultancy (PMC), NDT structural auditing and commercial building retrofitting, and landowner joint venture development across Haryana, Delhi, Uttar Pradesh, and Bihar.
+              Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure Private Limited operates as a Pan-India turnkey construction company—delivering single-contract civil, electrical, and mechanical works up to {COMPANY.contractCapacity} with a dedicated {COMPANY.teamStrength}.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              Whether serving as hospital and healthcare facility builders, luxury hotel construction contractors in Gurgaon, shopping mall and SCO commercial high-street builders, educational campus contractors, or industrial warehouse FM2 superflat flooring specialists in IMT Manesar, our focus stays fixed on seismic Zone-IV structural integrity and transparent milestone handover.
+              From multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality projects (The Grand Dreams for AroraCrest Holdings, Oberoi Group Rajgarh Fort), and Central Government SLRB canal bridges to TR34 FM2 warehouse flooring, DI water supply pipelines, and K-12 school campuses, our focus stays fixed on minimizing Total Cost of Ownership (TCO), zero-compromise EHS safety, and timely handover.
             </p>
           </GsapReveal>
         </div>
       </section>
+
+      <OurTeamSection />
+
+      <PanIndiaScopeBlock
+        title="Full-Scope Civil, PEB & Turnkey Construction Capabilities Across India"
+        intro="From single-window Design & Build EPC contracts up to Rs. 25 Crore to specialized hospital, hotel, bridge, and FM2 warehouse execution, our 50+ member team mobilizes nationwide."
+      />
 
       <GiantTypeBanner />
 

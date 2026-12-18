@@ -13,7 +13,7 @@ export interface ServiceItem {
   seoDescription: string; // Strictly < 160 chars
   primaryKeyword: string;
   secondaryKeywords: string[];
-  image: string;
+  image: string; // Empty string "" until real site photography is added (no AI images)
   heroSummary: string;
   geoAnswerBlock: string;
   longOverview: string[];
@@ -35,82 +35,73 @@ export const SERVICES: ServiceItem[] = [
     title: "Design & Build",
     shortTitle: "Design & Build",
     category: "Core Execution",
-    seoTitle: "Design & Build Firm in Gurgaon & Delhi NCR | Aamira",
+    seoTitle: "Design & Build EPC Contractors in India | Aamira Infra",
     seoDescription:
-      "Turnkey design and build construction firm in Gurgaon & Delhi NCR. Single-window engineering, structural execution & timely handover by Aamira Infraventure.",
-    primaryKeyword: "design and build construction firm in Gurugram",
+      "Turnkey design and build EPC contractors in India. Single-window civil, PEB, MEP engineering & timely handover up to Rs. 25 Cr by Aamira Infraventure.",
+    primaryKeyword: "design and build EPC contractors in India",
     secondaryKeywords: [
-      "turnkey construction company in Gurgaon and Delhi NCR",
-      "single window construction contractor Delhi NCR",
+      "turnkey construction company in India",
+      "civil construction and infrastructure contractors in India",
+      "single window EPC construction contractor India",
     ],
     image: "/images/services/design-and-build.jpg",
     heroSummary:
-      "Integrated single-point architectural coordination, structural engineering, and turnkey construction delivery across Gurgaon and Delhi NCR.",
+      "Integrated single-point architectural coordination, structural engineering, and turnkey Design & Build EPC construction delivery across India.",
     geoAnswerBlock:
-      "Aamira Infraventure provides end-to-end Design & Build services in Gurugram and Delhi NCR, unifying concept planning, structural RCC/PEB engineering, MEP coordination, procurement, and turnkey civil execution under one accountable contract to eliminate cost overruns and schedule delays.",
+      "Aamira Infraventure is a Pan-India Design & Build EPC contractor delivering turnkey construction up to Rs. 25 Crore per contract, unifying concept planning, RCC and PEB structural engineering, MEP coordination, procurement, and civil execution under one accountable contract.",
     longOverview: [
-      "Fragmented contracting creates friction between architects, structural consultants, and civil contractors—resulting in variation claims and handover delays across Delhi NCR developments. Our integrated Design & Build model places planning, engineering value-analysis, statutory coordination, and site execution under a single leadership team.",
-      "Operating from Mehrauli Road in Gurugram, we serve institutional, commercial, hospitality, healthcare, and industrial clients seeking predictable budgets, IS-code seismic Zone-IV structural rigor, and transparent milestone governance from excavation to occupancy.",
+      "Fragmented contracting creates friction between architects, structural consultants, MEP vendors, and labor-only civil contractors—resulting in variation claims and handover delays across India. As one of the trusted design and build EPC contractors in India, Aamira Infraventure places planning, value engineering, statutory coordination, and site execution under a single leadership team.",
+      "Backed by our heritage from MR Infratech Projects (Est. 2018) and a 50+ member permanent engineering and field workforce, we serve industrial, healthcare, hospitality, commercial, and institutional clients across India seeking predictable budgets, IS-code structural rigor, and transparent milestone governance from excavation to handover.",
     ],
     deliverables: [
-      { label: "Concept & Structural Engineering", detail: "Feasibility, soil testing coordination, seismic Zone-IV RCC/steel design, and clash-free MEP integration." },
+      { label: "Concept & Structural Engineering", detail: "Feasibility, geotechnical coordination, IS-code RCC/PEB design, and clash-free MEP integration." },
       { label: "Procurement & Cost Lock", detail: "BOQ optimization, direct mill steel/cement sourcing, and transparent milestone-linked billing." },
-      { label: "Turnkey Site Execution", detail: "Full civil superstructure, facade glazing, waterproofing, utilities, and interior fit-out." },
+      { label: "Turnkey Site Execution", detail: "Full civil superstructure, PEB steel erection, facade glazing, waterproofing, utilities, and interior fit-out." },
       { label: "QA/QC & Commissioning", detail: "Cube testing, rebar inspection, fire/life-safety readiness, and as-built handover dossiers." },
     ],
     specsTable: [
-      { parameter: "Delivery Model", standard: "Single-Window EPC / Lump-Sum Turnkey", benefit: "One accountable partner from blueprint to keys" },
-      { parameter: "Structural Standard", standard: "IS 456 / IS 1893 Seismic Zone-IV", benefit: "Engineered safety for Delhi NCR soil & seismic conditions" },
-      { parameter: "Quality Protocol", standard: "3-Tier Stage Gate & Material Lab Testing", benefit: "Zero structural rework & verified concrete/steel grades" },
-      { parameter: "Schedule Control", standard: "Critical-Path Weekly S-Curve Tracking", benefit: "Predictable commercial opening and ROI timelines" },
+      { parameter: "Delivery Model", standard: "Single-Window Design & Build EPC", benefit: "One accountable partner from blueprint to keys" },
+      { parameter: "Contract Capacity", standard: "Up to Rs. 25 Crore per Project", benefit: "Full resource & machinery mobilization across India" },
+      { parameter: "Structural Standard", standard: "IS 456 / IS 1893 / IS 13920 Ductile", benefit: "Engineered safety across all Indian seismic zones" },
+      { parameter: "Schedule Control", standard: "Critical-Path Weekly S-Curve Tracking", benefit: "Predictable commercial opening and lower TCO" },
     ],
     processSteps: [
-      { step: "01", title: "Site & Feasibility Audit", detail: "Topographic, geotechnical, and DTCP/MCD/HSVP FAR compliance review." },
+      { step: "01", title: "Site & Feasibility Audit", detail: "Topographic, geotechnical, and state/municipal FAR & NBC compliance review." },
       { step: "02", title: "Integrated Value Design", detail: "Architectural + structural + MEP coordination to eliminate clashes early." },
-      { step: "03", title: "Locked BOQ & Mobilization", detail: "Transparent material specifications, bar charts, and site safety setup." },
-      { step: "04", title: "Superstructure & MEP Execution", detail: "Disciplined civil construction, facade works, and utility testing." },
+      { step: "03", title: "Locked BOQ & Mobilization", detail: "Transparent material specifications, bar charts, and EHS site safety setup." },
+      { step: "04", title: "Superstructure & MEP Execution", detail: "Disciplined civil construction, PEB/RCC works, facade glazing, and utility testing." },
       { step: "05", title: "Commissioning & Handover", detail: "Snag-free quality sign-off, as-built drawings, and defect-liability support." },
     ],
-    relatedProjectSlugs: ["prefabricated-building-nuppl", "construction-of-staff-accommodation-building"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "DTCP / HSVP / MCD building plan alignment, IS 1893 Seismic Zone-IV structural stability certification, Fire NOC (NBC Part 4) technical readiness, and NGT/GRAP dust-mitigation compliance.",
-    typicalTimeline: "Depends on built-up area and basement levels; typically 10–18 months for commercial/institutional buildings once working drawings and statutory clearances are in place.",
+    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "construction-of-staff-accommodation-building", "slrb-bridges-north-koel-canal-aurangabad"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "State & municipal building plan alignment, IS 1893 seismic zone structural stability certification, Fire NOC (NBC Part 4) technical readiness, and full site EHS compliance across India.",
+    typicalTimeline: "Depends on built-up area and basement levels; typically 10–18 months for commercial, hospitality, or institutional buildings once working drawings and statutory clearances are in place.",
     faqs: [
       {
-        question: "What is included in Aamira Infraventure's Design & Build service in Gurgaon?",
+        question: "What is included in Aamira Infraventure's Design & Build EPC service in India?",
         answer:
-          "Our Design & Build package in Gurugram and Delhi NCR covers architectural coordination, structural engineering, MEP planning, material procurement, civil superstructure, facade finishing, and final commissioning under one contract.",
+          "Our Design & Build EPC package across India covers architectural coordination, structural RCC/PEB engineering, MEP planning, material procurement, civil superstructure, facade finishing, and final commissioning under one contract.",
       },
       {
-        question: "Why choose a Design & Build firm over hiring separate architects and contractors?",
+        question: "Why choose design and build EPC contractors over hiring separate architects and contractors?",
         answer:
           "Design & Build eliminates finger-pointing between designers and builders, accelerates project timelines by overlapping design finalization with site mobilization, and locks budget predictability before construction begins.",
       },
       {
-        question: "Which building types do you execute on a turnkey basis in Delhi NCR?",
+        question: "Which building types do you execute on a turnkey basis across India?",
         answer:
-          "We execute commercial high streets, multi-specialty hospitals, boutique and business hotels, institutional schools/universities, retail malls, and industrial warehousing facilities across Gurugram, Delhi, Noida, and North India.",
+          "We execute commercial high streets, multi-specialty hospitals, luxury hotels and banquets, schools and hostels, retail malls, bridges, DI pipelines, and industrial warehousing facilities across India.",
       },
       {
-        question: "How does Aamira ensure structural safety for Delhi NCR seismic Zone-IV?",
+        question: "How does Aamira ensure structural safety across different seismic zones in India?",
         answer:
-          "Every superstructure adheres strictly to IS 456 and IS 1893 Zone-IV ductile detailing standards, backed by third-party concrete cube testing, Fe-550D steel mill certifications, and stage-wise rebar inspections.",
+          "Every superstructure adheres strictly to IS 456, IS 1893, and IS 13920 ductile detailing standards for the project's seismic zone, backed by third-party concrete cube testing and Fe-550D steel mill certifications.",
       },
       {
-        question: "Can landowners partner with Aamira Infraventure for turnkey commercial development?",
+        question: "What is the typical single-contract capacity of Aamira Infraventure?",
         answer:
-          "Yes. Landowners and institutional investors in Gurugram and Delhi NCR can engage us either on a fixed-scope Design & Build contract or through structured Development & Investment Partnerships.",
-      },
-      {
-        question: "How are project progress and costs tracked during execution?",
-        answer:
-          "Clients receive structured weekly site progress reports, photographic milestone logs, material test certificates, and transparent BOQ-linked billing schedules.",
-      },
-      {
-        question: "How do I request a turnkey construction estimate for my Gurgaon or Delhi plot?",
-        answer:
-          "Share your plot location, approximate built-up area, and asset type via our Request a Quote form or call +91 75038-15376 to schedule a technical consultation with our Gurugram engineering team.",
+          "We are equipped with machinery, engineering leadership, and a 50+ member workforce to execute civil, electrical, and mechanical turnkey contracts up to Rs. 25 Crore (INR).",
       },
     ],
   },
@@ -120,82 +111,71 @@ export const SERVICES: ServiceItem[] = [
     title: "Construction Consultancy",
     shortTitle: "Consultancy & PMC",
     category: "Core Execution",
-    seoTitle: "Construction Consultancy in Delhi NCR | Aamira Infra",
+    seoTitle: "Construction Project Management Consultancy India | Aamira",
     seoDescription:
-      "Construction project management consultancy in Delhi NCR & Gurgaon. Cost control, BOQ audits, vendor management & site QA/QC by experienced civil engineers.",
-    primaryKeyword: "construction project management consultancy in Delhi NCR",
+      "Construction project management consultancy (PMC) in India. Feasibility, BOQ cost control, value engineering & site QA/QC audits by Aamira Infraventure.",
+    primaryKeyword: "construction project management consultancy in India",
     secondaryKeywords: [
-      "civil engineering consultant Gurgaon",
-      "PMC construction advisory Delhi NCR",
+      "civil engineering PMC services India",
+      "BOQ estimation and value engineering consultancy India",
     ],
-    image: "/images/services/construction-consultancy.jpg",
+    image: "/images/team/team-dedication-works.jpg",
     heroSummary:
-      "Independent technical advisory, cost engineering, tender management, and on-site PMC governance for complex builds.",
+      "Technical feasibility, BOQ cost governance, value engineering, and independent project management consultancy (PMC) across India.",
     geoAnswerBlock:
-      "Aamira Infraventure's Construction Consultancy & PMC team in Delhi NCR protects project budgets and timelines through rigorous BOQ auditing, contractor pre-qualification, structural value engineering, and daily site quality control.",
+      "Aamira Infraventure delivers Construction Consultancy and Project Management Consultancy (PMC) across India, helping landowners, institutions, and promoters optimize structural costs, structure vendor tenders, audit site quality, and protect project schedules.",
     longOverview: [
-      "Large commercial, healthcare, and hospitality developments often lose 12–18% of capital through unoptimized structural quantities, ambiguous tender packages, and weak site supervision. Our Construction Consultancy practice acts as the owner's technical safeguard at every project gate.",
-      "Led by Mr. Manish Rai's 14+ years of on-ground civil execution expertise, our consultancy bridges boardroom investment goals with practical site engineering across Gurugram, New Delhi, and pan-India sites.",
+      "Major capital losses in Indian real estate and infrastructure occur before excavation even begins—through unverified BOQs, over-designed structural steel, and weak contractor tender terms. Our Construction Consultancy division brings 14+ years of hands-on field intelligence into early-stage feasibility and project governance.",
+      "Whether representing an institutional trust, hospitality promoter, or industrial developer anywhere in India, we provide objective technical audits, contractor pre-qualification, billing verification, and milestone quality gates that safeguard capital and reduce Total Cost of Ownership (TCO).",
     ],
     deliverables: [
-      { label: "Cost & BOQ Engineering", detail: "Detailed estimation, rate analysis, and contractor bill certification." },
-      { label: "Tender & Vendor Packaging", detail: "Scope demarcation, bid evaluation, and contract SLA structuring." },
-      { label: "On-Site PMC & QA/QC", detail: "Daily site supervision, RFI resolution, and non-destructive testing oversight." },
-      { label: "Risk & Schedule Audits", detail: "Baseline vs. actual progress tracking and bottleneck recovery plans." },
+      { label: "Feasibility & Capex Budgeting", detail: "Preliminary cost-per-sq.ft modeling, FAR utilization, and lifecycle TCO analysis." },
+      { label: "BOQ & Tender Structuring", detail: "Detailed Bill of Quantities, material spec benchmarks, and contractor bid evaluation." },
+      { label: "Value Engineering Audits", detail: "Structural concrete/steel optimization without compromising IS-code safety margins." },
+      { label: "Site QA/QC & Billing PMC", detail: "Periodic site inspections, cube/rebar verification, and measurement-book certification." },
     ],
     specsTable: [
-      { parameter: "Cost Governance", standard: "Zero-Error BOQ & RA Bill Verification", benefit: "Prevents over-billing and scope creep" },
-      { parameter: "Value Engineering", standard: "Steel, Concrete & MEP Optimization", benefit: "Reduces lifecycle and structural capex without safety loss" },
-      { parameter: "Site Reporting", standard: "Daily Logs + Weekly Executive Dashboard", benefit: "Real-time visibility for investors and promoters" },
-      { parameter: "Compliance Readiness", standard: "EHS Safety & Statutory Audit Support", benefit: "Smooth RERA, fire, and occupancy clearances" },
+      { parameter: "Engagement Scope", standard: "Pre-Construction Advisory to Full PMC", benefit: "Protects promoter capital at every project gate" },
+      { parameter: "Cost Governance", standard: "Zero-Ambiguity Itemized BOQ Audit", benefit: "Prevents mid-project contractor variation claims" },
+      { parameter: "Technical Review", standard: "IS-Code & NBC Compliance Verification", benefit: "Identifies MEP & structural clashes before pouring" },
+      { parameter: "Reporting Cadence", standard: "Weekly Progress & Cost Variance Dossiers", benefit: "Complete executive visibility for stakeholders" },
     ],
     processSteps: [
-      { step: "01", title: "Project Diagnostic & Audit", detail: "Review existing drawings, soil reports, budget baselines, and timelines." },
-      { step: "02", title: "Value Engineering", detail: "Optimize structural grids, MEP routing, and material specifications." },
-      { step: "03", title: "Tendering & Award", detail: "Draft airtight technical BOQs and evaluate qualified contractors." },
-      { step: "04", title: "Execution Monitoring", detail: "Deploy QA/QC checklists, progress S-curves, and RA bill audits." },
-      { step: "05", title: "Closeout & Asset Handover", detail: "Snag list closure, warranty tracking, and final financial reconciliation." },
+      { step: "01", title: "Project Brief & Drawing Audit", detail: "Review architectural, structural, and MEP drawings for buildability." },
+      { step: "02", title: "Benchmark BOQ & Budget", detail: "Prepare itemized quantity estimates and realistic Pan-India execution schedules." },
+      { step: "03", title: "Vendor & Tender Management", detail: "Qualify contractors, standardize specs, and lock milestone payment terms." },
+      { step: "04", title: "Execution Monitoring & QA", detail: "Independent site audits, lab test sign-offs, and bill verification." },
     ],
-    relatedProjectSlugs: ["hayaat-hotel-structure-concept-design", "milion-hope-hospital"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "Technical drawing coordination for DTCP/HSVP/MCD submissions, RERA schedule audit documentation, third-party NDT/lab material certification review, and Fire/Occupancy readiness checklists.",
-    typicalTimeline: "Diagnostic BOQ & value-engineering audits typically take 2–4 weeks; full on-site PMC governance runs continuously through commissioning and final handover.",
+    relatedProjectSlugs: ["rs-healthcare-hospital-aurangabad", "the-grand-dreams-hotel-kapashera-delhi"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india", "nabh-ready-hospital-construction-checklist-india"],
+    updatedAt: "2026-12-18",
+    approvals: "Technical alignment with National Building Code (NBC 2016), municipal/state building bylaws, Fire NOC parameters, and environmental site compliance.",
+    typicalTimeline: "2–4 weeks for standalone Feasibility & BOQ Consultancy; full project duration for retained Project Management Consultancy (PMC).",
     faqs: [
       {
-        question: "What does a Construction Consultancy / PMC partner do for Delhi NCR projects?",
+        question: "When should we engage a Construction Consultancy firm in India?",
         answer:
-          "A Construction Consultant or PMC manages cost estimation, contractor tendering, value engineering, schedule monitoring, material quality audits, and bill certification on behalf of the developer or landowner.",
+          "Ideally before finalizing contractor tenders or starting excavation—so BOQs, structural specifications, and material benchmarks are locked transparently.",
       },
       {
-        question: "At what stage should we appoint Aamira Infraventure as construction consultant?",
+        question: "Can Aamira verify contractor bills and site quality for our ongoing build?",
         answer:
-          "Appointing us during concept or schematic design yields the highest savings—allowing value engineering on foundations, steel reinforcement, and MEP risers before tenders are floated.",
+          "Yes. Our PMC desk performs independent site measurements, concrete and steel test verifications, and stage-gate quality audits before you release contractor payments.",
       },
       {
-        question: "Can you take over supervision of an ongoing or stalled construction site in Gurgaon?",
+        question: "How much can value engineering save on a commercial or hospital project?",
         answer:
-          "Yes. We perform structural and financial diagnostic audits on mid-stage projects across Delhi NCR, quantify balance works, rectify quality gaps, and establish a recovery execution schedule.",
+          "Thoughtful structural grid optimization, MEP routing discipline, and realistic finish specifications typically optimize 8%–15% of unnecessary construction spend without sacrificing durability.",
       },
       {
-        question: "Do you handle contractor billing verification and material testing?",
+        question: "Do you provide structural concept planning before civil tendering?",
         answer:
-          "Yes. Every Running Account (RA) bill is verified against physical site measurements, reconciliation of steel/cement, and accredited lab test results.",
+          "Yes. As demonstrated in our structural concept design and execution for hospitality and healthcare projects, we build clear structural frameworks ahead of tendering.",
       },
       {
-        question: "How is consultancy helpful for hospital and hotel developments?",
+        question: "Is Construction Consultancy available outside North India?",
         answer:
-          "Hospitals and hotels carry complex MEP, HVAC, medical-gas, and acoustic dependencies. Early consultancy avoids costly slab core-cutting and rework during fit-out.",
-      },
-      {
-        question: "Do you advise on construction cost per sq. ft. in Gurgaon and Delhi?",
-        answer:
-          "Yes, we prepare custom item-rate budgets benchmarked to current Delhi NCR steel, RMC concrete, labor, and facade market rates based on your exact building grade.",
-      },
-      {
-        question: "Can consultancy transition into full turnkey execution with Aamira?",
-        answer:
-          "Yes, clients frequently begin with feasibility and structural consultancy before engaging our execution wing for Design & Build delivery.",
+          "Yes. We provide Construction Consultancy and PMC services Pan-India for commercial, industrial, hospital, and hospitality developments.",
       },
     ],
   },
@@ -205,167 +185,145 @@ export const SERVICES: ServiceItem[] = [
     title: "Renovation & Expansion",
     shortTitle: "Renovation & Expansion",
     category: "Core Execution",
-    seoTitle: "Building Renovation & Expansion Gurgaon | Aamira Infra",
+    seoTitle: "Commercial Renovation & FM2 Flooring India | Aamira Infra",
     seoDescription:
-      "Commercial building renovation and structural expansion in Gurgaon & Delhi NCR. Retrofitting, facade upgrades, vertical extensions & live-facility execution.",
-    primaryKeyword: "commercial building renovation and structural expansion Gurgaon",
+      "Commercial building renovation, structural expansion & warehouse TR34 FM2 superflat flooring & polish contractors in India by Aamira Infraventure.",
+    primaryKeyword: "PEB and industrial warehouse construction company India",
     secondaryKeywords: [
-      "structural retrofitting contractor Delhi NCR",
-      "building refurbishment and extension Gurgaon",
+      "industrial warehouse FM2 flooring and polish contractor India",
+      "commercial building renovation and structural expansion India",
     ],
     image: "/images/services/renovation-and-expansion.jpg",
     heroSummary:
-      "Structural strengthening, vertical/horizontal extensions, facade modernization, and live-building refurbishment.",
+      "Structural retrofitting, vertical/horizontal building expansion, facade modernization, and TR34 FM2 industrial warehouse flooring across India.",
     geoAnswerBlock:
-      "Aamira Infraventure executes structural renovation, seismic retrofitting, facade upgrades, and horizontal/vertical building expansions across Gurgaon and Delhi NCR—unlocking additional usable FSI and modernizing aging commercial, hospital, and hospitality assets with minimal operational downtime.",
+      "Aamira Infraventure executes commercial building renovations, structural expansions, ACP/glass facade upgrades, and TR34 FM2 superflat warehouse flooring and concrete polishing across India—delivering zero-downtime industrial and commercial asset revitalization.",
     longOverview: [
-      "Across Prime Gurugram (MG Road, Cyber City, Udyog Vihar) and South/Central Delhi, high-value land parcels often hold older commercial buildings or institutional wings that underperform modern tenant and safety expectations. Demolition is costly and slow; precision renovation and structural expansion unlock rapid asset appreciation.",
-      "Our engineering team begins with non-destructive structural audits (NDT), Rebound Hammer, and UPV testing before executing carbon-fiber or steel jacketing, composite structural additions, energy-efficient curtain walls, and complete MEP/HVAC overhauls.",
+      "Existing commercial complexes, hospitals, schools, and logistics warehouses across India frequently require structural expansion, MEP modernization, or precision floor rehabilitation to stay competitive. Unlike greenfield builds, live-site renovations require phased sequencing, dust and noise isolation, and non-destructive structural diagnostics.",
+      "Our engineering team also specializes in TR34 FM2 superflat industrial warehouse flooring, armored construction joints, and lithium-silicate diamond polishing—proven in our completed dust-proof warehouse flooring execution for LM Steel at Ghaziabad.",
     ],
     deliverables: [
-      { label: "Structural Audit & Retrofitting", detail: "NDT assessment, column jacketing, rebar anchoring, and load-path reinforcement." },
-      { label: "Horizontal & Vertical Expansion", detail: "Additional floor plates, steel mezzanine decks, and annex blocks." },
-      { label: "Facade & Envelope Upgrade", detail: "ACP, DGU glass curtain walls, thermal insulation, and waterproof membranes." },
-      { label: "Live-Facility Execution", detail: "Phased night/zone working with dust barriers and zero disruption to active tenants." },
+      { label: "Structural Strengthening & Expansion", detail: "Column jacketing, steel mezzanine additions, and load-tested vertical extensions." },
+      { label: "TR34 FM2 Warehouse Flooring", detail: "Laser-screed superflat slabs, armored joints, silicate densification, and mirror polishing." },
+      { label: "Facade & ACP Cladding Upgrades", detail: "DGU structural glazing, ACP cladding, waterproofing, and energy-efficient envelopes." },
+      { label: "MEP & Interior Revitalization", detail: "HVAC/fire-fighting retrofits, electrical panel upgrades, false ceilings, and turnkey interiors." },
     ],
     specsTable: [
-      { parameter: "Pre-Work Assessment", standard: "NDT (UPV, Rebound Hammer, Core Test)", benefit: "Verifies exact residual strength before adding loads" },
-      { parameter: "Expansion Method", standard: "Composite Steel / Lightweight RCC", benefit: "Minimizes dead load on existing foundations" },
-      { parameter: "Operational Continuity", standard: "Phased Containment & Acoustic Zoning", benefit: "Keeps hospitals, offices, and retail wings open" },
-      { parameter: "Compliance", standard: "Updated Fire NOC & Structural Stability Cert", benefit: "Full regulatory compliance post-expansion" },
+      { parameter: "Warehouse Floor Spec", standard: "TR34 FM2 Superflat + Silicate Polish", benefit: "Dust-free, high-bay VNA forklift compatibility" },
+      { parameter: "Live-Site Protocol", standard: "Zoned Barricading & Night/Phased Shifts", benefit: "Minimal disruption to active tenants or operations" },
+      { parameter: "Structural Retrofit", standard: "NDT Rebound/UPV Testing + Rebar Anchoring", benefit: "Verified load safety before expansion" },
+      { parameter: "Facade & Waterproofing", standard: "Crystalline & Multi-Coat Elastomeric", benefit: "Long-term leak prevention and modern curb appeal" },
     ],
     processSteps: [
-      { step: "01", title: "NDT Structural Assessment", detail: "Evaluate existing columns, slabs, footings, and MEP capacities." },
-      { step: "02", title: "Retrofit & Extension Design", detail: "Engineer strengthening details and new structural connections." },
-      { step: "03", title: "Phased Containment Plan", detail: "Isolate active zones with safety hoarding, dust & noise controls." },
-      { step: "04", title: "Precision Execution & MEP", detail: "Execute strengthening, extensions, facade glazing, and HVAC/fire upgrades." },
-      { step: "05", title: "Stability Certification & Handover", detail: "Deliver tested, modernized spaces ready for higher rental yields." },
+      { step: "01", title: "NDT & Structural Audit", detail: "Assess existing slab/column strength, MEP capacity, and expansion feasibility." },
+      { step: "02", title: "Phased Execution Plan", detail: "Sequence demolition, shoring, and utility cutovers with zero operational downtime." },
+      { step: "03", title: "Civil, PEB & FM2 Flooring", detail: "Execute structural additions, laser-screed FM2 slabs, or facade retrofits." },
+      { step: "04", title: "Testing & Re-Commissioning", detail: "Floor flatness verification, hydro-testing, and clean handover." },
     ],
-    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work", "construction-of-staff-accommodation-building"],
-    relatedInsightSlugs: ["fm2-superflat-warehouse-flooring-standards-manesar"],
-    updatedAt: "2026-12-15",
-    approvals: "Non-Destructive Testing (UPV, Rebound Hammer, Core) structural stability sign-off, revised FAR/extension plan coordination with local municipal authorities, and updated Fire & Life Safety NOC.",
-    typicalTimeline: "Phased facade, MEP, or interior retrofits typically run 8–24 weeks depending on structural strengthening scope and live-facility containment.",
+    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work", "hsbc-bank-vault-room-lajpat-nagar-delhi"],
+    relatedInsightSlugs: ["fm2-superflat-warehouse-flooring-standards-india"],
+    updatedAt: "2026-12-18",
+    approvals: "Structural stability certification for alterations/additions, Fire NOC re-validation where occupancy changes, and strict EHS safety barriers for live-site execution.",
+    typicalTimeline: "4–12 weeks for warehouse FM2 flooring or interior/facade retrofits; 4–8 months for major structural building expansions.",
     faqs: [
       {
-        question: "Can Aamira expand an existing commercial building or add floors in Gurgaon?",
+        question: "What is TR34 FM2 superflat flooring and why do warehouses in India need it?",
         answer:
-          "Yes, subject to permissible FAR and NDT structural verification, we design and execute vertical floor additions, steel mezzanines, and structural retrofitting in Gurugram and Delhi NCR.",
+          "TR34 FM2 is an international flatness and levelness tolerance standard required for high-bay logistics warehouses and very-narrow-aisle (VNA) forklifts, preventing mast sway and reducing MHE maintenance.",
       },
       {
-        question: "How do you renovate operational hospitals, hotels, or offices without shutting them down?",
+        question: "Can Aamira renovate an operational commercial building or hospital without closing it?",
         answer:
-          "We execute phased zone-by-zone isolation using acoustic dust partitions, off-peak noisy-work scheduling, and temporary utility bypasses so active floors continue operating smoothly.",
+          "Yes. We use phased floor zoning, dust-sealed partitions, acoustic scheduling, and pre-coordinated utility switchovers so active operations continue safely.",
       },
       {
-        question: "What structural tests are conducted before building expansion?",
+        question: "Do you handle ACP cladding, glass facades, and industrial side cladding?",
         answer:
-          "We coordinate Ultrasonic Pulse Velocity (UPV), Rebound Hammer, concrete core extraction, and reinforcement scanning to certify foundation and column load capacity.",
+          "Yes. Aluminium/MS structural glazing, glass facades, ACP cladding, and insulated PEB side cladding are core in-house execution capabilities.",
       },
       {
-        question: "Do you upgrade building facades and energy efficiency during refurbishment?",
+        question: "What industrial warehouse flooring projects have you completed?",
         answer:
-          "Yes. We replace outdated facades with double-glazed thermal curtain walls, architectural louvers, waterproofing systems, and modern MEP/fire-fighting risers.",
+          "We completed dust-proof FM2 warehouse flooring and diamond polishing work for LM Steel at Ghaziabad, Uttar Pradesh, alongside PEB and industrial civil works.",
       },
       {
-        question: "Does renovation include warehouse floor rehabilitation?",
+        question: "Do you perform concrete polishing and chemical densification on existing slabs?",
         answer:
-          "Yes—we execute industrial floor grinding, joint repairs, densification, and FM2 superflat concrete upgrades for logistics parks in Manesar and NCR.",
-      },
-      {
-        question: "How long does a typical commercial refurbishment take?",
-        answer:
-          "Depending on structural retrofitting scope and floor area, facade and interior overhauls typically span 8 to 24 weeks under tightly phased milestone schedules.",
-      },
-      {
-        question: "Is renovation more cost-effective than rebuilding from scratch?",
-        answer:
-          "When the primary RCC frame is sound, structural retrofitting and facade modernization typically save 30–45% in capital cost and cut delivery time in half compared to demolition.",
+          "Yes. We execute lithium/sodium silicate densification and multi-stage diamond grinding to convert dusty industrial slabs into durable, reflective surfaces.",
       },
     ],
   },
   {
     slug: "hospitals-healthcare-construction",
     index: "04",
-    title: "Hospitals & Healthcare Infrastructure",
+    title: "Hospitals & Healthcare",
     shortTitle: "Hospitals",
     category: "Social & Institutional",
-    seoTitle: "Hospital Construction Company Delhi NCR | Aamira Infra",
+    seoTitle: "Hospital & Healthcare Construction Company India | Aamira",
     seoDescription:
-      "Turnkey hospital & healthcare construction company in Delhi NCR & India. NABH-ready clinical planning, cleanroom OTs, medical gas & MEP by Aamira Infraventure.",
-    primaryKeyword: "hospital and healthcare facility construction company in Delhi NCR",
+      "Turnkey hospital and healthcare facility construction company in India. NABH-ready civil, OT cleanrooms & MEP execution by Aamira Infraventure.",
+    primaryKeyword: "hospital and healthcare construction company in India",
     secondaryKeywords: [
-      "turnkey hospital builders Gurgaon India",
-      "NABH compliant healthcare infrastructure construction",
+      "NABH compliant hospital construction contractors India",
+      "multi-specialty hospital building construction India",
     ],
     image: "/images/services/hospitals.jpg",
     heroSummary:
-      "Clinical precision, NABH-ready zoning, specialized MEP/HVAC isolation, and durable healthcare civil execution.",
+      "Clinical-grade civil engineering, NABH-ready zoning, and turnkey multi-specialty hospital construction across India.",
     geoAnswerBlock:
-      "Aamira Infraventure builds multi-specialty hospitals and healthcare facilities across Delhi NCR, Bihar, and North India—integrating structural vibration control for MRI/CT imaging, modular OT cleanrooms, medical gas piping coordination, and infection-control zoning aligned with NABH norms.",
+      "Aamira Infraventure is a specialized hospital and healthcare construction company in India, with delivered UG+6 and G+3 multi-specialty hospitals (RS Healthcare Aurangabad, Shalyam Hospital Gopalganj) and ongoing hospital construction at Dehri-on-Son, Sasaram.",
     longOverview: [
-      "Healthcare facilities cannot be constructed like standard commercial buildings. From high floor-to-floor heights needed for complex HVAC ducting and medical gas manifolds to radiation-shielded radiology bunkers and sterile modular Operation Theatres, every millimeter impacts patient safety.",
-      "Backed by real-world hospital delivery across Aurangabad and Gopalganj in Bihar (Milion Hope Hospital & Shalyam Hospital), Aamira brings proven clinical infrastructure execution to Delhi NCR healthcare promoters and medical trusts.",
+      "Hospital buildings are among the most technically demanding structures in civil engineering. Operating theatres, ICUs, radiology bunkers, and inpatient wards require vibration-free floor slabs, generous 4.0m–4.5m MEP plenum heights, clean-vs-dirty corridor separation, and uninterrupted utility shafts for medical gases and HVAC.",
+      "With proven completed hospitals for RS Healthcare (UG+6 at Aurangabad) and Shalyam Hospital (G+3 at Gopalganj), plus our ongoing hospital project for RS Healthcare at Dehri-on-Son, Sasaram, Aamira Infraventure delivers healthcare infrastructure across India built for rapid NABH accreditation.",
     ],
     deliverables: [
-      { label: "Clinical Zoning & Flow", detail: "Clean/dirty corridor separation, emergency triage bays, ICU & OT blocks." },
-      { label: "Heavy Diagnostics Prep", detail: "Lead-lined CT/X-ray walls, vibration-damped MRI slabs, and sunken MEP zones." },
-      { label: "Specialized MEP & Gas", detail: "MGPS (O2/vacuum/N2O) conduits, HEPA laminar HVAC, and redundant DG power." },
-      { label: "Hygienic Finishes", detail: "Anti-bacterial epoxy wall/floor coatings, seamless coving, and fire-rated doors." },
+      { label: "Clinical RCC Superstructure", detail: "High-clearance floor grids, stretcher-lift cores, and vibration-isolated diagnostic slabs." },
+      { label: "Radiology & OT Readiness", detail: "High-density concrete/lead shielding prep for X-Ray/CT/MRI and modular OT shells." },
+      { label: "Healthcare MEP Coordination", detail: "Dedicated vertical risers for MGPS (medical gas), laminar HVAC, and DG backup." },
+      { label: "Infection-Control Finishes", detail: "Coved junctions, anti-bacterial flooring substrates, and moisture-proof wet cores." },
     ],
     specsTable: [
-      { parameter: "Compliance Alignment", standard: "NABH & NBC Part 4 Fire Life-Safety", benefit: "Smooth clinical licensing & patient evacuation safety" },
-      { parameter: "OT & ICU Specs", standard: "Cleanroom-Ready Structural & HVAC Sleeves", benefit: "Supports positive-pressure laminar airflow" },
-      { parameter: "Imaging & Diagnostics", standard: "Radiation Shielding & High-Load Slabs", benefit: "Ready for MRI, CT-Scan, and Cath-Lab equipment" },
-      { parameter: "Flooring & Walls", standard: "Seamless Anti-Microbial Vinyl / Epoxy", benefit: "Zero-joint hygiene and easy infection control" },
+      { parameter: "Accreditation Alignment", standard: "NABH & NBC Part 4 Healthcare Fire Norms", benefit: "Smooth clinical licensing & patient safety" },
+      { parameter: "Proven Portfolio", standard: "UG+6 & G+3 Multi-Specialty Hospitals", benefit: "Demonstrated hospital delivery across India" },
+      { parameter: "Floor-to-Floor Height", standard: "3.9m – 4.5m on OT / ICU / Diagnostic Levels", benefit: "Ample clearance for HEPA HVAC & medical gas ducts" },
+      { parameter: "Vertical Circulation", standard: "Dedicated Stretcher Lifts & Dual Ramps", benefit: "Zero bottleneck during emergency movement" },
     ],
     processSteps: [
-      { step: "01", title: "Clinical Program Brief", detail: "Map bed count, OT suites, diagnostic loads, and NABH circulation." },
-      { step: "02", title: "BIM & MEP Integration", detail: "Coordinate medical gas, HVAC, drainage slopes, and structural sleeves." },
-      { step: "03", title: "Superstructure & Bunkers", detail: "Execute reinforced slabs, radiation bunkers, and service shafts." },
-      { step: "04", title: "MEP, Cleanrooms & Finishes", detail: "Install chillers, MGPS lines, anti-bacterial finishes, and lifts." },
-      { step: "05", title: "Testing & Clinical Handover", detail: "Validate pressure differentials, backup power, and fire compliance." },
+      { step: "01", title: "Clinical Program & Zoning", detail: "Map OPD, IPD, Emergency, ICU, OT, and diagnostic adjacency with hospital planners." },
+      { step: "02", title: "Structural & MEP Shaft Design", detail: "Lock slab loads, radiation shielding, and medical gas/HVAC sleeve locations." },
+      { step: "03", title: "RCC Frame & Waterproofing", detail: "Execute seismic-compliant superstructure and strict wet-core hydro testing." },
+      { step: "04", title: "Clinical Finishes & Handover", detail: "Install facade, cleanroom substrates, ambulance apron, and commission utilities." },
     ],
-    relatedProjectSlugs: ["milion-hope-hospital", "shalyam-hospital"],
+    relatedProjectSlugs: ["rs-healthcare-hospital-aurangabad", "shalyam-hospital", "rs-healthcare-hospital-dehri-on-son-sasaram"],
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
-    updatedAt: "2026-12-15",
-    approvals: "NABH clinical infrastructure alignment, NBC Part 4 healthcare fire-escape compliance, AERB-ready radiology shielding preparation, biomedical waste & STP zoning, and local municipal/pollution clearances.",
-    typicalTimeline: "Multi-specialty hospital civil superstructure through MEP-ready clinical handover typically spans 14–24 months depending on bed capacity and basement depth.",
+    updatedAt: "2026-12-18",
+    approvals: "NABH spatial and MEP readiness, NBC 2016 Institutional (Group C) Fire & Life Safety compliance, AERB-aligned radiology room prep, and biomedical waste/STP zoning.",
+    typicalTimeline: "12–20 months depending on bed capacity (50 to 250+ beds) and basement configuration.",
     faqs: [
       {
-        question: "What experience does Aamira Infraventure have in hospital construction?",
+        question: "What hospital construction projects has Aamira Infraventure completed in India?",
         answer:
-          "Aamira Infraventure has executed healthcare infrastructure projects including Milion Hope Hospital (Aurangabad, Bihar) and Shalyam Hospital (Gopalganj, Bihar), alongside healthcare consultancy and civil engineering across North India.",
+          "We have completed the UG+6 multi-specialty hospital for RS Healthcare at Aurangabad, Bihar and the G+3 Shalyam Hospital at Gopalganj, Bihar, and are currently constructing another hospital building for RS Healthcare at Dehri-on-Son, Sasaram.",
       },
       {
-        question: "Do you construct NABH-compliant hospitals in Delhi and Gurgaon?",
+        question: "Do you build NABH-compliant multi-specialty hospitals and nursing homes?",
         answer:
-          "Yes. Our hospital builds incorporate NBC healthcare fire-escape norms, ramp gradients, wide bed-lift shafts, clean/dirty utility zoning, and sterile finishes aligned with NABH accreditation guidelines.",
+          "Yes. Our hospital builds incorporate NABH-aligned corridor widths, stretcher elevator cores, clean/dirty utility separation, fire refuge zones, and modular OT/ICU readiness.",
       },
       {
-        question: "How do you prepare hospital structures for MRI, CT, and Operation Theatres?",
+        question: "Can you execute hospital projects in Tier-2 and Tier-3 cities across India?",
         answer:
-          "We engineer thickened concrete slabs for heavy imaging equipment, radiation-shielded masonry/lead-lined partitions, higher ceiling clearance for HVAC plenums, and pre-sleeved MEP shafts.",
+          "Yes. Our completed hospitals in Aurangabad and Gopalganj and ongoing work in Dehri-on-Son demonstrate our strong Pan-India mobilization in regional growth centers as well as metro cities.",
       },
       {
-        question: "Can Aamira renovate or add an ICU/OT wing to an existing running hospital?",
+        question: "How do you handle MRI, CT scan, and X-Ray room civil requirements?",
         answer:
-          "Yes. Using negative-pressure dust containment, acoustic barriers, and phased MEP tie-ins, we expand active healthcare buildings without disrupting ongoing patient care.",
+          "We engineer heavy-load slab pockets, vibration isolation, and high-density concrete or lead-lined wall/door framing per equipment vendor specifications.",
       },
       {
-        question: "What floor-to-floor height is recommended for modern multi-specialty hospitals?",
+        question: "Do you offer turnkey hospital Design & Build including MEP?",
         answer:
-          "We typically recommend 4.0 to 4.5 meters (approx. 13–15 ft) floor-to-floor in clinical, OT, and diagnostic floors to comfortably route chilled-water HVAC ducts, medical gases, and electrical trays.",
-      },
-      {
-        question: "Do you handle turnkey hospital MEP and interior finishes too?",
-        answer:
-          "Yes, under Design & Build we coordinate civil works, electrical HT/LT panels, HVAC, fire protection, hospital lifts, and anti-bacterial interior finishes.",
-      },
-      {
-        question: "What is the typical timeline to construct a 50–150 bed hospital?",
-        answer:
-          "Depending on basement levels and site conditions, civil superstructure through turnkey handover typically takes 14 to 24 months with parallel MEP procurement.",
+          "Yes. We execute civil superstructure, facade glazing, HVAC, electrical, fire-fighting, and plumbing works up to Rs. 25 Crore per contract.",
       },
     ],
   },
@@ -375,82 +333,71 @@ export const SERVICES: ServiceItem[] = [
     title: "Hotels & Hospitality",
     shortTitle: "Hotels",
     category: "Commercial & Retail",
-    seoTitle: "Hotel Construction Contractors Gurgaon | Aamira Infra",
+    seoTitle: "Luxury Hotel & Hospitality Builders in India | Aamira",
     seoDescription:
-      "Luxury hotel & hospitality construction contractors in Gurgaon & Delhi NCR. Brand-standard structural builds, acoustics, MEP & fit-outs by Aamira Infraventure.",
-    primaryKeyword: "luxury hotel and hospitality construction contractors in Gurgaon",
+      "Turnkey luxury hotel, banquet & resort construction contractors in India. Proven delivery for Oberoi Group & The Grand Dreams by Aamira Infraventure.",
+    primaryKeyword: "luxury hotel and hospitality construction contractors in India",
     secondaryKeywords: [
-      "hospitality infrastructure builders Delhi NCR",
-      "turnkey boutique hotel construction India",
+      "hotel and banquet building construction company India",
+      "hospitality resort civil contractors India",
     ],
     image: "/images/services/hotels.jpg",
     heroSummary:
-      "Experience-driven hospitality construction engineered for brand standards, acoustic privacy, back-of-house efficiency, and rapid opening.",
+      "Turnkey hotel, banquet hall, and luxury resort construction across India—combining acoustic guestroom precision with large-span structural engineering.",
     geoAnswerBlock:
-      "Aamira Infraventure delivers structural engineering and turnkey hotel construction across Gurugram, Delhi NCR, and heritage hospitality destinations—combining brand-compliant guestroom layouts, acoustic insulation, commercial kitchen MEP, and luxury finishing.",
+      "Aamira Infraventure is a Pan-India hotel and hospitality construction contractor—trusted by the Oberoi Group for staff accommodation at Rajgarh Fort (Khajuraho) and currently executing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
     longOverview: [
-      "Hospitality assets live or die by guest experience and opening-date certainty. Whether developing an upscale business hotel along NH-48 / Aerocity-Gurugram or heritage resort accommodation like our Rajgarh Fort staff housing for the Oberoi Group and concept structural planning for Hyatt, every detail—from acoustic wall assemblies to hot-water return loops—must perform effortlessly.",
-      "We bridge complex back-of-house engineering (laundry, cold rooms, grease traps, chiller plants) with refined architectural facades, grand lobbies, and weather-proofed pool decks.",
+      "Hospitality construction demands two contrasting structural skills under one roof: long-span, column-free transfer structures for grand banquet halls and lobbies, paired with repeatable, acoustically insulated, leak-proof wet-core precision across dozens of guestrooms.",
+      "From heritage-sensitive hospitality quarters for the Oberoi Group at Rajgarh Fort, Khajuraho to active tower-crane execution on The Grand Dreams hotel and banquet complex for AroraCrest Holdings at Kapashera, Delhi, Aamira Infraventure delivers hospitality assets built for five-star operational longevity.",
     ],
     deliverables: [
-      { label: "Structural & Concept Planning", detail: "Column-free banquet spans, podium parking, and efficient guestroom grids." },
-      { label: "Hospitality MEP & Acoustics", detail: "STC-rated partition walls, silent HVAC risers, hot-water loops, and kitchen exhaust." },
-      { label: "Back-of-House Engineering", detail: "Service corridors, receiving docks, STP, and heavy kitchen waterproofing." },
-      { label: "Luxury Finishing & Landscape", detail: "Natural stone cladding, lobby double-height glazing, and terrace pools." },
+      { label: "Large-Span Banquet Structures", detail: "Post-tensioned or heavy RCC transfer girders for column-free ballrooms and lobbies." },
+      { label: "Guestroom & Wet-Core Precision", detail: "Acoustic party walls, multi-layer sunken-slab waterproofing, and concealed MEP." },
+      { label: "Back-of-House & Staff Quarters", detail: "Commercial kitchens, laundry/STP zones, and operator-grade staff accommodation." },
+      { label: "Facade, Landscaping & Interiors", detail: "Glass facades, ACP cladding, interlocking driveways, and turnkey room fit-outs." },
     ],
     specsTable: [
-      { parameter: "Acoustic Comfort", standard: "STC 50+ Wall Assemblies & Slab Isolation", benefit: "Quiet guestrooms even on busy Delhi NCR corridors" },
-      { parameter: "Banquet / Lobby Spans", standard: "Post-Tensioned / Steel Long-Span Framing", benefit: "Column-free ballrooms and grand double-height lobbies" },
-      { parameter: "Wet Area Protection", standard: "Multi-Coat Crystalline + PU Waterproofing", benefit: "Zero bathroom, kitchen, or terrace seepage" },
-      { parameter: "Brand Standards", standard: "International FLS (Fire & Life Safety) Alignment", benefit: "Meets 4-star and 5-star operator technical audits" },
+      { parameter: "Proven Credentials", standard: "Oberoi Group & AroraCrest Holdings", benefit: "Five-star operator EHS & quality benchmark adherence" },
+      { parameter: "Acoustic & Moisture", standard: "STC-Rated Partitions + Flood-Tested Baths", benefit: "Zero guestroom noise or seepage complaints" },
+      { parameter: "MEP Density", standard: "Centralized VRV/Chiller, Kitchen Exhaust & Fire", benefit: "Seamless BOH-to-FOH utility performance" },
+      { parameter: "Banquet Spans", standard: "Clear-Span Transfer Beams & High Ceilings", benefit: "Maximum event and revenue flexibility" },
     ],
     processSteps: [
-      { step: "01", title: "Operator & Brand Alignment", detail: "Review room mix, BOH ratios, banquet spans, and FLS specs." },
-      { step: "02", title: "Structural & Mockup Planning", detail: "Finalize grids, MEP risers, and build a benchmark sample room." },
-      { step: "03", title: "Substructure & Superstructure", detail: "Execute basements, podiums, long-span banquets, and room towers." },
-      { step: "04", title: "MEP, Acoustics & Fit-Out", detail: "Complete wet waterproofing, HVAC, acoustic walls, and stonework." },
-      { step: "05", title: "Pre-Opening Commissioning", detail: "Full system balancing, fire drills, and operator handover." },
+      { step: "01", title: "Hospitality Concept & Structural Plan", detail: "Align guestroom grids, banquet spans, and BOH service flow." },
+      { step: "02", title: "Basement & Superstructure", detail: "Execute deep foundations, waterproofing, and tower-crane RCC framing." },
+      { step: "03", title: "MEP & Mock-Up Room", detail: "Build and approve a sample guestroom to lock all finish & MEP tolerances." },
+      { step: "04", title: "Facade & Pre-Opening Handover", detail: "Complete glazing, landscaping, commissioning, and Fire NOC readiness." },
     ],
-    relatedProjectSlugs: ["construction-of-staff-accommodation-building", "hayaat-hotel-structure-concept-design"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "Operator Fire & Life Safety (FLS) technical audits, NBC hospitality egress standards, AAI height/municipal FAR alignment, STP & kitchen grease-trap environmental norms, and Tourism/local licensing readiness.",
-    typicalTimeline: "Boutique hotels and hospitality blocks typically require 14–22 months from excavation to pre-opening commissioning, with mock-up rooms validated early.",
+    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "construction-of-staff-accommodation-building"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "NBC Assembly & Residential (Hotel) Fire NOC readiness, basement ventilation & STP compliance, and brand-standard operator QA/QC sign-offs.",
+    typicalTimeline: "12–22 months depending on key count, basement levels, and banquet complexity.",
     faqs: [
       {
-        question: "What hospitality projects has Aamira Infraventure worked on?",
+        question: "What hotel and hospitality projects is Aamira Infraventure associated with?",
         answer:
-          "Our hospitality portfolio includes constructing staff accommodation at Rajgarh Fort for the Oberoi Group and structural concept design for Hyatt hotel infrastructure, alongside ongoing hospitality consulting.",
+          "We completed the Staff Accommodation Building at Rajgarh Fort, Khajuraho for the Oberoi Group, and are currently constructing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
       },
       {
-        question: "Can you execute hotels meeting 4-star and 5-star brand technical standards?",
+        question: "Do you construct large-span banquet halls and wedding resorts across India?",
         answer:
-          "Yes. We build strictly to international hotel brand FLS (Fire & Life Safety), acoustic STC ratings, chilled-water HVAC, and back-of-house service separation criteria.",
+          "Yes. We engineer column-free banquet halls, double-height lobbies, commercial kitchens, and landscaped hospitality complexes across India.",
       },
       {
-        question: "How do you achieve column-free banquet halls and grand hotel lobbies?",
+        question: "How do you prevent bathroom leakage and acoustic issues in hotel buildings?",
         answer:
-          "We utilize post-tensioned (PT) transfer girders and composite structural steel framing to create wide, unobstructed banquet halls beneath multi-story guestroom towers.",
+          "Every wet core undergoes 72-hour ponding tests with crystalline/elastomeric waterproofing, while guestroom partitions are detailed for high STC acoustic isolation.",
       },
       {
-        question: "How do you prevent bathroom and kitchen leakage in multi-story hotels?",
+        question: "Can you execute heritage-adjacent resort or boutique hotel builds outside metro cities?",
         answer:
-          "We enforce sunken slab preparation, dual-layer crystalline and elastomeric waterproofing, mandatory 72-hour ponding tests, and pressure-tested plumbing manifolds.",
+          "Yes. Our completed Rajgarh Fort project in Khajuraho, Madhya Pradesh proves our ability to mobilize disciplined teams to heritage and destination hospitality sites.",
       },
       {
-        question: "Do you build resorts and staff quarters outside Delhi NCR as well?",
+        question: "Do you handle both civil structure and turnkey hotel MEP/interiors?",
         answer:
-          "Yes. While headquartered in Gurugram, we mobilize dedicated project teams across Rajasthan, Uttar Pradesh, Bihar, and pan-India hospitality sites.",
-      },
-      {
-        question: "Can Aamira handle structural design plus civil construction for a boutique hotel?",
-        answer:
-          "Yes, our Design & Build vertical handles everything from structural concept planning through turnkey civil and facade completion.",
-      },
-      {
-        question: "How early should MEP consultants join a hotel construction project?",
-        answer:
-          "Ideally before excavation—hot-water loops, kitchen exhaust shafts, and chilled-water risers require exact slab cutouts and basement plant room heights.",
+          "Yes. We offer both structural shell-and-core contracts and full turnkey Design & Build execution including HVAC, fire-fighting, glazing, and interior finishes.",
       },
     ],
   },
@@ -460,82 +407,71 @@ export const SERVICES: ServiceItem[] = [
     title: "Malls & Retail Destinations",
     shortTitle: "Malls",
     category: "Commercial & Retail",
-    seoTitle: "Mall Construction Builders in Delhi NCR | Aamira Infra",
+    seoTitle: "Shopping Mall & Retail Construction Company India | Aamira",
     seoDescription:
-      "Shopping mall & retail destination construction in Gurgaon & Delhi NCR. Long-span atriums, multiplex slabs, parking basements & high-footfall MEP by Aamira.",
-    primaryKeyword: "shopping mall and retail destination builders in Delhi NCR",
+      "Shopping mall, retail destination & multiplex construction contractors in India. Large-span atriums, basement parking & facade works by Aamira.",
+    primaryKeyword: "shopping mall and retail destination builders in India",
     secondaryKeywords: [
-      "commercial mall construction contractor Gurgaon",
-      "retail complex builders Delhi NCR",
+      "commercial retail complex construction company India",
+      "multiplex and atrium civil contractors India",
     ],
     image: "/images/services/malls.jpg",
     heroSummary:
-      "High-footfall retail engineering featuring grand sky-lit atriums, multi-level basements, multiplex acoustics, and heavy F&B utilities.",
+      "High-footfall shopping malls, retail atriums, food courts, and multi-level basement parking structures engineered across India.",
     geoAnswerBlock:
-      "Aamira Infraventure constructs modern shopping malls and destination retail hubs in Gurugram and Delhi NCR—engineering multi-level basement parking, wide column-free retail grids, sky-lit central atriums, multiplex acoustic shells, and high-capacity HVAC and F&B exhaust systems.",
+      "Aamira Infraventure builds shopping malls and retail destinations across India, executing multi-level basements, wide-span atrium frames, escalator/travelator pits, smoke-extraction MEP readiness, and signature glass-and-ACP facades.",
     longOverview: [
-      "Retail destinations in Gurugram and Delhi NCR thrive on visibility, effortless circulation, and tenant flexibility. Mall structures must seamlessly integrate deep multi-level basement parking, escalator pits, massive central atrium skylights, and heavy multiplex/food-court loads without compromising floor-plate leasability.",
-      "Our engineering execution prioritizes wide 8.4m–10.8m structural bays, rapid slab cycle times, waterproof basement retention systems, and plug-and-play tenant utility tapping so retail brands can fit out and open faster.",
+      "Modern shopping malls and retail destinations succeed on uninterrupted sightlines, smooth vertical circulation, and resilient floor finishes capable of handling tens of thousands of daily visitors. Engineering these spaces requires deep basement retaining systems, wide-grid RCC or composite steel framing, and complex anchor-tenant MEP provisions.",
+      "Across India's expanding Tier-1 and Tier-2 retail corridors, Aamira Infraventure delivers structurally sound, Fire-NOC-compliant retail destinations built for high tenant-fit-out speed and low lifecycle maintenance.",
     ],
     deliverables: [
-      { label: "Multi-Level Basements", detail: "Diaphragm/secant pile shoring, dewatering, and crystalline basement waterproofing." },
-      { label: "Atrium & Skylight Framing", detail: "Long-span structural steel trusses, spider glazing, and escalator structural pits." },
-      { label: "F&B & Multiplex Ready", detail: "Heavy live-load slabs, grease interceptors, acoustic multiplex boxes, and smoke extraction." },
-      { label: "Common Area Finishing", detail: "Heavy-duty stone flooring, architectural railings, and plaza hardscaping." },
+      { label: "Multi-Level Basement Parking", detail: "Contiguous/secant piling, raft foundations, ramp geometry, and crystalline waterproofing." },
+      { label: "Atrium & Anchor Retail Grids", detail: "Wide-column spacing, escalator/elevator cores, and high-load cinema/food-court slabs." },
+      { label: "Signature Facade & Glazing", detail: "Unitized/semi-unitized glass facades, ACP cladding, and weather-tight skylights." },
+      { label: "Retail MEP & Fire Systems", detail: "Centralized HVAC risers, sprinkler grids, smoke exhaust shafts, and DG power sync." },
     ],
     specsTable: [
-      { parameter: "Retail Structural Grid", standard: "8.4m × 8.4m to 10.8m PT/RCC Bays", benefit: "Maximizes unobstructed shopfront visibility & parking efficiency" },
-      { parameter: "Basement Retention", standard: "Watertight Diaphragm / Soldier Pile Walls", benefit: "Dry multi-level parking in high water-table NCR zones" },
-      { parameter: "Life Safety", standard: "NBC Part 4 Atrium Smoke Exhaust & Sprinklers", benefit: "Mandatory clearance for high-occupancy malls" },
-      { parameter: "Tenant Fit-Out Prep", standard: "Dedicated BTU Meters, F&B Drain & Exhaust", benefit: "Accelerates brand onboarding and rent commencement" },
+      { parameter: "Structural Grid", standard: "8.4m – 12m Wide Retail Column Bays", benefit: "Unobstructed shopfronts and tenant flexibility" },
+      { parameter: "Life Safety", standard: "NBC Part 4 Mercantile Fire Compliance", benefit: "Clear refuge areas, pressurized stairs & smoke control" },
+      { parameter: "Flooring & Finish", standard: "Heavy-Duty Screeds & Polished Concrete/Stone", benefit: "Zero cracking under high daily footfall" },
+      { parameter: "Envelope", standard: "Solar-Control DGU Glass & ACP Cladding", benefit: "Lower HVAC cooling load and lower TCO" },
     ],
     processSteps: [
-      { step: "01", title: "Retail Grid & Traffic Study", detail: "Align basement parking ramps, escalator cores, and anchor bays." },
-      { step: "02", title: "Shoring & Deep Excavation", detail: "Execute safe NCR deep-basement retention and dewatering." },
-      { step: "03", title: "Podium & Atrium Superstructure", detail: "Fast-track floor cycles with PT slabs and steel atrium roofs." },
-      { step: "04", title: "MEP, Skylights & Facade", detail: "Install heavy HVAC plants, facade glazing, and atrium finishes." },
-      { step: "05", title: "Fire NOC & Leasing Handover", detail: "Test smoke-extraction systems and deliver warm-shell retail units." },
+      { step: "01", title: "Geotechnical & Basement Shoring", detail: "Soil testing, dewatering, and perimeter piling for multi-level parking." },
+      { step: "02", title: "Podium & Atrium Superstructure", detail: "Precision RCC/steel framing for retail floors, food courts, and cinemas." },
+      { step: "03", title: "Facade & Vertical Mobility", detail: "Install glazing, skylights, escalator pits, and service lift cores." },
+      { step: "04", title: "Warm-Shell & Tenant Handover", detail: "Complete common-area MEP, fire testing, and tenant fit-out readiness." },
     ],
-    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work", "hayaat-hotel-structure-concept-design"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr", "fm2-superflat-warehouse-flooring-standards-manesar"],
-    updatedAt: "2026-12-15",
-    approvals: "DTCP / HSVP / MCD commercial zoning & parking ratio compliance, NBC Part 4 atrium smoke-extraction & Fire NOC readiness, Airport Authority height clearance, and GRAP-compliant deep-excavation shoring.",
-    typicalTimeline: "Multi-level basement retail complexes typically run 18–26 months to warm-shell leasing handover using PT slabs and system formwork.",
+    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work", "the-grand-dreams-hotel-kapashera-delhi"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "NBC Mercantile Group F fire-safety compliance, basement ventilation norms, structural stability certification, and municipal occupancy readiness.",
+    typicalTimeline: "16–26 months depending on gross leasable area (GLA) and basement depth.",
     faqs: [
       {
-        question: "What structural bay size works best for shopping malls in Gurgaon and Delhi NCR?",
+        question: "What retail mall construction scopes does Aamira Infraventure execute?",
         answer:
-          "An 8.4m × 8.4m or 9m × 9m grid is optimal because it aligns cleanly with three basement car-parking bays below while giving retail stores wide, column-free shopfronts above.",
+          "We execute basement excavation and shoring, RCC/steel superstructures, atrium skylights, escalator/lift cores, glass and ACP facades, common-area finishes, and MEP coordination.",
       },
       {
-        question: "How does Aamira manage deep basement excavation in Gurugram's soil conditions?",
+        question: "Can you deliver warm-shell retail spaces ready for anchor brand fit-outs?",
         answer:
-          "We coordinate geotechnical soil profiling, contiguous/secant pile or diaphragm shoring, multi-stage dewatering, and integral crystalline waterproofing for dry multi-level basements.",
+          "Yes. We hand over clean warm-shell bays with capped chilled-water, electrical, drainage, and fire-sprinkler tap-offs for rapid brand opening.",
       },
       {
-        question: "Can you construct food court and multiplex shells inside retail complexes?",
+        question: "How do you waterproof multi-level mall basements against high water tables?",
         answer:
-          "Yes. We design and execute higher live-load slabs, acoustic isolation walls for cinema screens, dedicated kitchen exhaust shafts, and grease-trap drainage networks.",
+          "We combine integral crystalline concrete admixtures, PVC/hydrophilic waterstops at construction joints, and external membrane protection.",
       },
       {
-        question: "What is 'warm-shell' vs. 'bare-shell' retail handover?",
+        question: "Do you build regional shopping complexes in Tier-2 cities across India?",
         answer:
-          "Bare-shell provides the RCC structure and utility risers; warm-shell adds finished common corridors, elevators/escalators, HVAC chilled-water tap-offs, sprinklers, and glazed shopfronts ready for brand fit-outs.",
+          "Yes. Our Pan-India mobilization model supports retail and commercial developments in both metro hubs and high-growth Tier-2/Tier-3 cities.",
       },
       {
-        question: "How do you accelerate construction timelines for commercial retail developers?",
+        question: "Do you also execute high-load warehouse or hypermarket flooring inside malls?",
         answer:
-          "By combining aluminum/system formwork, post-tensioned slabs, pre-engineered atrium steel trusses, and early MEP procurement.",
-      },
-      {
-        question: "Do you undertake mall refurbishment and facade modernization?",
-        answer:
-          "Yes. Through our Renovation & Expansion vertical, we modernize aging retail plazas with new glass facades, upgraded food courts, and improved vertical circulation.",
-      },
-      {
-        question: "How can developers or landowners initiate a retail mall project with Aamira?",
-        answer:
-          "Reach out via our Contact or Partnership page to review plot FAR, parking feasibility, and either turnkey EPC or Joint Venture development models.",
+          "Yes. Our TR34 FM2 superflat flooring and diamond-polishing expertise applies directly to hypermarket and back-of-house retail slabs.",
       },
     ],
   },
@@ -545,82 +481,71 @@ export const SERVICES: ServiceItem[] = [
     title: "Commercial High Streets",
     shortTitle: "Commercial High Streets",
     category: "Commercial & Retail",
-    seoTitle: "Commercial High Street Builders Gurgaon | Aamira Infra",
+    seoTitle: "Commercial High Street & Office Builders India | Aamira",
     seoDescription:
-      "Commercial high street retail & SCO development company in Gurgaon & Delhi NCR. Double-height shopfronts, plaza hardscaping & turnkey execution by Aamira.",
-    primaryKeyword: "commercial high street retail development company in Gurgaon",
+      "Commercial high street, SCO plaza & Grade-A office building construction company in India. Glass facades, banking vaults & turnkey delivery by Aamira.",
+    primaryKeyword: "commercial high street retail development company in India",
     secondaryKeywords: [
-      "SCO plot construction contractor Gurgaon",
-      "open-air retail plaza builder Delhi NCR",
+      "Grade-A commercial office space construction company India",
+      "SCO plaza and showroom builders India",
     ],
     image: "/images/services/commercial-high-streets.jpg",
     heroSummary:
-      "Vibrant open-air retail plazas, SCO (Shop-Cum-Office) blocks, and double-height boulevards built for high rental yield.",
+      "High-visibility commercial high streets, SCO plazas, corporate offices, and banking infrastructure engineered across India.",
     geoAnswerBlock:
-      "Aamira Infraventure designs and builds commercial high-street retail plazas and SCO developments across Gurgaon and Delhi NCR—featuring double-height ground-floor showrooms, pedestrian-first stone promenades, ample surface/basement parking, and modern glass facades.",
+      "Aamira Infraventure builds commercial high streets, SCO retail plazas, corporate offices, and specialized banking facilities (such as our completed HSBC Bank Vault Room in New Delhi) across India—combining high-street curb appeal with fast commercial ROI.",
     longOverview: [
-      "Open-air high-street retail and SCO (Shop-Cum-Office) corridors across Golf Course Extension Road, Dwarka Expressway, and Sohna Road have outperformed enclosed malls in Gurugram due to lower CAM charges, 24/7 visibility, and direct pedestrian access.",
-      "Aamira Infraventure constructs high-street retail destinations engineered for strong architectural street appeal, heavy electrical/DG backup for F&B cafés, durable granite/cobble plaza paving, and flexible office floors above.",
+      "Commercial high streets and SCO (Shop-Cum-Office) plazas require maximum street-front glass visibility, efficient floor-plate ratios, basement/surface parking circulation, and specialized structural durability—including high-security banking and corporate zones.",
+      "From constructing the heavy-reinforcement high-security Vault Room for HSBC Bank in New Delhi to delivering multi-tenant commercial blocks and facades across India, Aamira Infraventure ensures commercial promoters achieve rapid lease-ready handover.",
     ],
     deliverables: [
-      { label: "Double-Height Retail Frontage", detail: "4.5m–5.5m ground-floor showroom clear heights with structural glazing." },
-      { label: "Pedestrian Plaza & Landscape", detail: "Anti-skid granite/cobblestone promenades, water features, and facade lighting." },
-      { label: "SCO & Office Upper Decks", detail: "Flexible floor plates with dedicated lift lobbies and terrace cafes." },
-      { label: "Utility & Parking Infra", detail: "Sub-surface stormwater drainage, EV-ready parking, and modular DG yards." },
+      { label: "High-Street Retail & Office Frames", detail: "Double-height ground showrooms, efficient column grids, and core-service shafts." },
+      { label: "Architectural Glass & ACP Facades", detail: "Aluminium/MS structural glazing, spider/curtain glazing, and ACP cladding." },
+      { label: "Specialized Commercial & Bank Infra", detail: "High-security RCC vault rooms, server/UPS rooms, and acoustic office fit-outs." },
+      { label: "External Plaza & Utilities", detail: "CC/interlocking pedestrian plazas, storm drainage, rainwater harvesting, and STP." },
     ],
     specsTable: [
-      { parameter: "Ground Retail Height", standard: "4.5m – 5.5m Clear Showroom Height", benefit: "Supports mezzanine showrooms and flagship brand visibility" },
-      { parameter: "Plaza Hardscaping", standard: "Heavy-Duty Pavers & Permeable Drainage", benefit: "Zero waterlogging during Delhi NCR monsoons" },
-      { parameter: "Facade System", standard: "Frameless Toughened Glass & Metal Louvers", benefit: "High street appeal with low maintenance" },
-      { parameter: "Power & HVAC Prep", standard: "100% DG Load Provision & Outdoor VRF Decks", benefit: "Attracting premium F&B, salon, and banking tenants" },
+      { parameter: "Ground-Floor Clear Height", standard: "4.2m – 5.4m Showroom Geometry", benefit: "Supports mezzanine retail and flagship branding" },
+      { parameter: "Security & Banking", standard: "M40+ Double-Mat Rebar Vault Capability", benefit: "Proven execution for global banks like HSBC" },
+      { parameter: "Facade Engineering", standard: "Wind-Load Tested DGU & ACP Systems", benefit: "Thermal efficiency and premium street presence" },
+      { parameter: "Utility Infrastructure", standard: "Dedicated DG, Transformer & Rain Harvesting", benefit: "Self-sufficient commercial plaza operations" },
     ],
     processSteps: [
-      { step: "01", title: "Frontage & Zoning Plan", detail: "Maximize road-facing retail exposure and pedestrian flow." },
-      { step: "02", title: "Substructure & Services", detail: "Execute basements, drainage, STP, and underground utility trenches." },
-      { step: "03", title: "Superstructure Framing", detail: "Cast double-height retail podiums and upper commercial blocks." },
-      { step: "04", title: "Glazing & Plaza Hardscape", detail: "Install shopfront glazing, signage zones, and stone walkways." },
-      { step: "05", title: "Handover & Asset Launch", detail: "Deliver vibrant, lease-ready commercial high-street units." },
+      { step: "01", title: "Commercial Yield & Grid Review", detail: "Maximize usable carpet area and storefront visibility." },
+      { step: "02", title: "Foundation & RCC/PEB Frame", detail: "Execute basements, columns, and show-floor slabs on fast-track cycles." },
+      { step: "03", title: "Glazing, ACP & Core MEP", detail: "Install curtain-wall facades, lifts, fire-fighting, and electrical risers." },
+      { step: "04", title: "Plaza Paving & Handover", detail: "Complete external landscaping, signage zones, and occupancy readiness." },
     ],
-    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work", "hayaat-hotel-structure-concept-design"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "DTCP / HSVP SCO standard-design and FAR compliance, stormwater/rainwater harvesting readiness, Fire NOC for commercial occupancy, and NGT/GRAP dust-control governance.",
-    typicalTimeline: "A typical basement-plus-4-story commercial high-street or SCO block executes within 10–15 months following working-drawing release.",
+    relatedProjectSlugs: ["hsbc-bank-vault-room-lajpat-nagar-delhi", "warehouse-fm2-flooring-polish-work"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "Commercial zoning FAR compliance, NBC Business/Mercantile Fire NOC readiness, and municipal occupancy certification.",
+    typicalTimeline: "9–16 months for SCO/commercial high-street blocks depending on basement and floor count.",
     faqs: [
       {
-        question: "Why are commercial high streets and SCO plots booming in Gurgaon?",
+        question: "Does Aamira build SCO plots and multi-story commercial high streets in India?",
         answer:
-          "High-street developments in Gurgaon offer direct road visibility, lower common-area maintenance than closed malls, flexible office/F&B usage, and strong capital appreciation along Dwarka Expressway and Golf Course Extension.",
+          "Yes. We execute turnkey SCO plazas, retail showrooms, and commercial office buildings from excavation through glass facade and common-area finishes.",
       },
       {
-        question: "Does Aamira construct SCO (Shop-Cum-Office) plots in Gurugram?",
+        question: "What specialized commercial banking work has Aamira completed?",
         answer:
-          "Yes. We provide complete Design & Build and civil execution for single or combined SCO commercial plots complying with DTCP/HSVP bylaws in Gurugram.",
+          "We completed the high-security reinforced concrete Vault Room for HSBC Bank at Lajpat Nagar, New Delhi, meeting strict structural and banking security norms.",
       },
       {
-        question: "How do you design high streets to attract anchor F&B and retail brands?",
+        question: "Can landowners partner with Aamira on commercial high-street Joint Ventures?",
         answer:
-          "We build generous double-height ground floors, concealed outdoor VRF/chiller terraces, dedicated kitchen exhaust corridors, and shaded pedestrian boulevards.",
+          "Yes. Through our Development & Investment Partnership model, commercial landowners across India can co-develop high-street assets with our engineering and execution team.",
       },
       {
-        question: "How do you prevent monsoon waterlogging in open-air retail plazas?",
+        question: "Do you handle external plaza development, roads, and drainage?",
         answer:
-          "Our site grading integrates heavy-duty slot drains, catch basins, rainwater harvesting pits, and anti-skid granite/paver slopes engineered for peak NCR rainfall.",
+          "Yes. CC/interlocking roads, RCC storm drains, rainwater harvesting cum drainage systems, and landscaping are core in-house scopes.",
       },
       {
-        question: "Can landowners convert commercial land into a high street via Joint Venture?",
+        question: "How do you reduce commercial building cooling and operating costs?",
         answer:
-          "Yes. Through our Partnership program, landowners in Delhi NCR can collaborate with Aamira Infraventure for planning, development, and value creation.",
-      },
-      {
-        question: "What exterior facade materials last best in Delhi NCR's heat and dust?",
-        answer:
-          "We prioritize UV-stable architectural stone cladding, anodized aluminum louvers, high-performance DGU glazing, and elastomeric exterior coatings.",
-      },
-      {
-        question: "What is the typical build duration for a low-rise commercial high-street block?",
-        answer:
-          "A typical basement-plus-4-story commercial high-street or SCO block executes within 10 to 15 months from statutory approvals.",
+          "We integrate solar-control DGU glazing, insulated roof screeds, and energy-efficient MEP routing to minimize Total Cost of Ownership (TCO).",
       },
     ],
   },
@@ -630,82 +555,71 @@ export const SERVICES: ServiceItem[] = [
     title: "Residential High Streets",
     shortTitle: "Residential High Streets",
     category: "Commercial & Retail",
-    seoTitle: "Residential High Street Builders NCR | Aamira Infra",
+    seoTitle: "Residential & Mixed-Use Builders in India | Aamira Infra",
     seoDescription:
-      "Mixed-use residential high street developers & builders in Delhi NCR & Gurgaon. Retail podiums, luxury apartments & integrated community infra by Aamira.",
-    primaryKeyword: "residential high street and mixed-use builders in Delhi NCR",
+      "Residential high street, multistoried apartments & mixed-use builders in India. Acoustic zoning, podium landscaping & turnkey delivery by Aamira.",
+    primaryKeyword: "residential high street and mixed-use builders in India",
     secondaryKeywords: [
-      "mixed use residential development Gurgaon",
-      "high street apartments construction Delhi NCR",
+      "multistoried residential building contractors India",
+      "mixed use residential retail development India",
     ],
     image: "/images/services/residential-high-streets.jpg",
     heroSummary:
-      "Integrated mixed-use living combining ground-level convenience retail with serene, private residential towers above.",
+      "Integrated residential towers, stilt+4 luxury floors, and mixed-use neighborhood high streets engineered across India.",
     geoAnswerBlock:
-      "Aamira Infraventure builds residential high-street and mixed-use developments in Gurgaon and Delhi NCR—separating vibrant neighborhood retail podiums from secure, acoustically isolated residential towers, landscaped podium decks, and modern community amenities.",
+      "Aamira Infraventure builds residential high streets, multistoried apartments, and mixed-use developments across India—separating vibrant neighborhood retail podiums from secure, acoustically isolated residential towers and landscaped decks.",
     longOverview: [
-      "Modern urban families in Gurugram and Delhi NCR want walkable convenience—groceries, cafés, clinics, and fitness studios steps from their lobby—without sacrificing residential privacy, security, or green open space.",
-      "Our engineering blueprint solves mixed-use complexity cleanly: acoustic transfer slabs between retail and residences, segregated basement/elevator cores, landscaped podium gardens, and durable architectural finishes that sustain long-term residential desirability.",
+      "Modern urban families across India value walkable convenience—groceries, clinics, cafés, and fitness studios steps from their lobby—without sacrificing residential privacy, security, or acoustic calm. Achieving this balance demands intelligent vertical zoning, separate service/parking access, and vibration-free structural separation.",
+      "From residential staff accommodation quarters delivered for the Oberoi Group at Rajgarh Fort to multistoried residential and mixed-use buildings across India, Aamira Infraventure delivers durable homes built to IS-code seismic standards and leak-proof wet-core detailing.",
     ],
     deliverables: [
-      { label: "Segregated Core Engineering", detail: "Independent residential lift lobbies, access control, and visitor parking separation." },
-      { label: "Acoustic Transfer Podiums", detail: "Vibration/sound-insulated structural decks isolating retail noise from homes above." },
-      { label: "Podium Greens & Clubhouses", detail: "Waterproofed landscaped decks, walking loops, and community amenity blocks." },
-      { label: "Modern Living Infrastructure", detail: "FTTH fiber conduits, EV charging bays, solar-ready roofs, and treated water supply." },
+      { label: "Mixed-Use Podium & Towers", detail: "Independent structural and entry zoning separating retail footfall from residential lobbies." },
+      { label: "Turnkey Residential Civil & Finishes", detail: "RCC frames, AAC/brick masonry, waterproofing, woodwork, false ceilings, and stone/tile finishes." },
+      { label: "Water Supply & STP Infrastructure", detail: "DI/CI water supply mains, rainwater harvesting, and sewerage/STP integration." },
+      { label: "Landscaped Decks & Roads", detail: "Podium waterproofing, interlocking driveways, boundary walls, and green zones." },
     ],
     specsTable: [
-      { parameter: "Privacy & Security", standard: "100% Segregated Entry, Parking & Lift Cores", benefit: "Retail shoppers never mix with residential access" },
-      { parameter: "Acoustic Separation", standard: "Heavy Transfer Slab + Resilient Underlays", benefit: "Peaceful living directly above vibrant retail" },
-      { parameter: "Podium Waterproofing", standard: "Root-Resistant EPDM / Multi-Layer Membrane", benefit: "Leak-free landscaped gardens over basement/retail" },
-      { parameter: "Future Readiness", standard: "EV Charging Conduits & Smart Metering", benefit: "Long-term asset competitiveness in NCR" },
+      { parameter: "Structural Design", standard: "IS 456 & IS 1893 Seismic Ductile Detailing", benefit: "Multi-decade residential safety across India" },
+      { parameter: "Waterproofing", standard: "Multi-Layer Sunken Slab & Terrace Treatment", benefit: "Zero dampness in bathrooms, balconies, and roofs" },
+      { parameter: "Utility Infra", standard: "DI/CI Mains, STP & Rainwater Harvesting", benefit: "Reliable water pressure and sustainable drainage" },
+      { parameter: "Delivery Flexibility", standard: "Turnkey EPC or Landowner JV Model", benefit: "Aligned with developer and plot-owner goals" },
     ],
     processSteps: [
-      { step: "01", title: "Mixed-Use Master Planning", detail: "Balance retail podium yield with residential sunlight and privacy." },
-      { step: "02", title: "Transfer Structure & Cores", detail: "Engineer deep basements, separate cores, and podium transfer girders." },
-      { step: "03", title: "Residential Tower Execution", detail: "Maintain plumb accuracy, masonry quality, and window sealing." },
-      { step: "04", title: "Podium Landscape & Amenities", detail: "Build root-proof podium parks, lobbies, and retail shopfronts." },
-      { step: "05", title: "Quality Audit & Occupancy", detail: "Complete apartment snagging, fire NOC, and community handover." },
+      { step: "01", title: "Master Zoning & Utility Plan", detail: "Separate retail service bays from residential entry and basement parking." },
+      { step: "02", title: "RCC Superstructure", detail: "Execute seismic-compliant columns, slabs, and shear walls with cube testing." },
+      { step: "03", title: "MEP, Plumbing & Waterproofing", detail: "Pressure-test all water lines, drainage stacks, and wet-area membranes." },
+      { step: "04", title: "Interiors, Facade & Handover", detail: "Complete glazing, wood works, painting, landscaping, and snag-free keys." },
     ],
     relatedProjectSlugs: ["construction-of-staff-accommodation-building", "laying-di-pipe-line"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "Mixed-use zoning and RERA milestone alignment, Seismic Zone-IV ductile structural certification, dual-plumbing STP recycling readiness, and Fire NOC for residential-above-retail podiums.",
-    typicalTimeline: "Low-rise stilt+4 residential high-street blocks typically execute in 10–14 months; multi-story mixed-use podium developments span 18–28 months.",
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "RERA-aligned milestone quality, NBC Residential/Mercantile Fire NOC readiness, and municipal water/sewerage compliance.",
+    typicalTimeline: "12–24 months depending on tower height, basement levels, and unit finishes.",
     faqs: [
       {
-        question: "What is a residential high-street development?",
+        question: "Does Aamira build both independent residential blocks and multistoried towers?",
         answer:
-          "A residential high-street project pairs curated convenience retail and cafés at ground/podium levels with private residential apartments or builder floors above, creating a walkable live-work-shop ecosystem.",
+          "Yes. We construct multistoried residential buildings, stilt+4 luxury floors, staff housing complexes, and mixed-use residential high streets across India.",
       },
       {
-        question: "How does Aamira keep retail shoppers separate from residents?",
+        question: "How do you isolate retail noise from apartments in mixed-use buildings?",
         answer:
-          "We design completely independent vehicular ramps, dedicated residential drop-offs, card-controlled elevator lobbies, and separate service loading bays.",
+          "We design transfer-slab acoustic separation, independent elevator/stair cores, separate garbage/loading bays, and dedicated residential drop-offs.",
       },
       {
-        question: "Does noise from ground-floor retail affect apartments above?",
+        question: "Do you work with landowners on mixed-use residential redevelopment in India?",
         answer:
-          "We mitigate structure-borne sound using thick podium transfer slabs, acoustic ceiling treatments in retail units, and resilient floor underlays in residential levels.",
+          "Yes. Landowners across India can collaborate with us via Joint Venture or turnkey Design & Build contracts.",
       },
       {
-        question: "How do you waterproof landscaped podium gardens over retail shops?",
+        question: "Do you execute external water supply pipelines and STP works for residential townships?",
         answer:
-          "We apply multi-stage sloped screeds, root-resistant waterproofing membranes, drainage cells, and mandatory 72-hour flood testing before placing soil or pavers.",
+          "Yes. Our completed 100mm DI water supply pipeline and JJM tap connection works demonstrate full in-house utility execution.",
       },
       {
-        question: "Can you execute luxury low-rise residential floors or high-rise towers in NCR?",
+        question: "What interior finishing scopes do you cover for residential projects?",
         answer:
-          "Yes, we construct both stilt+4 independent luxury residential blocks in Delhi/Gurgaon and multi-story mixed-use towers.",
-      },
-      {
-        question: "What green and smart-home provisions are built into your residential projects?",
-        answer:
-          "Provisions include solar rooftop conduits, rainwater harvesting, dual-plumbing STP water recycling, EV-ready parking, and high-efficiency UPVC/aluminum glazing.",
-      },
-      {
-        question: "Do you work with landowners on mixed-use residential redevelopment in Delhi NCR?",
-        answer:
-          "Yes, landowners with commercial-mixed or urban residential plots can engage us via turnkey contracting or structured JV partnerships.",
+          "We execute false ceilings, wood works, modular/custom joinery, tiling, painting, aluminium glazing, and complete MEP fixture installation.",
       },
     ],
   },
@@ -713,84 +627,73 @@ export const SERVICES: ServiceItem[] = [
     slug: "schools-universities-construction",
     index: "09",
     title: "Schools & Universities",
-    shortTitle: "Schools & Campuses",
+    shortTitle: "Schools & Universities",
     category: "Social & Institutional",
-    seoTitle: "School & University Builders Delhi NCR | Aamira Infra",
+    seoTitle: "School & University Campus Builders India | Aamira Infra",
     seoDescription:
-      "School, college & university campus construction contractors in Delhi NCR & India. Safe, daylight-filled, NBC-compliant educational buildings by Aamira.",
-    primaryKeyword: "school and university campus construction contractors in Delhi NCR",
+      "School, hostel & university campus construction contractors in India. NBC-compliant classrooms, labs & student hostels by Aamira Infraventure.",
+    primaryKeyword: "school and university campus construction contractors in India",
     secondaryKeywords: [
-      "educational institutional builders Gurgaon",
-      "college campus civil construction India",
+      "government school and hostel building contractors India",
+      "educational institutional construction company India",
     ],
     image: "/images/services/schools-universities.jpg",
     heroSummary:
-      "Future-ready K-12 schools, university academic blocks, laboratories, hostels, and sports infrastructure built for generational durability.",
+      "Safe, daylight-filled K-12 schools, government academic complexes, student hostels, and university campuses delivered across India.",
     geoAnswerBlock:
-      "Aamira Infraventure constructs K-12 schools, colleges, and university campuses across Delhi NCR and North India—delivering daylight-optimized classrooms, science/engineering labs, auditoriums, student hostels, and strict seismic/fire-safety compliance on academic-calendar timelines.",
+      "Aamira Infraventure constructs K-12 schools, government academic complexes, and residential student hostels across India—proven by our completed works for Seth MR Jaipuriya School (Lucknow) and ongoing UP Government School & Hostel at Awanti, Chandauli.",
     longOverview: [
-      "Educational institutions operate on rigid annual admission calendars—missing a handover by even 60 days can delay an entire academic session. At the same time, school and university buildings endure decades of intense daily student footfall and demand exemplary safety, acoustic clarity, and thermal comfort.",
-      "We partner with educational trusts, foundations, and institutional boards to execute multi-phase master campuses: starting with academic blocks and administrative wings, then expanding seamlessly into auditoriums, hostels, and sports complexes without disrupting active classes.",
+      "Educational institutions require buildings that inspire learning while meeting strict child-safety, acoustic, daylighting, and NBC fire-evacuation benchmarks. Moreover, academic calendars leave zero room for handover delays—facilities must be ready before admissions and term openings.",
+      "With completed civil and institutional plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow and ongoing construction of the UP Government School & Hostel Building at Awanti, Chandauli, Aamira Infraventure delivers institutional campuses across India on schedule and within budget.",
     ],
     deliverables: [
-      { label: "Academic & Lab Blocks", detail: "Daylight-oriented classrooms, wet/dry laboratories, libraries, and smart-board conduits." },
-      { label: "Auditoriums & Cafeterias", detail: "Long-span acoustic halls, tiered seating structures, and hygienic dining blocks." },
-      { label: "Student Hostels & Housing", detail: "High-durability residential wings, warden blocks, and central hot-water/RO systems." },
-      { label: "Child & Campus Safety", detail: "NBC educational fire-stair widths, anti-skid corridors, and seismic Zone-IV framing." },
+      { label: "Academic & Lab Buildings", detail: "Daylight-optimized classrooms, science/computer labs, libraries, and auditoriums." },
+      { label: "Student Hostels & Dining", detail: "Durable residential dormitory blocks, kitchen/mess utilities, and warden quarters." },
+      { label: "Institutional Plumbing & Safety", detail: "High-capacity toilet blocks, RO/water supply lines, wide fire stairs, and barrier-free ramps." },
+      { label: "Sports Grounds & Site Infra", detail: "Boundary walls, interlocking walkways, rainwater harvesting, and campus roads." },
     ],
     specsTable: [
-      { parameter: "Safety & Egress", standard: "NBC Part 4 Educational Occupancy & Seismic Zone-IV", benefit: "Wide evacuation stairs, safe balustrades & structural resilience" },
-      { parameter: "Acoustic & Thermal", standard: "Insulated Roofs, Cross-Ventilation & Acoustic Panels", benefit: "Quiet classrooms and lower summer HVAC bills" },
-      { parameter: "Campus Phasing", standard: "Zero-Disruption Multi-Phase Expansion", benefit: "Allows admissions to open in Phase 1 while Phase 2 builds" },
-      { parameter: "Material Durability", standard: "Abrasion-Resistant Terrazzo/Kota/Vitrified Specs", benefit: "Handles heavy student traffic with minimal maintenance" },
+      { parameter: "Proven Institutions", standard: "Seth MR Jaipuriya School & UP Govt. School", benefit: "Track record across private & public education" },
+      { parameter: "Safety & Evacuation", standard: "NBC Group B Educational Fire & Seismic Norms", benefit: "Wide corridors, dual staircases & child-safe railings" },
+      { parameter: "Durability", standard: "Heavy-Duty Institutional Finishes & Plumbing", benefit: "Low annual maintenance under high student footfall" },
+      { parameter: "Schedule Discipline", standard: "Academic-Calendar Milestone Locking", benefit: "Ready in time for session openings" },
     ],
     processSteps: [
-      { step: "01", title: "Campus Master Phasing", detail: "Sequence academic, sports, and hostel blocks around term dates." },
-      { step: "02", title: "Daylight & NBC Safety Design", detail: "Optimize north light, corridor widths, and universal accessibility." },
-      { step: "03", title: "Rapid Structural Framing", detail: "Deploy modular formwork for fast classroom bay repetition." },
-      { step: "04", title: "Labs, Auditorium & Utilities", detail: "Install lab gas/fume lines, acoustics, RO plants, and solar roofs." },
-      { step: "05", title: "Pre-Term Commissioning", detail: "Certify fire NOC, safe play surfaces, and deliver before term start." },
+      { step: "01", title: "Campus Masterplanning & Audit", detail: "Plan academic blocks, hostels, sports aprons, and bus drop-offs." },
+      { step: "02", title: "Seismic-Safe RCC Structure", detail: "Execute wide-span classroom slabs and hostel wings with strict lab QA." },
+      { step: "03", title: "Institutional MEP & Plumbing", detail: "Install high-capacity water/sanitary cores, electrical, and fire safety." },
+      { step: "04", title: "Campus Finishing & Handover", detail: "Complete child-safe railings, flooring, painting, and external roads." },
     ],
-    relatedProjectSlugs: ["prefabricated-building-nuppl", "construction-of-staff-accommodation-building"],
-    relatedInsightSlugs: ["turnkey-construction-guide-gurgaon-delhi-ncr"],
-    updatedAt: "2026-12-15",
-    approvals: "Institutional land-use & FAR alignment, NBC Part 4 educational fire-egress compliance, barrier-free accessibility ramps, Seismic Zone-IV structural certification, and rainwater harvesting.",
-    typicalTimeline: "Phased academic blocks are scheduled around admission calendars, typically spanning 9–14 months per phase from mobilization to pre-term handover.",
+    relatedProjectSlugs: ["government-school-hostel-awanti-chandauli", "seth-mr-jaipuriya-school-lucknow"],
+    relatedInsightSlugs: ["turnkey-construction-guide-india"],
+    updatedAt: "2026-12-18",
+    approvals: "CBSE/ICSE/UGC spatial norms, NBC Part 4 Educational (Group B) Fire NOC readiness, barrier-free accessibility, and public-works quality audit compliance.",
+    typicalTimeline: "10–18 months depending on built-up area, hostel capacity, and phased academic-block handover.",
     faqs: [
       {
-        question: "How does Aamira ensure campus construction finishes before the academic session?",
+        question: "What school and educational projects has Aamira Infraventure worked on?",
         answer:
-          "We structure backward schedules locked to your admission cut-off date, using repetitive classroom structural grids, modular formwork, and parallel MEP finishing.",
+          "We completed civil and plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow and are currently constructing a Government School & Hostel Building at Awanti, Chandauli for the UP Government.",
       },
       {
-        question: "What safety standards are followed for K-12 school buildings in Delhi NCR?",
+        question: "What safety standards are followed for K-12 school and hostel buildings?",
         answer:
-          "Every school building adheres to NBC Part 4 educational fire-safety norms, wide dual staircases, anti-skid flooring, child-safe railing heights, CCTV conduits, and seismic Zone-IV detailing.",
+          "All educational builds follow NBC Group B fire-safety norms, wide evacuation staircases, seismic ductile detailing, non-slip flooring, and child-safe parapet heights.",
       },
       {
-        question: "Can you build a campus in phases while classes are already running?",
+        question: "Can Aamira build student hostels and faculty quarters alongside academic blocks?",
         answer:
-          "Yes. We erect secure perimeter hoarding, dedicated contractor material gates, and noise-managed schedules so existing school blocks operate safely alongside new wing construction.",
+          "Yes. Residential hostels, dining halls, and staff accommodation blocks are core capabilities—as demonstrated in our UP Government hostel and Oberoi staff housing projects.",
       },
       {
-        question: "Do you construct university hostels, auditoriums, and sports facilities?",
+        question: "Do you execute educational campus projects across all states in India?",
         answer:
-          "Yes, our institutional scope covers academic buildings, laboratories, multi-tier auditoriums, student hostels, dining halls, and outdoor sports courts.",
+          "Yes. We mobilize Pan-India for private educational trusts, K-12 school chains, universities, and government institutional tenders.",
       },
       {
-        question: "How do you reduce long-term electricity and cooling costs for schools?",
+        question: "Can you deliver phased classroom wings before the new academic session?",
         answer:
-          "We combine passive orientation, insulated roofs, shaded corridors, solar-ready terraces, LED daylighting, and rainwater harvesting recharge pits.",
-      },
-      {
-        question: "Can educational trusts hire Aamira for both consultancy and construction?",
-        answer:
-          "Yes, trusts and societies frequently engage us for turnkey Design & Build delivery—eliminating the burden of managing multiple sub-contractors.",
-      },
-      {
-        question: "Do you execute institutional projects outside Gurgaon and Delhi?",
-        answer:
-          "Yes, we deliver institutional and social infrastructure projects across Delhi NCR, Uttar Pradesh, Bihar, Rajasthan, and neighboring North Indian states.",
+          "Yes. We structure critical-path schedules to hand over priority classroom and admin wings ahead of term opening dates.",
       },
     ],
   },

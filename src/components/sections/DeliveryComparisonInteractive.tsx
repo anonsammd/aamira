@@ -23,7 +23,7 @@ const TRACKS: TrackOption[] = [
     label: "Turnkey Design & Build",
     heading: "Single-Window EPC & Turnkey Construction",
     bestFor:
-      "Hospitals, hotels, SCO commercial high streets, schools & corporate buildings in Delhi & Gurgaon.",
+      "Hospitals, hotels, commercial high streets, PEB warehouses, schools & infrastructure across India.",
     riskOwner:
       "One accountable partner across engineering, procurement, civil superstructure, MEP & handover.",
     costControl:
@@ -41,7 +41,7 @@ const TRACKS: TrackOption[] = [
     label: "Consultancy & PMC",
     heading: "Independent BOQ Audit, Tendering & Site PMC",
     bestFor:
-      "Delhi NCR promoters, medical trusts & investors seeking independent technical and cost control.",
+      "Pan-India promoters, medical trusts & investors seeking independent technical and cost control.",
     riskOwner:
       "Owner retains direct vendor contracts while Aamira governs quality, schedules & RA bills.",
     costControl:
@@ -77,7 +77,7 @@ const TRACKS: TrackOption[] = [
     label: "Landowner Joint Venture",
     heading: "Joint Development & Institutional Execution Alliances",
     bestFor:
-      "Prime commercial, SCO, hospitality & mixed-use landholders across South Delhi, West Delhi & Gurugram.",
+      "Prime commercial, hospitality, healthcare & mixed-use landholders across India.",
     riskOwner:
       "Shared development framework aligning land potential with capital & execution discipline.",
     costControl:

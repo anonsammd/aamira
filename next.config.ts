@@ -67,8 +67,8 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
-        source: "/project/prefabricated-building-nuppl",
-        destination: "/projects/prefabricated-building-nuppl",
+        source: "/delhi-ncr",
+        destination: "/pan-india",
         permanent: true,
       },
       {
@@ -78,7 +78,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/project/milion-hope-hospital",
-        destination: "/projects/milion-hope-hospital",
+        destination: "/projects/rs-healthcare-hospital-aurangabad",
         permanent: true,
       },
       {
@@ -93,7 +93,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/project/hayaat-hotel-structure-concept-design",
-        destination: "/projects/hayaat-hotel-structure-concept-design",
+        destination: "/projects/the-grand-dreams-hotel-kapashera-delhi",
         permanent: true,
       },
 

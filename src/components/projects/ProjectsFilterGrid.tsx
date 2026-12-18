@@ -2,12 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, MapPin } from "lucide-react";
 import type { ProjectItem } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 
-export function ProjectsFilterGrid({ projects }: { projects: ProjectItem[] }) {
+export function ProjectsFilterGrid({
+  projects,
+}: {
+  projects: ProjectItem[];
+}) {
   const categories = [
     "All",
     ...Array.from(new Set(projects.map((p) => p.category))),
@@ -112,23 +116,26 @@ export function ProjectsFilterGrid({ projects }: { projects: ProjectItem[] }) {
               className="flex flex-1 flex-col"
             >
               <div className="relative h-60 w-full overflow-hidden">
-                <Image
+                <ArchitecturalFrame
                   src={proj.image}
-                  alt={
-                    proj.isIllustrative
-                      ? `Illustrative visual for ${proj.title}`
-                      : `${proj.title} — ${proj.location}`
-                  }
-                  fill
+                  alt={`${proj.title} — ${proj.location}`}
+                  label={proj.shortTitle}
+                  sublabel="Site Photography Slot Prepared"
+                  className="h-full w-full"
+                  imgClassName="transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#061124]/80 via-transparent to-transparent" />
-                {proj.isIllustrative && (
-                  <span className="absolute right-3 top-3 rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
-                    Illustrative image
-                  </span>
-                )}
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#061124]/80 via-transparent to-transparent" />
+                <span
+                  className={cn(
+                    "absolute right-3 top-3 rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-wider shadow",
+                    proj.status === "Ongoing"
+                      ? "bg-[#d4af37] text-[#061124]"
+                      : "border border-emerald-400/40 bg-[#061124]/85 text-emerald-300"
+                  )}
+                >
+                  {proj.status === "Ongoing" ? "Running" : "Completed"}
+                </span>
                 <span className="absolute bottom-3 left-4 inline-flex items-center gap-1 rounded-full bg-[#061124]/85 px-3 py-1 text-xs text-[#e6c86b]">
                   <MapPin className="h-3 w-3" /> {proj.location}
                 </span>
@@ -137,7 +144,7 @@ export function ProjectsFilterGrid({ projects }: { projects: ProjectItem[] }) {
               <div className="flex flex-1 flex-col justify-between space-y-3 p-6">
                 <div>
                   <div className="text-xs font-semibold text-[#9a6e04]">
-                    {proj.category}
+                    {proj.category} • {proj.client}
                   </div>
                   <h2 className="mt-1 font-display text-xl font-semibold text-[#0b2249] transition-colors group-hover:text-[#9a6e04]">
                     {proj.title}

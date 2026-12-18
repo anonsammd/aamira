@@ -454,7 +454,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         error:
-          "We could not send your enquiry right now. Please contact our Gurugram desk directly via WhatsApp or phone.",
+          "We could not send your enquiry right now. Please contact our engineering desk directly via WhatsApp or phone.",
       },
       { status: 502 }
     );

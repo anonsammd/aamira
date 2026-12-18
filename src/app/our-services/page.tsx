@@ -1,26 +1,27 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { SERVICES } from "@/data/services";
 import { SERVICES_HUB_FAQS } from "@/data/faqs";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
 import { DeliveryComparisonInteractive } from "@/components/sections/DeliveryComparisonInteractive";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Turnkey Construction Services in Delhi & Gurgaon | Aamira",
+  title: "Turnkey Construction Services in India | Aamira Infra",
   description:
-    "Specialized construction verticals in Delhi & Gurgaon NCR: Design & Build, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, High Streets & Campuses.",
+    "Pan-India construction verticals: Design & Build EPC, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, High Streets & Campuses up to Rs. 25 Cr.",
   path: "/our-services",
   keywords: [
-    "turnkey construction services in Delhi",
-    "construction company in Gurgaon and Delhi NCR",
-    "commercial high street builders Delhi Gurgaon",
-    "hospital and hotel construction Delhi NCR",
+    "turnkey construction company in India",
+    "civil construction and infrastructure contractors in India",
+    "design and build EPC contractors in India",
+    "hospital and healthcare construction company in India",
   ],
 });
 
@@ -49,7 +50,7 @@ export default function OurServicesPage() {
             </h1>
             <BlueprintRule />
             <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-              As a turnkey construction company in Gurgaon and Delhi NCR, we unite single-window Design &amp; Build and construction project management consultancy with specialized civil execution across Healthcare Hospitals, Luxury Hotels, Retail Malls, SCO Commercial High Streets, Mixed-Use Residential High Streets, Industrial Warehouses, and Institutional Campuses.
+              As a Pan-India turnkey construction company, we unite single-window Design &amp; Build EPC and construction project management consultancy with specialized civil execution across Healthcare Hospitals, Luxury Hotels, Retail Malls, Commercial High Streets, Mixed-Use Residential High Streets, PEB Industrial Warehouses, and Institutional Campuses.
             </p>
           </div>
         </div>
@@ -65,20 +66,19 @@ export default function OurServicesPage() {
                 className="group flex flex-col overflow-hidden rounded-3xl border border-[#e2dfd7] bg-white shadow-sm transition-all hover:-translate-y-1.5 hover:border-[#d4af37] hover:shadow-xl"
               >
                 <div className="relative h-56 w-full overflow-hidden">
-                  <Image
+                  <ArchitecturalFrame
                     src={svc.image}
-                    alt={`Illustrative architectural render for ${svc.title}`}
-                    fill
+                    alt={`${svc.title} services across India`}
+                    label={svc.title}
+                    sublabel="Service Photography Slot Prepared"
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="h-full w-full"
+                    imgClassName="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 card-scrim" />
+                  <div className="pointer-events-none absolute inset-0 card-scrim" />
                   <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2 text-xs">
                     <span className="rounded-full bg-[#061124]/85 px-3 py-1 text-[#e6c86b] border border-[#d4af37]/35">
                       {svc.index} &bull; {svc.category}
-                    </span>
-                    <span className="rounded-full border border-white/15 bg-[#061124]/75 px-2.5 py-0.5 text-[10px] font-medium text-slate-200">
-                      Illustrative image
                     </span>
                   </div>
                 </div>
@@ -119,10 +119,10 @@ export default function OurServicesPage() {
               Interactive Delivery Comparison
             </span>
             <h2 className="font-display text-3xl font-semibold text-[#0b2249]">
-              Choosing the Right Delivery Model for Your Delhi NCR Asset
+              Choosing the Right Delivery Model for Your Asset Across India
             </h2>
             <p className="text-sm leading-relaxed text-slate-600">
-              Whether appointing a design and build construction firm in Delhi and Gurugram, hiring independent PMC consultants for value-engineered BOQ audits, executing seismic Zone-IV commercial building expansion, or structuring a landowner joint venture in South Delhi or Gurgaon, compare accountability models below.
+              Whether appointing design and build EPC contractors in India, hiring independent PMC consultants for value-engineered BOQ audits, executing seismic IS-code commercial building expansion, or structuring a landowner joint venture anywhere in India, compare accountability models below.
             </p>
           </GsapReveal>
 
@@ -171,7 +171,7 @@ export default function OurServicesPage() {
                 </tr>
                 <tr className="bg-[#f8f7f3]">
                   <td className="px-5 py-4 font-semibold text-[#0b2249]">Landowner &amp; JV Partnerships</td>
-                  <td className="px-5 py-4 text-slate-600">Prime landholders in Gurgaon &amp; Delhi NCR</td>
+                  <td className="px-5 py-4 text-slate-600">Prime landholders &amp; commercial developers across India</td>
                   <td className="px-5 py-4 text-slate-600">Feasibility, joint development structuring &amp; revenue creation</td>
                   <td className="px-5 py-4">
                     <Link href="/partnership" className="font-semibold text-[#9a6e04] hover:underline">
@@ -200,9 +200,14 @@ export default function OurServicesPage() {
         </div>
       </section>
 
+      <PanIndiaScopeBlock
+        title="Complete Pan-India Construction, Civil & MEP Service Directory"
+        intro="From Design & Build EPC and PMC Consultancy to Hospitals, Luxury Hotels, Malls, Commercial High Streets, PEB Warehouses, and DI Pipelines."
+      />
+
       <FaqSection
         title="Construction Services FAQs"
-        subtitle="Answers covering turnkey contracting, PMC consultancy, Delhi NCR bylaws, and specialized verticals."
+        subtitle="Answers covering turnkey contracting, PMC consultancy, Pan-India compliance, and specialized verticals."
         faqs={SERVICES_HUB_FAQS}
       />
 

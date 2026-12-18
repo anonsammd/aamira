@@ -14,9 +14,9 @@ interface SharedCTAProps {
 }
 
 export function SharedCTA({
-  eyebrow = "READY TO BUILD IN DELHI NCR & BEYOND",
+  eyebrow = "READY TO BUILD ACROSS INDIA",
   heading = "Quality Construction. Responsible Execution. Lasting Value.",
-  description = "Partner with Gurugram's precision-driven construction and infrastructure team for turnkey Design & Build, PMC consultancy, or landowner joint ventures.",
+  description = "Partner with Aamira Infraventure's Pan-India construction and infrastructure team for turnkey Design & Build EPC, PMC consultancy, or landowner joint ventures.",
   primaryLabel = "Request a Project Quote",
   primaryHref = "/contact-us",
   secondaryLabel = "Explore Partnerships",

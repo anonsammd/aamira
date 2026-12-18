@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Aamira Infraventure",
     short_name: "Aamira",
     description:
-      "Turnkey construction, civil engineering, and infrastructure development across Gurgaon and Delhi NCR.",
+      "Turnkey construction, civil engineering, PEB structures, and infrastructure development across India.",
     start_url: "/",
     display: "standalone",
     background_color: "#061124",

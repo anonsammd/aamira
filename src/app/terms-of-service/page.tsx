@@ -25,7 +25,7 @@ export default function TermsOfServicePage() {
           All engineering descriptions, service workflows, and project summaries presented on this website are provided for informational and business evaluation purposes. Formal project scopes, BOQs, timelines, and commercial commitments are governed strictly by executed bilateral contracts.
         </p>
         <p className="text-base leading-relaxed text-slate-700">
-          All brand trademarks, the Aamira Infraventure architectural monogram, and written copy are the intellectual property of {COMPANY.legalName}. Jurisdiction for all corporate matters rests with the courts of Gurugram / Delhi NCR, India.
+          All brand trademarks, the Aamira Infraventure architectural monogram, and written copy are the intellectual property of {COMPANY.legalName}. Jurisdiction for all corporate matters rests with the competent courts of Haryana, India.
         </p>
         </GsapReveal>
       </div>

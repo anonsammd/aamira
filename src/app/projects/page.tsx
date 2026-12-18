@@ -1,22 +1,27 @@
+import Link from "next/link";
+import { CheckCircle2, Clock } from "lucide-react";
 import { getAllProjects } from "@/lib/content";
+import { COMPLETED_PROJECTS, ONGOING_PROJECTS } from "@/data/projects";
 import { PROJECTS_FAQS } from "@/data/faqs";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { ProjectsFilterGrid } from "@/components/projects/ProjectsFilterGrid";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Projects Portfolio | Builders in Gurgaon & India",
+  title: "Projects Portfolio | Pan-India Builders | Aamira Infra",
   description:
-    "Explore Aamira Infraventure's executed infrastructure, healthcare, hospitality, DI pipeline, prefabricated & FM2 warehouse flooring projects.",
+    "Explore Aamira Infraventure's completed (Projects Done) & ongoing (Projects Running) hospitals, hotels, bridges, DI pipelines & FM2 warehouses across India.",
   path: "/projects",
   keywords: [
-    "Aamira Infraventure projects",
-    "industrial warehouse FM2 flooring contractor Gurgaon",
-    "hospital construction projects India",
+    "turnkey construction company in India",
+    "civil construction and infrastructure contractors in India",
+    "hospital and healthcare construction company in India",
+    "industrial warehouse FM2 flooring and polish contractor India",
   ],
 });
 
@@ -38,15 +43,29 @@ export default function ProjectsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-5">
             <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
-              Home &bull; Portfolio
+              Home &bull; Pan-India Portfolio
             </div>
             <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
               Landmark Projects Across Infrastructure, Healthcare &amp; Hospitality
             </h1>
             <BlueprintRule />
             <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
-              Every project reflects disciplined civil engineering—spanning industrial pre-fab campuses at NUPPL Ghatampur, Ductile Iron utility pipelines, FM2 superflat warehouse floors, multi-specialty hospitals in Bihar, and luxury hospitality infrastructure.
+              Every project reflects disciplined Pan-India civil engineering—spanning multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality (The Grand Dreams for AroraCrest Holdings, Oberoi Group Rajgarh Fort), SLRB bridges, Ductile Iron water pipelines, FM2 superflat warehouse flooring, and government schools.
             </p>
+            <div className="flex flex-wrap gap-3 pt-2">
+              <Link
+                href="/projects/done"
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-400/40 bg-emerald-500/10 px-5 py-2.5 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/20"
+              >
+                <CheckCircle2 className="h-4 w-4" /> Projects Done ({COMPLETED_PROJECTS.length})
+              </Link>
+              <Link
+                href="/projects/running"
+                className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/50 bg-[#d4af37]/15 px-5 py-2.5 text-sm font-semibold text-[#f3cf7a] transition hover:bg-[#d4af37]/25"
+              >
+                <Clock className="h-4 w-4" /> Projects Running ({ONGOING_PROJECTS.length})
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -56,16 +75,21 @@ export default function ProjectsPage() {
           <ProjectsFilterGrid projects={projects} />
           <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 space-y-3">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249]">
-              Civil Engineering &amp; Turnkey Execution Across India
+              Civil Construction &amp; Turnkey EPC Execution Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              Beyond our core Gurugram and Delhi NCR turnkey construction and SCO commercial high-street practice, our project engineering teams mobilize across Uttar Pradesh, Bihar, Madhya Pradesh, and Rajasthan—delivering prefabricated industrial buildings, Ductile Iron (DI) water pipelines, TR34 FM2 superflat warehouse flooring, multi-specialty healthcare hospitals, and hospitality infrastructure.
+              As a Pan-India turnkey construction company and civil infrastructure contractor, Aamira Infraventure mobilizes engineering teams across New Delhi, Haryana, Uttar Pradesh, Bihar, Madhya Pradesh, and growth corridors nationwide—delivering contracts up to Rs. 25 Crore across hospitals, hotels, schools, bridges, DI pipelines, and TR34 FM2 industrial warehouses.
             </p>
           </GsapReveal>
         </div>
       </section>
 
       <GoldSwooshDivider />
+
+      <PanIndiaScopeBlock
+        title="Pan-India Construction & Infrastructure Scope Across All Project Sectors"
+        intro="Every completed and ongoing site is backed by Aamira Infraventure's 50+ member engineering team and Rs. 25 Crore single-contract execution capacity."
+      />
 
       <FaqSection
         title="Project Portfolio & Execution FAQs"

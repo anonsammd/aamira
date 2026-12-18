@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Image from "next/image";
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 import type { ServiceItem } from "@/data/services";
+import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { StackedServicesEnhancer } from "@/components/home/StackedServicesEnhancer";
 
 interface StackedServicesProps {
@@ -46,20 +46,17 @@ export function StackedServices({
             >
               <div className="grid items-stretch lg:grid-cols-12">
                 <div className="relative min-h-[240px] lg:col-span-5 lg:min-h-[380px]">
-                  <Image
+                  <ArchitecturalFrame
                     src={svc.image}
-                    alt={`Illustrative architectural render for ${svc.title}`}
-                    fill
-                    loading="lazy"
+                    alt={`${svc.title} across India`}
+                    label={svc.title}
+                    sublabel="Service Photography Slot Prepared"
                     sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover"
+                    className="h-full w-full"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#061124]/80 via-transparent to-[#061124]/25 lg:bg-gradient-to-r lg:from-transparent lg:to-[#0b2249]/85" />
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#061124]/80 via-transparent to-[#061124]/25 lg:bg-gradient-to-r lg:from-transparent lg:to-[#0b2249]/85" />
                   <span className="absolute left-4 top-4 rounded-full border border-[#d4af37]/40 bg-[#061124]/85 px-3 py-1 text-xs font-medium text-[#e6c86b]">
                     {svc.index} &bull; {svc.category}
-                  </span>
-                  <span className="absolute bottom-4 left-4 rounded-full border border-white/15 bg-[#061124]/80 px-2.5 py-0.5 text-[11px] text-slate-200">
-                    Illustrative image
                   </span>
                 </div>
 
@@ -111,7 +108,7 @@ export function StackedServices({
                 Our Construction Verticals
               </h3>
               <p className="mt-1 text-sm text-slate-300">
-                Direct technical pages for every sector Aamira Infraventure executes across Gurgaon, Delhi NCR, and North India.
+                Direct technical pages for every sector Aamira Infraventure executes across India.
               </p>
             </div>
           </div>
