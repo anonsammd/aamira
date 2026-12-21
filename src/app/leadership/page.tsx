@@ -57,11 +57,11 @@ export default function LeadershipPage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 items-center">
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
-              <div className="relative mx-auto max-w-md overflow-hidden rounded-3xl border-2 border-[#d4af37]/50 shadow-2xl">
+              <div className="relative mx-auto max-w-sm overflow-hidden rounded-2xl border-2 border-[#d4af37]/50 shadow-2xl sm:max-w-md sm:rounded-3xl">
                 <ParallaxFrame className="relative w-full">
                   <Image
                     src={COMPANY.leadership.image}
@@ -89,7 +89,7 @@ export default function LeadershipPage() {
               <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#d4af37]">
                 <Award className="h-4 w-4" /> Driven by Vision &bull; Guided by Experience
               </div>
-              <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">
+              <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
                 Executive Leadership Anchored In On-Site Execution
               </h1>
               <BlueprintRule />
@@ -128,10 +128,10 @@ export default function LeadershipPage() {
 
       <GoldSwooshDivider />
 
-      <section className="bg-[#f8f7f3] py-24 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
-          <GsapReveal stagger={0.1} className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-3xl border border-[#e2dfd7] bg-white p-8 space-y-3">
+      <section className="bg-[#f8f7f3] py-12 text-[#0f172a] sm:py-20 lg:py-24">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-14 sm:px-6 lg:px-8">
+          <GsapReveal stagger={0.1} className="grid gap-4 sm:gap-8 md:grid-cols-2">
+            <div className="space-y-2.5 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-3 sm:rounded-3xl sm:p-8">
               <span className="text-xs uppercase tracking-widest text-[#9a6e04]">
                 Hands-On Execution
               </span>
@@ -143,7 +143,7 @@ export default function LeadershipPage() {
               </p>
             </div>
 
-            <div className="rounded-3xl border border-[#e2dfd7] bg-white p-8 space-y-3">
+            <div className="space-y-2.5 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-3 sm:rounded-3xl sm:p-8">
               <span className="text-xs uppercase tracking-widest text-[#9a6e04]">
                 Role at Aamira
               </span>
@@ -156,7 +156,7 @@ export default function LeadershipPage() {
             </div>
           </GsapReveal>
 
-          <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-6">
+          <GsapReveal className="space-y-4 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-6 sm:rounded-3xl sm:p-10">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249]">
               Core Technical Focus Areas
             </h2>

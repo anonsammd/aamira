@@ -74,22 +74,22 @@ export default async function InsightArticlePage({
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-16 text-white">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-5">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-14 lg:pt-36 lg:pb-16">
+        <div className="mx-auto max-w-4xl space-y-3 px-4 sm:space-y-5 sm:px-6 lg:px-8">
           <Link
             href="/insights"
-            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-[#e6c86b] hover:underline"
+            className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-[#e6c86b] hover:underline sm:text-xs"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> Back to Insights
           </Link>
-          <div className="flex flex-wrap items-center gap-4 text-xs text-[#d4af37]">
+          <div className="flex flex-wrap items-center gap-3 text-[11px] text-[#d4af37] sm:gap-4 sm:text-xs">
             <span>{art.category}</span>
             <span>&bull; {art.publishedAt}</span>
             <span className="inline-flex items-center gap-1 text-slate-300">
               <Clock className="h-3.5 w-3.5" /> {art.readTime}
             </span>
           </div>
-          <h1 className="font-display text-3xl font-semibold leading-tight sm:text-5xl">
+          <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
             {art.title}
           </h1>
           <BlueprintRule />
@@ -99,9 +99,9 @@ export default async function InsightArticlePage({
         </div>
       </section>
 
-      <article className="bg-[#f8f7f3] py-16 text-[#0f172a]">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10">
-          <GsapReveal className="rounded-3xl border border-[#d4af37]/40 bg-white p-7 space-y-3 shadow-sm">
+      <article className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-16">
+        <div className="mx-auto max-w-4xl space-y-6 px-4 sm:space-y-10 sm:px-6 lg:px-8">
+          <GsapReveal className="space-y-2.5 rounded-2xl border border-[#d4af37]/40 bg-white p-5 shadow-sm sm:space-y-3 sm:rounded-3xl sm:p-7">
             <div className=" text-xs uppercase tracking-widest text-[#9a6e04]">
               Key Engineering Takeaways
             </div>
@@ -115,7 +115,7 @@ export default async function InsightArticlePage({
             </ul>
           </GsapReveal>
 
-          <GsapReveal className="space-y-8 rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10">
+          <GsapReveal className="space-y-6 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-8 sm:rounded-3xl sm:p-10">
             {art.sections.map((sec) => (
               <section key={sec.heading} className="space-y-3">
                 <h2 className="font-display text-2xl font-semibold text-[#0b2249]">

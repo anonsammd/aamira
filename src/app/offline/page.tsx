@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 
 export default function OfflinePage() {
   return (
-    <section className="bg-blueprint-dark flex min-h-[82vh] items-center justify-center px-4 pt-32 pb-20 text-white sm:px-6">
-      <div className="glass-navy w-full max-w-xl rounded-3xl p-8 text-center shadow-2xl sm:p-12">
+    <section className="bg-blueprint-dark flex min-h-[82dvh] items-center justify-center px-4 pt-24 pb-20 text-white sm:px-6 sm:pt-32">
+      <div className="glass-navy w-full max-w-xl rounded-2xl p-6 text-center shadow-2xl sm:rounded-3xl sm:p-12">
         <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl border border-[#d4af37]/30 bg-[#f8f7f3] p-2.5">
           <AamiraMonogramSvg className="h-full w-full" />
         </div>

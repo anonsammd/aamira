@@ -39,17 +39,17 @@ export default function OurServicesPage() {
       />
 
       {/* Hero Banner */}
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-3xl space-y-3 sm:space-y-5">
+            <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               Home &bull; Our Services
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Integrated Construction &amp; Development Verticals
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               As a Pan-India turnkey construction company, we unite single-window Design &amp; Build EPC and construction project management consultancy with specialized civil execution across Healthcare Hospitals, Luxury Hotels, Retail Malls, Commercial High Streets, Mixed-Use Residential High Streets, PEB Industrial Warehouses, and Institutional Campuses.
             </p>
           </div>
@@ -57,15 +57,15 @@ export default function OurServicesPage() {
       </section>
 
       {/* 9 Sub-Service Cards */}
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <GsapReveal stagger={0.07} className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <GsapReveal stagger={0.07} className="grid gap-4 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">
             {SERVICES.map((svc) => (
               <article
                 key={svc.slug}
-                className="group flex flex-col overflow-hidden rounded-3xl border border-[#e2dfd7] bg-white shadow-sm transition-all hover:-translate-y-1.5 hover:border-[#d4af37] hover:shadow-xl"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-[#e2dfd7] bg-white shadow-sm transition-all sm:rounded-3xl lg:hover:-translate-y-1.5 lg:hover:border-[#d4af37] lg:hover:shadow-xl"
               >
-                <div className="relative h-56 w-full overflow-hidden">
+                <div className="relative h-44 w-full overflow-hidden sm:h-56">
                   <ArchitecturalFrame
                     src={svc.image}
                     alt={`${svc.title} services across India`}
@@ -129,13 +129,13 @@ export default function OurServicesPage() {
           <DeliveryComparisonInteractive />
 
           <div className="overflow-x-auto rounded-2xl border border-[#e2dfd7]">
-            <table className="w-full text-left text-sm">
+            <table className="w-full min-w-[540px] text-left text-xs sm:text-sm">
               <thead className="bg-[#0b2249] text-white">
                 <tr>
-                  <th className="px-5 py-4 font-display">Engagement Track</th>
-                  <th className="px-5 py-4 font-display">Best Suited For</th>
-                  <th className="px-5 py-4 font-display">Core Deliverable</th>
-                  <th className="px-5 py-4 font-display">Link</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Engagement Track</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Best Suited For</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Core Deliverable</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Link</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#e2dfd7]">

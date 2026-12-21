@@ -5,13 +5,13 @@ export function GiantTypeBanner() {
     <section
       id="giant-type-section"
       aria-label="Aamira Infraventure motto"
-      className="relative min-h-[260px] overflow-hidden border-y border-[#d4af37]/25 bg-[#061124] py-20 text-white sm:min-h-[380px] sm:py-28"
+      className="relative min-h-[150px] overflow-hidden border-y border-[#d4af37]/25 bg-[#061124] py-10 text-white sm:min-h-[340px] sm:py-24 lg:min-h-[380px] lg:py-28"
     >
       <div className="relative mx-auto max-w-[100vw] px-4 sm:px-6 lg:px-8">
-        <div className="relative flex flex-col gap-3 sm:gap-5">
+        <div className="relative flex flex-col gap-1.5 sm:gap-5">
           <div
             id="giant-type-top"
-            className="font-display text-[clamp(2.1rem,8.4vw,7.4rem)] font-semibold leading-[1.02] tracking-tight text-[#f8f7f3] will-change-transform"
+            className="font-display text-[clamp(1.6rem,8vw,7.4rem)] font-semibold leading-[1.04] tracking-tight text-[#f8f7f3] will-change-transform"
           >
             Building today,
           </div>
@@ -23,7 +23,7 @@ export function GiantTypeBanner() {
             xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true"
             preserveAspectRatio="none"
-            className="pointer-events-none h-10 w-full will-change-transform sm:h-14"
+            className="pointer-events-none h-6 w-full will-change-transform sm:h-12 lg:h-14"
           >
             <defs>
               <linearGradient
@@ -48,7 +48,7 @@ export function GiantTypeBanner() {
 
           <div
             id="giant-type-bottom"
-            className="self-end text-right font-display text-[clamp(2.1rem,8.4vw,7.4rem)] font-semibold leading-[1.02] tracking-tight text-gold-gradient will-change-transform"
+            className="self-end text-right font-display text-[clamp(1.6rem,8vw,7.4rem)] font-semibold leading-[1.04] tracking-tight text-gold-gradient will-change-transform"
           >
             shaping tomorrow.
           </div>

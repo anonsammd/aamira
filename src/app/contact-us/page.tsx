@@ -34,29 +34,29 @@ export default function ContactUsPage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-4">
-            <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-3xl space-y-3 sm:space-y-4">
+            <div className="text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               Home &bull; Contact Us
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Have a Construction or Development Project in Mind?
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               Whether you are planning a multi-specialty NABH-ready hospital, luxury hotel, commercial high street, university campus, PEB warehouse with FM2 flooring, bridge, or DI pipeline anywhere in India, connect with our Pan-India engineering desk.
             </p>
           </div>
         </div>
       </section>
 
-      <section id="quote-section" className="scroll-mt-28 bg-[#f8f7f3] py-20 text-[#0f172a]">
+      <section id="quote-section" className="scroll-mt-20 bg-[#f8f7f3] py-10 text-[#0f172a] sm:scroll-mt-28 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-12 items-start">
+          <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-10">
             {/* Left Info Cards */}
-            <GsapReveal className="lg:col-span-5 space-y-5">
-              <div className="rounded-3xl border border-[#e2dfd7] bg-white p-7 space-y-5 shadow-sm">
+            <GsapReveal className="space-y-4 lg:col-span-5 lg:space-y-5">
+              <div className="space-y-4 rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm sm:space-y-5 sm:rounded-3xl sm:p-7">
                 <h2 className="font-display text-2xl font-semibold text-[#0b2249]">
                   Direct Office &amp; Desk Details
                 </h2>
@@ -144,7 +144,7 @@ export default function ContactUsPage() {
             </GsapReveal>
 
             {/* Right Quote Form */}
-            <GsapReveal delay={0.08} className="lg:col-span-7 rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 shadow-sm">
+            <GsapReveal delay={0.08} className="rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm sm:rounded-3xl sm:p-8 lg:col-span-7 lg:p-10">
               <div className="mb-6 space-y-1">
                 <span className="text-xs uppercase tracking-widest text-[#9a6e04]">
                   Request A Quote

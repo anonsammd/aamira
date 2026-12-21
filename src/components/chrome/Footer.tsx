@@ -7,17 +7,17 @@ import { SERVICES } from "@/data/services";
 export function Footer() {
   return (
     <footer className="bg-blueprint-dark border-t border-[#d4af37]/25 text-slate-300">
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-10 lg:grid-cols-12">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+        <div className="grid gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Brand Column */}
-          <div className="lg:col-span-4 space-y-5">
+          <div className="space-y-4 lg:col-span-4 lg:space-y-5">
             <Link href="/" className="inline-block">
               <Image
                 src="/brand/logo-light.png"
                 alt="Aamira Infraventure Private Limited"
                 width={240}
                 height={82}
-                className="h-14 w-auto object-contain"
+                className="h-10 w-auto object-contain sm:h-14"
               />
             </Link>
             <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
@@ -170,7 +170,7 @@ export function Footer() {
         </div>
 
         {/* Bottom Legal Strip */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 pb-20 text-xs text-slate-400 sm:flex-row md:pb-0">
+        <div className="mt-8 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 pb-16 text-center text-xs text-slate-400 sm:mt-12 sm:flex-row sm:pt-8 sm:text-left md:pb-0">
           <p>
             &copy; {new Date().getFullYear()} {COMPANY.legalName}. All rights reserved.
           </p>

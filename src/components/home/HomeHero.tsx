@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
@@ -50,6 +50,7 @@ const HERO_SLIDES = [
 export function HomeHero() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
+  const touchStartX = useRef<number | null>(null);
 
   useEffect(() => {
     if (paused) return;
@@ -64,13 +65,29 @@ export function HomeHero() {
     setIndex((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
   const nextSlide = () => setIndex((prev) => (prev + 1) % HERO_SLIDES.length);
 
+  const onTouchStart = (e: React.TouchEvent) => {
+    touchStartX.current = e.touches[0]?.clientX ?? null;
+  };
+  const onTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartX.current === null) return;
+    const endX = e.changedTouches[0]?.clientX ?? touchStartX.current;
+    const delta = endX - touchStartX.current;
+    touchStartX.current = null;
+    if (Math.abs(delta) > 45) {
+      if (delta < 0) nextSlide();
+      else prevSlide();
+    }
+  };
+
   const current = HERO_SLIDES[index];
 
   return (
     <section
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
-      className="relative flex min-h-[84vh] items-end overflow-hidden bg-[#061124] pt-32 pb-16 text-white md:min-h-[88vh] md:items-center md:pt-28 md:pb-20"
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
+      className="relative flex min-h-[540px] items-end overflow-hidden bg-[#061124] pt-24 pb-16 text-white sm:min-h-[82vh] md:min-h-[88vh] md:items-center md:pt-28 md:pb-20"
       aria-roledescription="carousel"
       aria-label="Featured Pan-India Construction Projects"
     >
@@ -94,17 +111,17 @@ export function HomeHero() {
             />
           </div>
         ))}
-        {/* Subtle left-side scrim only — keeps center/right bright & crisp */}
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#061124]/85 via-[#061124]/40 to-transparent" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#061124]/70 to-transparent" />
+        {/* Mobile bottom-heavy scrim for sharp readability; desktop left scrim */}
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#061124]/92 via-[#061124]/55 to-[#061124]/25 md:bg-gradient-to-r md:from-[#061124]/85 md:via-[#061124]/40 md:to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#061124]/80 to-transparent md:h-32" />
       </div>
 
-      {/* Left/Right Navigation Arrows */}
+      {/* Desktop Left/Right Navigation Arrows (hidden on mobile so they never overlap text) */}
       <button
         type="button"
         onClick={prevSlide}
         aria-label="Previous slide"
-        className="absolute left-3 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#061124]/55 text-white backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#061124]/85 hover:text-[#e6c86b] md:left-6 md:h-12 md:w-12"
+        className="absolute left-5 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#061124]/55 text-white backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#061124]/85 hover:text-[#e6c86b] md:flex md:left-6 md:h-12 md:w-12"
       >
         <ChevronLeft className="h-5 w-5" />
       </button>
@@ -112,53 +129,63 @@ export function HomeHero() {
         type="button"
         onClick={nextSlide}
         aria-label="Next slide"
-        className="absolute right-3 top-1/2 z-20 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#061124]/55 text-white backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#061124]/85 hover:text-[#e6c86b] md:right-6 md:h-12 md:w-12"
+        className="absolute right-5 top-1/2 z-20 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-white/30 bg-[#061124]/55 text-white backdrop-blur-md transition hover:border-[#d4af37] hover:bg-[#061124]/85 hover:text-[#e6c86b] md:flex md:right-6 md:h-12 md:w-12"
       >
         <ChevronRight className="h-5 w-5" />
       </button>
 
       {/* Content Overlay */}
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-12 sm:px-14 lg:px-16">
-        <div className="max-w-2xl space-y-5">
-          <span className="inline-flex items-center rounded-full border border-[#d4af37]/50 bg-[#061124]/70 px-3.5 py-1 text-xs font-semibold tracking-wide text-[#e6c86b] backdrop-blur-sm">
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-8 md:px-16">
+        <div className="max-w-2xl space-y-3 sm:space-y-5">
+          <span className="inline-flex max-w-full items-center truncate rounded-full border border-[#d4af37]/50 bg-[#061124]/75 px-3 py-1 text-[10px] font-semibold tracking-wide text-[#e6c86b] backdrop-blur-sm sm:px-3.5 sm:text-xs">
             {current.badge}
           </span>
 
-          <h1 className="font-display text-3xl font-semibold leading-[1.1] tracking-tight text-white drop-shadow-md sm:text-5xl lg:text-6xl">
+          <h1 className="font-display text-[1.7rem] font-semibold leading-[1.15] tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-6xl">
             {current.headline}
           </h1>
 
-          <p className="max-w-xl text-base font-medium leading-relaxed text-slate-100 drop-shadow sm:text-lg">
+          <p className="max-w-xl text-[13px] font-medium leading-relaxed text-slate-100 drop-shadow sm:text-base lg:text-lg">
             {current.subline}
           </p>
 
-          <div className="flex flex-wrap items-center gap-3.5 pt-2">
+          <div className="flex flex-col gap-2.5 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5 sm:pt-2">
             <Link
               href="/contact-us"
-              className="inline-flex items-center gap-2 rounded-full btn-gold px-7 py-3.5 text-xs font-bold uppercase tracking-widest shadow-xl shadow-[#d4af37]/25 transition-transform hover:scale-[1.03]"
+              className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-full btn-gold px-5 text-[11px] font-bold uppercase tracking-wider shadow-lg shadow-[#d4af37]/25 transition-transform active:scale-[0.98] sm:h-auto sm:w-auto sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-widest sm:hover:scale-[1.03]"
             >
               Request a quote
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </Link>
-            <Link
-              href="/projects/done"
-              className="inline-flex items-center gap-2 rounded-full border border-white/45 bg-[#061124]/55 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-white backdrop-blur-sm transition-colors hover:border-[#d4af37] hover:text-[#e6c86b]"
-            >
-              Projects Done
-            </Link>
-            <Link
-              href="/projects/running"
-              className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/50 bg-[#061124]/55 px-6 py-3.5 text-xs font-bold uppercase tracking-widest text-[#e6c86b] backdrop-blur-sm transition-colors hover:bg-[#d4af37] hover:text-[#061124]"
-            >
-              Projects Running
-            </Link>
+            <div className="grid grid-cols-2 gap-2.5 sm:flex sm:items-center sm:gap-3.5">
+              <Link
+                href="/projects/done"
+                className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-[#061124]/60 px-3 text-[11px] font-bold uppercase tracking-wide text-white backdrop-blur-sm transition-colors hover:border-[#d4af37] hover:text-[#e6c86b] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
+              >
+                Projects Done
+              </Link>
+              <Link
+                href="/projects/running"
+                className="inline-flex h-10 items-center justify-center rounded-full border border-[#d4af37]/50 bg-[#061124]/60 px-3 text-[11px] font-bold uppercase tracking-wide text-[#e6c86b] backdrop-blur-sm transition-colors hover:bg-[#d4af37] hover:text-[#061124] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
+              >
+                Projects Running
+              </Link>
+            </div>
           </div>
         </div>
       </div>
 
-      {/* Bottom Slide Dots & Counter */}
-      <div className="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-3 rounded-full border border-white/20 bg-[#061124]/65 px-4 py-2 backdrop-blur-md">
-        <span className="text-[11px] font-bold tracking-wider text-[#e6c86b]">
+      {/* Bottom Slide Dots, Counter & Mobile Prev/Next */}
+      <div className="absolute bottom-3.5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 rounded-full border border-white/20 bg-[#061124]/70 px-2.5 py-1.5 backdrop-blur-md sm:bottom-5 sm:gap-3 sm:px-4 sm:py-2">
+        <button
+          type="button"
+          onClick={prevSlide}
+          aria-label="Previous slide"
+          className="flex h-6 w-6 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
+        >
+          <ChevronLeft className="h-3.5 w-3.5" />
+        </button>
+        <span className="text-[10px] font-bold tracking-wider text-[#e6c86b] sm:text-[11px]">
           0{index + 1} / 0{HERO_SLIDES.length}
         </span>
         <div className="flex items-center gap-1.5">
@@ -169,14 +196,22 @@ export function HomeHero() {
               onClick={() => setIndex(idx)}
               aria-label={`Go to slide ${idx + 1}: ${slide.badge}`}
               className={cn(
-                "h-2 rounded-full transition-all",
+                "h-1.5 rounded-full transition-all sm:h-2",
                 idx === index
-                  ? "w-7 bg-[#d4af37]"
-                  : "w-2 bg-white/40 hover:bg-white/75"
+                  ? "w-4 bg-[#d4af37] sm:w-7"
+                  : "w-1.5 bg-white/40 hover:bg-white/75 sm:w-2"
               )}
             />
           ))}
         </div>
+        <button
+          type="button"
+          onClick={nextSlide}
+          aria-label="Next slide"
+          className="flex h-6 w-6 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
+        >
+          <ChevronRight className="h-3.5 w-3.5" />
+        </button>
       </div>
     </section>
   );

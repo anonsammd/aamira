@@ -36,27 +36,27 @@ export default function PartnershipPage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-3xl space-y-3 sm:space-y-5">
+            <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               <Handshake className="h-4 w-4" /> Home &bull; Strategic Partnerships
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Where High-Potential Land &amp; Institutional Vision Meet Execution
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               We partner with landowners, private investors, healthcare/educational trusts, and architectural studios across India to transform under-utilized land and briefs into commercially resilient landmarks.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-24 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
-          <GsapReveal stagger={0.1} className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-5 shadow-sm">
+      <section className="bg-[#f8f7f3] py-12 text-[#0f172a] sm:py-20 lg:py-24">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:space-y-16 sm:px-6 lg:px-8">
+          <GsapReveal stagger={0.1} className="grid gap-4 sm:gap-8 md:grid-cols-2">
+            <div className="space-y-3.5 rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm sm:space-y-5 sm:rounded-3xl sm:p-10">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0b2249] text-[#d4af37]">
                 <Landmark className="h-6 w-6" />
               </div>
@@ -77,7 +77,7 @@ export default function PartnershipPage() {
               </Link>
             </div>
 
-            <div className="rounded-3xl border border-[#d4af37]/40 bg-[#0b2249] p-8 sm:p-10 text-white space-y-5 shadow-xl">
+            <div className="space-y-3.5 rounded-2xl border border-[#d4af37]/40 bg-[#0b2249] p-5 text-white shadow-xl sm:space-y-5 sm:rounded-3xl sm:p-10">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#d4af37] text-[#061124]">
                 <Users className="h-6 w-6" />
               </div>
@@ -100,7 +100,7 @@ export default function PartnershipPage() {
           </GsapReveal>
 
           {/* Direct Partnership Desk */}
-          <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <GsapReveal className="flex flex-col justify-between gap-4 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:gap-6 sm:rounded-3xl sm:p-8 md:flex-row md:items-center">
             <div className="space-y-1">
               <div className="inline-flex items-center gap-2 text-xs uppercase tracking-wider text-[#9a6e04]">
                 <Building2 className="h-4 w-4" /> Confidential Partnership Desk

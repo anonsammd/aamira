@@ -70,17 +70,17 @@ export function MobileBottomBar() {
       aria-label="Quick Mobile Actions"
       aria-hidden={hidden}
       className={cn(
-        "fixed inset-x-0 bottom-0 z-40 border-t border-[#d4af37]/30 bg-[#061124]/95 px-3 py-2 backdrop-blur-md transition-all duration-200 md:hidden pb-[max(0.5rem,env(safe-area-inset-bottom))]",
+        "fixed inset-x-0 bottom-0 z-40 border-t border-[#d4af37]/25 bg-[#061124]/95 px-2 pt-1.5 backdrop-blur-lg transition-all duration-200 md:hidden pb-[max(0.45rem,env(safe-area-inset-bottom))]",
         hidden
           ? "pointer-events-none translate-y-full opacity-0"
           : "translate-y-0 opacity-100"
       )}
     >
-      <div className="mx-auto grid max-w-md grid-cols-3 gap-2">
+      <div className="mx-auto grid max-w-md grid-cols-3 items-center gap-1.5">
         <a
           href={COMPANY.phoneHref}
           tabIndex={hidden ? -1 : 0}
-          className="flex flex-col items-center justify-center gap-1 rounded-xl border border-white/10 bg-white/5 py-2 text-[11px] font-semibold text-white"
+          className="flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 text-[10px] font-medium text-slate-100 transition-colors active:bg-white/10"
         >
           <Phone className="h-4 w-4 text-[#d4af37]" />
           <span>Call</span>
@@ -91,7 +91,7 @@ export function MobileBottomBar() {
           target="_blank"
           rel="noopener noreferrer"
           tabIndex={hidden ? -1 : 0}
-          className="flex flex-col items-center justify-center gap-1 rounded-xl border border-white/10 bg-white/5 py-2 text-[11px] font-semibold text-white"
+          className="flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 text-[10px] font-medium text-slate-100 transition-colors active:bg-white/10"
         >
           <MessageCircle className="h-4 w-4 text-[#d4af37]" />
           <span>WhatsApp</span>
@@ -100,9 +100,9 @@ export function MobileBottomBar() {
         <Link
           href={quoteHref}
           tabIndex={hidden ? -1 : 0}
-          className="flex flex-col items-center justify-center gap-1 rounded-xl btn-gold py-2 text-[11px] font-bold text-[#061124]"
+          className="flex items-center justify-center gap-1.5 rounded-full btn-gold px-3 py-2 text-[11px] font-bold text-[#061124] shadow-md shadow-[#d4af37]/20 active:scale-[0.98]"
         >
-          <FileText className="h-4 w-4" />
+          <FileText className="h-3.5 w-3.5 shrink-0" />
           <span>Get quote</span>
         </Link>
       </div>

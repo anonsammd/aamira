@@ -97,8 +97,8 @@ export function DeliveryComparisonInteractive() {
   const track = TRACKS.find((t) => t.id === activeId) ?? TRACKS[0];
 
   return (
-    <div className="rounded-3xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 shadow-sm sm:p-10">
-      <div className="flex flex-wrap gap-2 border-b border-[#e2dfd7] pb-5" role="tablist" aria-label="Compare construction delivery models">
+    <div className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 shadow-sm sm:rounded-3xl sm:p-10">
+      <div className="no-scrollbar flex gap-2 overflow-x-auto border-b border-[#e2dfd7] pb-3.5 sm:flex-wrap sm:overflow-visible sm:pb-5" role="tablist" aria-label="Compare construction delivery models">
         {TRACKS.map((t) => {
           const active = t.id === track.id;
           return (
@@ -109,7 +109,7 @@ export function DeliveryComparisonInteractive() {
               aria-selected={active}
               onClick={() => setActiveId(t.id)}
               className={cn(
-                "rounded-full px-4 py-2.5 text-xs font-semibold transition-all",
+                "shrink-0 whitespace-nowrap rounded-full px-3.5 py-2 text-[11px] font-semibold transition-all sm:px-4 sm:py-2.5 sm:text-xs",
                 active
                   ? "bg-[#0b2249] text-white shadow-md"
                   : "border border-[#e2dfd7] bg-white text-slate-700 hover:border-[#d4af37]"
@@ -121,9 +121,9 @@ export function DeliveryComparisonInteractive() {
         })}
       </div>
 
-      <div className="mt-7 grid gap-8 lg:grid-cols-12">
-        <div className="space-y-4 lg:col-span-6">
-          <h3 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
+      <div className="mt-5 grid gap-5 sm:mt-7 sm:gap-8 lg:grid-cols-12">
+        <div className="space-y-3 sm:space-y-4 lg:col-span-6">
+          <h3 className="font-display text-xl font-semibold text-[#0b2249] sm:text-3xl">
             {track.heading}
           </h3>
           <div className="space-y-3 text-sm text-slate-700">

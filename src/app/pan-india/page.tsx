@@ -38,25 +38,25 @@ export default function PanIndiaPage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-3xl space-y-3 sm:space-y-5">
+            <div className="text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               Home &bull; Pan-India Presence
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Pan-India Turnkey Construction &amp; Civil Infrastructure Partner
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               Aamira Infraventure Private Limited mobilizes engineering teams, machinery, and a 50+ member workforce across India—delivering hospitals, luxury hotels, schools, SLRB bridges, DI water pipelines, and TR34 FM2 industrial warehouses up to {COMPANY.contractCapacity} per contract.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-14">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-14 sm:px-6 lg:px-8">
           <PanIndiaCorridorExplorer />
 
           <GsapReveal className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">

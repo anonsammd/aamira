@@ -73,7 +73,7 @@ export default async function ServiceDetailPage({
       />
 
       {/* Hero Section */}
-      <section className="relative overflow-hidden bg-[#061124] pt-36 pb-20 text-white">
+      <section className="relative overflow-hidden bg-[#061124] pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="absolute inset-0">
           <ArchitecturalFrame
             src={svc.image}
@@ -100,10 +100,10 @@ export default async function ServiceDetailPage({
               <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#0b2249]/80 px-3.5 py-1 text-[11px] uppercase tracking-widest text-[#e6c86b]">
                 Vertical {svc.index} &bull; {svc.category}
               </div>
-              <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+              <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
                 {svc.title}
               </h1>
-              <p className="text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="text-sm leading-relaxed text-slate-200 sm:text-lg">
                 {svc.heroSummary}
               </p>
             </div>
@@ -129,7 +129,7 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* GEO Direct Answer + Long Engineering Overview */}
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
+      <section className="bg-[#f8f7f3] py-12 text-[#0f172a] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 items-start">
             <div className="lg:col-span-7 space-y-6">
@@ -237,12 +237,12 @@ export default async function ServiceDetailPage({
           </div>
 
           <div className="overflow-x-auto rounded-2xl border border-[#e2dfd7]">
-            <table className="w-full text-left text-sm">
+            <table className="w-full min-w-[540px] text-left text-xs sm:text-sm">
               <thead className="bg-[#0b2249] text-white">
                 <tr>
-                  <th className="px-5 py-4 font-display">Engineering Parameter</th>
-                  <th className="px-5 py-4 font-display">Aamira Standard</th>
-                  <th className="px-5 py-4 font-display">Asset Value Impact</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Engineering Parameter</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Aamira Standard</th>
+                  <th className="px-3.5 py-3 font-display sm:px-5 sm:py-4">Asset Value Impact</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#e2dfd7]">

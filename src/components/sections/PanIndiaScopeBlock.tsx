@@ -63,33 +63,33 @@ export function PanIndiaScopeBlock({
   groups = DEFAULT_GROUPS,
 }: PanIndiaScopeBlockProps) {
   return (
-    <section className="border-t border-[#e2dfd7] bg-white py-16 text-[#0f172a]">
-      <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
-          <div className="max-w-3xl space-y-2">
-            <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#9a6e04]">
+    <section className="border-t border-[#e2dfd7] bg-white py-10 text-[#0f172a] sm:py-16">
+      <div className="mx-auto max-w-7xl space-y-6 px-4 sm:space-y-10 sm:px-6 lg:px-8">
+        <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end md:gap-4">
+          <div className="max-w-3xl space-y-1.5 sm:space-y-2">
+            <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-[#9a6e04] sm:text-xs sm:tracking-[0.18em]">
               {eyebrow}
             </p>
-            <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
+            <h2 className="font-display text-xl font-semibold text-[#0b2249] sm:text-3xl">
               {title}
             </h2>
-            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+            <p className="text-xs leading-relaxed text-slate-600 sm:text-base">
               {intro}
             </p>
           </div>
           <Link
             href="/contact-us"
-            className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-[#0b2249]/20 px-5 py-2.5 text-xs font-bold text-[#0b2249] transition-colors hover:border-[#d4af37] hover:text-[#9a6e04] md:self-auto"
+            className="inline-flex h-9 shrink-0 items-center justify-center gap-2 self-start rounded-full border border-[#0b2249]/20 px-4 text-[11px] font-bold text-[#0b2249] transition-colors hover:border-[#d4af37] hover:text-[#9a6e04] sm:h-auto sm:px-5 sm:py-2.5 sm:text-xs md:self-auto"
           >
             Discuss Your Tender <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
 
-        <div className="grid gap-6 lg:grid-cols-3">
+        <div className="grid gap-3.5 sm:gap-6 lg:grid-cols-3">
           {groups.map((grp) => (
             <div
               key={grp.heading}
-              className="rounded-2xl border border-[#e2dfd7] bg-[#f8f7f3] p-6 space-y-4"
+              className="space-y-3 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 sm:space-y-4 sm:rounded-2xl sm:p-6"
             >
               <div>
                 <h3 className="font-display text-lg font-semibold text-[#0b2249]">

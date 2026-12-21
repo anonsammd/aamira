@@ -44,28 +44,28 @@ export default function AboutUsPage() {
       />
 
       {/* Hero */}
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-12 items-center">
-            <div className="lg:col-span-7 space-y-5">
-              <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
+            <div className="space-y-3 sm:space-y-5 lg:col-span-7">
+              <div className="text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
                 Home &bull; About Aamira Infraventure
               </div>
-              <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+              <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
                 A New Perspective on Construction &amp; Development
               </h1>
               <BlueprintRule />
-              <p className="text-base leading-relaxed text-slate-200 sm:text-lg">
+              <p className="text-sm leading-relaxed text-slate-200 sm:text-lg">
                 {COMPANY.about.intro}
               </p>
-              <div className="rounded-2xl border border-[#d4af37]/30 bg-white/[0.04] p-4 text-xs text-[#e6c86b]">
+              <div className="rounded-xl border border-[#d4af37]/30 bg-white/[0.04] p-3 text-[11px] text-[#e6c86b] sm:rounded-2xl sm:p-4 sm:text-xs">
                 {COMPANY.legalName} &bull; CIN: {COMPANY.cin} &bull; {COMPANY.roc}
               </div>
             </div>
 
             <div className="lg:col-span-5">
               <div className="relative">
-                <ParallaxFrame className="relative h-80 w-full overflow-hidden rounded-3xl border border-[#d4af37]/30 shadow-2xl">
+                <ParallaxFrame className="relative h-56 w-full overflow-hidden rounded-2xl border border-[#d4af37]/30 shadow-2xl sm:h-80 sm:rounded-3xl">
                   <Image
                     src="/images/team/our-strength-team.jpg"
                     alt="Aamira Infraventure 50+ member engineering and field workforce in India"
@@ -105,10 +105,10 @@ export default function AboutUsPage() {
       </section>
 
       {/* Vision & Mission Split */}
-      <section className="bg-[#f8f7f3] py-24 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
-          <GsapReveal stagger={0.1} className="grid gap-8 md:grid-cols-2">
-            <div className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-4 shadow-sm">
+      <section className="bg-[#f8f7f3] py-12 text-[#0f172a] sm:py-20 lg:py-24">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:space-y-16 sm:px-6 lg:px-8">
+          <GsapReveal stagger={0.1} className="grid gap-4 sm:gap-8 md:grid-cols-2">
+            <div className="space-y-3 rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm sm:space-y-4 sm:rounded-3xl sm:p-10">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0b2249] text-[#d4af37]">
                 <Compass className="h-6 w-6" />
               </div>
@@ -123,7 +123,7 @@ export default function AboutUsPage() {
               </p>
             </div>
 
-            <div className="rounded-3xl border border-[#d4af37]/40 bg-[#0b2249] p-8 sm:p-10 text-white space-y-4 shadow-xl">
+            <div className="space-y-3 rounded-2xl border border-[#d4af37]/40 bg-[#0b2249] p-5 text-white shadow-xl sm:space-y-4 sm:rounded-3xl sm:p-10">
               <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#d4af37] text-[#061124]">
                 <Target className="h-6 w-6" />
               </div>
@@ -167,7 +167,7 @@ export default function AboutUsPage() {
           </div>
 
           {/* Sustainability & Leadership Link */}
-          <GsapReveal className="grid gap-8 lg:grid-cols-12 items-center rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10">
+          <GsapReveal className="grid items-center gap-6 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:gap-8 sm:rounded-3xl sm:p-10 lg:grid-cols-12">
             <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-[#9a6e04]">
                 <Leaf className="h-4 w-4" /> Sustainability &amp; Responsibility
@@ -211,7 +211,7 @@ export default function AboutUsPage() {
           </GsapReveal>
 
           {/* Regional & Engineering Specialization */}
-          <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-4">
+          <GsapReveal className="space-y-3 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-4 sm:rounded-3xl sm:p-10">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
               Civil Construction, PEB &amp; Turnkey EPC Execution Across India
             </h2>

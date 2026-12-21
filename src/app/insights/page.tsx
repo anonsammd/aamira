@@ -31,29 +31,29 @@ export default function InsightsPage() {
         ])}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
+        <div className="mx-auto max-w-7xl space-y-3 px-4 sm:space-y-4 sm:px-6 lg:px-8">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
             <BookOpen className="h-4 w-4" /> Engineering Knowledge Hub
           </div>
-          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">
+          <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
             Construction &amp; Infrastructure Insights Across India
           </h1>
           <BlueprintRule className="max-w-xl" />
-          <p className="max-w-2xl text-base text-slate-300">
+          <p className="max-w-2xl text-sm text-slate-300 sm:text-base">
             Practical engineering notes, technical checklists, and market feasibility guidance for landowners, healthcare promoters, and logistics developers.
           </p>
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <GsapReveal stagger={0.08} className="grid gap-8 md:grid-cols-3">
+          <GsapReveal stagger={0.08} className="grid gap-4 sm:gap-8 md:grid-cols-3">
             {insights.map((art) => (
               <Link
                 key={art.slug}
                 href={`/insights/${art.slug}`}
-                className="group flex flex-col justify-between rounded-3xl border border-[#e2dfd7] bg-white p-7 shadow-sm transition-all hover:-translate-y-1 hover:border-[#d4af37] hover:shadow-xl"
+                className="group flex flex-col justify-between rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm transition-all sm:rounded-3xl sm:p-7 lg:hover:-translate-y-1 lg:hover:border-[#d4af37] lg:hover:shadow-xl"
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between text-xs text-[#9a6e04]">

@@ -9,7 +9,7 @@ import {
 } from "@/lib/content";
 import { SERVICES } from "@/data/services";
 import { SITE_URL } from "@/data/company";
-import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
+import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import {
   BlueprintRule,
   GsapReveal,
@@ -17,6 +17,11 @@ import {
 } from "@/components/motion/MotionPrimitives";
 import { ArchitecturalFrame } from "@/components/brand/ArchitecturalFrame";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { ProjectMediaShowcase } from "@/components/projects/ProjectMediaShowcase";
+import {
+  GD_HOTEL_FAQS,
+  GdHotelSeoDeepDive,
+} from "@/components/projects/GdHotelSeoDeepDive";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
@@ -33,11 +38,32 @@ export async function generateMetadata({
   const proj = getProjectBySlug(slug);
   if (!proj) return {};
 
+  const isGdHotel = proj.slug === "the-grand-dreams-hotel-kapashera-delhi";
+
   return buildMetadata({
     title: proj.seoTitle,
     description: proj.seoDescription,
     path: `/projects/${proj.slug}`,
-    keywords: [proj.primaryKeyword, proj.category, proj.location, "Pan-India construction company"],
+    keywords: isGdHotel
+      ? [
+          "GD Hotel Kapashera Delhi construction",
+          "The Grand Dreams hotel and banquet building",
+          "AroraCrest Holdings hotel project",
+          "luxury hotel and hospitality construction contractors in India",
+          "turnkey construction company in India",
+          "civil construction and infrastructure contractors in India",
+          "design and build EPC contractors in India",
+          "hotel and banquet building construction company India",
+          "commercial construction contractors India",
+          "hospitality infrastructure builders India",
+        ]
+      : [
+          proj.primaryKeyword,
+          proj.category,
+          proj.location,
+          "turnkey construction company in India",
+          "civil construction and infrastructure contractors in India",
+        ],
     ogImage: proj.image || undefined,
   });
 }
@@ -57,6 +83,8 @@ export default async function ProjectDetailPage({
   );
   const relatedInsights = getInsightsBySlugs(proj.relatedInsightSlugs);
 
+  const isGdHotel = proj.slug === "the-grand-dreams-hotel-kapashera-delhi";
+
   const projectSchema = {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
@@ -68,52 +96,69 @@ export default async function ProjectDetailPage({
     locationCreated: proj.location,
   };
 
+  const schemas: Record<string, unknown>[] = [
+    breadcrumbJsonLd([
+      { name: "Home", path: "/" },
+      { name: "Projects", path: "/projects" },
+      { name: proj.shortTitle, path: `/projects/${proj.slug}` },
+    ]),
+    projectSchema,
+  ];
+
+  if (proj.video) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: proj.video.title,
+      description: proj.video.description,
+      thumbnailUrl: `${SITE_URL}${proj.video.poster}`,
+      contentUrl: `${SITE_URL}${proj.video.src}`,
+      uploadDate: `${proj.updatedAt}T09:00:00+05:30`,
+      publisher: { "@id": `${SITE_URL}/#organization` },
+    });
+  }
+
+  if (isGdHotel) {
+    schemas.push(faqJsonLd(GD_HOTEL_FAQS));
+  }
+
   return (
     <>
-      <JsonLd
-        data={[
-          breadcrumbJsonLd([
-            { name: "Home", path: "/" },
-            { name: "Projects", path: "/projects" },
-            { name: proj.shortTitle, path: `/projects/${proj.slug}` },
-          ]),
-          projectSchema,
-        ]}
-      />
+      <JsonLd data={schemas} />
 
-      <section className="relative bg-[#061124] pt-36 pb-20 text-white">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-6">
+      <section className="relative bg-[#061124] pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
+        <div className="mx-auto max-w-7xl space-y-4 px-4 sm:space-y-6 sm:px-6 lg:px-8">
           <Link
             href="/projects"
-            className="inline-flex items-center gap-1.5 text-xs uppercase tracking-widest text-[#e6c86b] hover:underline"
+            className="inline-flex items-center gap-1.5 text-[11px] uppercase tracking-widest text-[#e6c86b] hover:underline sm:text-xs"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> All Projects
           </Link>
 
-          <div className="grid gap-10 lg:grid-cols-12 items-center">
-            <div className="lg:col-span-7 space-y-4">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#0b2249]/80 px-3.5 py-1 text-[11px] uppercase tracking-widest text-[#e6c86b]">
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-10">
+            <div className="space-y-3 sm:space-y-4 lg:col-span-7">
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#0b2249]/80 px-3 py-0.5 text-[10px] uppercase tracking-widest text-[#e6c86b] sm:px-3.5 sm:py-1 sm:text-[11px]">
                 {proj.category}
               </div>
-              <h1 className="font-display text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
+              <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-5xl">
                 {proj.title}
               </h1>
               <BlueprintRule />
-              <div className="flex flex-wrap items-center gap-4 text-xs text-slate-300">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px] text-slate-300 sm:gap-4 sm:text-xs">
                 <span className="inline-flex items-center gap-1.5 text-[#e6c86b]">
                   <MapPin className="h-3.5 w-3.5" /> {proj.location}
                 </span>
                 <span>&bull; {proj.status}</span>
                 {proj.client && <span>&bull; Client: {proj.client}</span>}
               </div>
-              <p className="text-base leading-relaxed text-slate-200">
+              <p className="text-sm leading-relaxed text-slate-200 sm:text-base">
                 {proj.summary}
               </p>
             </div>
 
             <div className="lg:col-span-5">
               <div className="relative">
-                <ParallaxFrame className="relative h-72 w-full overflow-hidden rounded-3xl border border-[#d4af37]/30 shadow-2xl sm:h-80">
+                <ParallaxFrame className="relative h-56 w-full overflow-hidden rounded-2xl border border-[#d4af37]/30 shadow-2xl sm:h-80 sm:rounded-3xl">
                   <ArchitecturalFrame
                     src={proj.image}
                     alt={`${proj.title} in ${proj.location}`}
@@ -131,14 +176,14 @@ export default async function ProjectDetailPage({
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-12 sm:px-6 lg:px-8">
           {/* Technical Specs Strip */}
-          <GsapReveal stagger={0.07} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <GsapReveal stagger={0.07} className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
             {proj.specs.map((sp) => (
               <div
                 key={sp.label}
-                className="rounded-2xl border border-[#e2dfd7] bg-white p-5 shadow-sm"
+                className="rounded-xl border border-[#e2dfd7] bg-white p-3.5 shadow-sm sm:rounded-2xl sm:p-5"
               >
                 <div className=" text-[11px] uppercase tracking-wider text-[#9a6e04]">
                   {sp.label}
@@ -169,6 +214,13 @@ export default async function ProjectDetailPage({
               </div>
             </div>
           </GsapReveal>
+
+          {/* Video & Full On-Site Photography Showcase */}
+          <ProjectMediaShowcase
+            projectTitle={proj.shortTitle}
+            video={proj.video}
+            galleryItems={proj.galleryItems}
+          />
 
           {/* Challenge & Solution */}
           <GsapReveal stagger={0.1} className="grid gap-8 md:grid-cols-2">
@@ -291,6 +343,8 @@ export default async function ProjectDetailPage({
           </div>
         </div>
       </section>
+
+      {isGdHotel && <GdHotelSeoDeepDive />}
 
       <SharedCTA />
     </>

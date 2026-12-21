@@ -78,7 +78,7 @@ export function PwaInstallPrompt() {
   return (
     <aside
       aria-label="Install Aamira web app"
-      className="fixed bottom-20 left-4 z-40 flex max-w-sm items-center gap-3 rounded-2xl border border-[#d4af37]/35 bg-[#061124]/95 px-4 py-3 text-white shadow-2xl backdrop-blur-md md:bottom-5 md:left-16"
+      className="fixed inset-x-3 bottom-16 z-40 flex items-center gap-2.5 rounded-2xl border border-[#d4af37]/35 bg-[#061124]/95 px-3.5 py-2.5 text-white shadow-2xl backdrop-blur-md md:inset-x-auto md:bottom-5 md:left-16 md:max-w-sm md:gap-3 md:px-4 md:py-3"
     >
       <div className="min-w-0 flex-1 text-xs">
         <div className="font-semibold text-[#e6c86b]">Install Aamira App</div>

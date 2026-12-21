@@ -11,10 +11,10 @@ export const metadata = buildMetadata({
 
 export default function PrivacyPolicyPage() {
   return (
-    <section className="bg-[#f8f7f3] pt-36 pb-24 text-[#0f172a]">
+    <section className="bg-[#f8f7f3] pt-24 pb-16 text-[#0f172a] sm:pt-32 sm:pb-24">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <GsapReveal className="space-y-6 rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-12">
-        <h1 className="font-display text-3xl font-semibold text-[#0b2249] sm:text-4xl">
+        <GsapReveal className="space-y-4 rounded-2xl border border-[#e2dfd7] bg-white p-5 sm:space-y-6 sm:rounded-3xl sm:p-12">
+        <h1 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-4xl">
           Privacy Policy
         </h1>
         <BlueprintRule />

@@ -15,13 +15,13 @@ export function FloatingActions() {
   }, []);
 
   return (
-    <div className="fixed bottom-20 right-4 z-40 flex flex-col items-end gap-3 md:bottom-5 md:right-5">
+    <div className="fixed bottom-16 right-3 z-40 flex flex-col items-end gap-2.5 md:bottom-5 md:right-5 md:gap-3">
       {showTop && (
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           aria-label="Scroll back to top"
-          className="flex h-11 w-11 items-center justify-center rounded-full border border-[#d4af37]/40 bg-[#061124]/90 text-[#d4af37] shadow-lg backdrop-blur-md transition-transform hover:scale-105"
+          className="flex h-9 w-9 items-center justify-center rounded-full border border-[#d4af37]/40 bg-[#061124]/90 text-[#d4af37] shadow-lg backdrop-blur-md transition-transform hover:scale-105 md:h-11 md:w-11"
         >
           <ArrowUp className="h-4 w-4" />
         </button>

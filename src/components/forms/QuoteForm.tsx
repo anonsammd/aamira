@@ -295,12 +295,12 @@ export function QuoteForm({
   }
 
   const inputCls = dark
-    ? "w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-slate-400 focus:border-[#d4af37] focus:outline-none"
-    : "w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0b2249] focus:outline-none";
+    ? "w-full rounded-lg border border-white/15 bg-white/5 px-3.5 py-2.5 text-base text-white placeholder:text-slate-400 focus:border-[#d4af37] focus:outline-none sm:rounded-xl sm:px-4 sm:py-3 sm:text-sm"
+    : "w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-base text-slate-900 placeholder:text-slate-400 focus:border-[#0b2249] focus:outline-none sm:rounded-xl sm:px-4 sm:py-3 sm:text-sm";
 
   const labelCls = dark
-    ? "mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-300"
-    : "mb-1.5 block text-xs font-semibold uppercase tracking-wider text-slate-700";
+    ? "mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-300 sm:mb-1.5 sm:text-xs"
+    : "mb-1 block text-[11px] font-semibold uppercase tracking-wider text-slate-700 sm:mb-1.5 sm:text-xs";
 
   if (status === "success") {
     return (
@@ -523,7 +523,7 @@ export function QuoteForm({
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full btn-gold px-6 py-4 text-sm font-bold uppercase tracking-wider shadow-lg shadow-[#d4af37]/25 transition-transform hover:scale-[1.01] disabled:opacity-60"
+        className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-full btn-gold px-5 text-xs font-bold uppercase tracking-wider shadow-lg shadow-[#d4af37]/25 transition-transform active:scale-[0.98] disabled:opacity-60 sm:h-auto sm:px-6 sm:py-4 sm:text-sm sm:hover:scale-[1.01]"
       >
         {status === "submitting" ? (
           <>

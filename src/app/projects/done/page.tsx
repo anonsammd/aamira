@@ -38,36 +38,36 @@ export default function ProjectsDonePage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-5">
-            <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-3xl space-y-3 sm:space-y-5">
+            <div className="text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               Home &bull; Projects &bull; Projects Done
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Projects Done — Completed Works Across India
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               Delivered on schedule across Bihar, Uttar Pradesh, Madhya Pradesh, Haryana, and New Delhi—our completed portfolio spans UG+6 and G+3 multi-specialty hospitals, Oberoi Group hospitality staff quarters, Central Government SLRB canal bridges, TR34 FM2 warehouse flooring, DI water pipelines, school infrastructure, and HSBC Bank vault construction.
             </p>
-            <div className="flex flex-wrap gap-3 pt-2">
-              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/50 bg-emerald-500/20 px-5 py-2.5 text-sm font-semibold text-emerald-200">
-                <CheckCircle2 className="h-4 w-4" /> {COMPLETED_PROJECTS.length} Completed Works
+            <div className="flex flex-wrap gap-2.5 pt-1 sm:gap-3 sm:pt-2">
+              <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 px-4 text-xs font-semibold text-emerald-200 sm:h-auto sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm">
+                <CheckCircle2 className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> {COMPLETED_PROJECTS.length} Completed
               </span>
               <Link
                 href="/projects/running"
-                className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 px-5 py-2.5 text-sm font-semibold text-[#f3cf7a] transition hover:bg-[#d4af37]/25"
+                className="inline-flex h-9 items-center gap-1.5 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 px-4 text-xs font-semibold text-[#f3cf7a] transition hover:bg-[#d4af37]/25 sm:h-auto sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm"
               >
-                <Clock className="h-4 w-4" /> View Projects Running ({ONGOING_PROJECTS.length}) <ArrowRight className="h-4 w-4" />
+                <Clock className="h-3.5 w-3.5 sm:h-4 sm:w-4" /> Running ({ONGOING_PROJECTS.length}) <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
               </Link>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-12">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-12 sm:px-6 lg:px-8">
           <ProjectsFilterGrid projects={COMPLETED_PROJECTS} />
           <GsapReveal className="rounded-3xl border border-[#e2dfd7] bg-white p-8 space-y-3">
             <h2 className="font-display text-2xl font-semibold text-[#0b2249]">

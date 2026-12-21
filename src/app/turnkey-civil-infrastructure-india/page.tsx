@@ -126,17 +126,17 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
         ]}
       />
 
-      <section className="bg-blueprint-dark pt-36 pb-20 text-white">
+      <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl space-y-5">
-            <div className="text-xs uppercase tracking-[0.2em] text-[#d4af37]">
+          <div className="max-w-4xl space-y-3 sm:space-y-5">
+            <div className="text-[11px] uppercase tracking-[0.16em] text-[#d4af37] sm:text-xs sm:tracking-[0.2em]">
               Pan-India Engineering &amp; EPC Capabilities
             </div>
-            <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl lg:text-6xl">
+            <h1 className="font-display text-2xl font-semibold leading-tight sm:text-4xl lg:text-6xl">
               Turnkey Construction Company &amp; Civil Infrastructure Contractors in India
             </h1>
             <BlueprintRule />
-            <p className="text-base leading-relaxed text-slate-300 sm:text-lg">
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               Aamira Infraventure Private Limited is a Pan-India{" "}
               <strong className="text-white">turnkey construction company in India</strong> and{" "}
               <strong className="text-white">design and build EPC contractor</strong> delivering civil construction, PEB and industrial warehouse construction, NABH-ready hospital and healthcare construction, luxury hotel and banquet builds, shopping malls, commercial high streets, schools, bridges, and Ductile Iron (DI) water supply pipelines up to {COMPANY.contractCapacity} per contract.
@@ -145,8 +145,8 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
         </div>
       </section>
 
-      <section className="bg-[#f8f7f3] py-20 text-[#0f172a]">
-        <div className="mx-auto max-w-7xl space-y-14 px-4 sm:px-6 lg:px-8">
+      <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-14 sm:px-6 lg:px-8">
           {/* Core Engineering & EPC Matrix */}
           <GsapReveal className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             <div className="rounded-3xl border border-[#e2dfd7] bg-white p-7 space-y-3 shadow-sm">

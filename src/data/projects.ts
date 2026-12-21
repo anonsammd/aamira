@@ -20,6 +20,8 @@ export interface ProjectItem {
   primaryKeyword: string;
   image: string; // Empty string "" when real site photography is pending (no AI images)
   gallery?: string[];
+  galleryItems?: { src: string; alt: string; caption: string }[];
+  video?: { src: string; poster: string; title: string; description: string };
   legacyThumb?: string;
   summary: string;
   challenge: string;
@@ -55,7 +57,116 @@ export const PROJECTS: ProjectItem[] = [
     gallery: [
       "/images/projects/grand-dreams-site.png",
       "/images/projects/grand-dreams-concept.jpg",
+      "/media/gd-hotel/gd-hotel-construction-01.jpg",
+      "/media/gd-hotel/gd-hotel-construction-02.jpg",
+      "/media/gd-hotel/gd-hotel-construction-03.jpg",
+      "/media/gd-hotel/gd-hotel-construction-04.jpg",
+      "/media/gd-hotel/gd-hotel-construction-05.jpg",
+      "/media/gd-hotel/gd-hotel-construction-06.jpg",
+      "/media/gd-hotel/gd-hotel-construction-07.jpg",
+      "/media/gd-hotel/gd-hotel-construction-08.jpg",
+      "/media/gd-hotel/gd-hotel-construction-09.jpg",
+      "/media/gd-hotel/gd-hotel-construction-10.jpg",
+      "/media/gd-hotel/gd-hotel-construction-11.jpg",
+      "/media/gd-hotel/gd-hotel-construction-12.jpg",
+      "/media/gd-hotel/gd-hotel-construction-13.jpg",
+      "/media/gd-hotel/gd-hotel-construction-14.jpg",
+      "/media/gd-hotel/gd-hotel-construction-15.jpg",
     ],
+    galleryItems: [
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-01.jpg",
+        alt: "The Grand Dreams GD Hotel Kapashera Delhi RCC column and slab formwork construction by Aamira Infraventure turnkey hotel builders India",
+        caption: "RCC Superstructure & Column Formwork Execution — GD Hotel, Kapashera, Delhi",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-02.jpg",
+        alt: "Luxury hotel construction contractors in India executing rebar reinforcement and slab staging at The Grand Dreams GD Hotel",
+        caption: "Reinforcement Detailing & Structural Staging — The Grand Dreams",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-03.jpg",
+        alt: "Turnkey construction company in India delivering multi-level hotel and banquet building at GD Hotel Kapashera Delhi",
+        caption: "Multi-Level Hotel & Banquet Structural Frame Progress",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-04.jpg",
+        alt: "Civil construction and infrastructure contractors in India pouring concrete slabs for AroraCrest Holdings GD Hotel",
+        caption: "Precision Concrete Placement & Shuttering Alignment",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-05.jpg",
+        alt: "Design and build EPC contractors in India executing hospitality civil works at The Grand Dreams Kapashera",
+        caption: "Banquet & Hospitality Floor Grid Construction",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-06.jpg",
+        alt: "Hotel and banquet building construction company India tower crane and scaffolding at GD Hotel site",
+        caption: "Site Logistics, Safety Barricading & Vertical Erection",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-07.jpg",
+        alt: "Commercial hotel construction India seismic IS 1893 ductile reinforcement at GD Hotel Kapashera Delhi",
+        caption: "Seismic Ductile Detailing & Beam-Column Junctions",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-08.jpg",
+        alt: "Pan-India hospitality construction contractors executing basement and podium retaining walls at The Grand Dreams",
+        caption: "Basement & Podium Structural Retaining Works",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-09.jpg",
+        alt: "Turnkey hotel builders India shuttering and prop support system for large-span banquet hall at GD Hotel",
+        caption: "Heavy-Duty Prop & Shuttering System for Banquet Spans",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-10.jpg",
+        alt: "Best construction company in India for hotels and resorts site progress at AroraCrest Holdings GD Hotel",
+        caption: "Ongoing Superstructure Elevation & Slab Curing",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-11.jpg",
+        alt: "Civil EPC contractors in India managing steel reinforcement and MEP shaft sleeves at GD Hotel Kapashera",
+        caption: "MEP Service Shaft Sleeves & Rebar Inspection",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-12.jpg",
+        alt: "Hotel infrastructure development company India active civil construction at The Grand Dreams Delhi",
+        caption: "Active Civil & Structural Works — Kapashera Site",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-13.jpg",
+        alt: "Commercial building contractors in India executing high-load transfer beams at GD Hotel banquet complex",
+        caption: "High-Load Transfer Beam & Column Grid Execution",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-14.jpg",
+        alt: "Hospitality general contractors in India site safety and quality control at The Grand Dreams GD Hotel",
+        caption: "EHS Site Safety & Quality Control Supervision",
+      },
+      {
+        src: "/media/gd-hotel/gd-hotel-construction-15.jpg",
+        alt: "Turnkey hospitality and banquet construction India panoramic site view of GD Hotel Kapashera Delhi",
+        caption: "Full Site Panorama — The Grand Dreams (GD Hotel, Kapashera)",
+      },
+      {
+        src: "/images/projects/grand-dreams-site.png",
+        alt: "GD Hotel Kapashera Delhi tower crane and RCC construction photograph by Aamira Infraventure",
+        caption: "Tower Crane & Superstructure Overview — GD Hotel, Delhi",
+      },
+      {
+        src: "/images/projects/grand-dreams-concept.jpg",
+        alt: "The Grand Dreams GD Hotel structural 3D concept design model by Aamira Infraventure India",
+        caption: "3D Structural Concept Design Model — The Grand Dreams",
+      },
+    ],
+    video: {
+      src: "/media/gd-hotel/gd-hotel-construction-progress.mp4",
+      poster: "/images/projects/grand-dreams-site.png",
+      title: "Live Construction Progress Video — The Grand Dreams (GD Hotel, Kapashera, Delhi)",
+      description:
+        "On-site civil engineering, RCC superstructure framing, steel reinforcement, and tower-crane execution video for AroraCrest Holdings' The Grand Dreams hotel and banquet complex by Aamira Infraventure.",
+    },
     legacyThumb: "/images/projects/grand-dreams-concept.jpg",
     summary:
       "Active RCC superstructure and hospitality infrastructure execution for The Grand Dreams—a flagship hotel and banquet destination owned by AroraCrest Holdings at GD Hotel, Kapashera, New Delhi.",
