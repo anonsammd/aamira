@@ -53,9 +53,9 @@ export const PROJECTS: ProjectItem[] = [
     seoDescription:
       "Ongoing turnkey hotel and banquet construction for The Grand Dreams (AroraCrest Holdings) at GD Hotel, Kapashera, Delhi by Aamira Infraventure.",
     primaryKeyword: "luxury hotel and hospitality construction contractors in India",
-    image: "/images/projects/grand-dreams-site.png",
+    image: "/images/projects/grand-dreams-hero.jpg",
     gallery: [
-      "/images/projects/grand-dreams-site.png",
+      "/images/projects/grand-dreams-hero.jpg",
       "/images/projects/grand-dreams-concept.jpg",
       "/media/gd-hotel/gd-hotel-construction-01.jpg",
       "/media/gd-hotel/gd-hotel-construction-02.jpg",
@@ -162,7 +162,7 @@ export const PROJECTS: ProjectItem[] = [
     ],
     video: {
       src: "/media/gd-hotel/gd-hotel-construction-progress.mp4",
-      poster: "/images/projects/grand-dreams-site.png",
+      poster: "/images/projects/grand-dreams-hero.jpg",
       title: "Live Construction Progress Video — The Grand Dreams (GD Hotel, Kapashera, Delhi)",
       description:
         "On-site civil engineering, RCC superstructure framing, steel reinforcement, and tower-crane execution video for AroraCrest Holdings' The Grand Dreams hotel and banquet complex by Aamira Infraventure.",

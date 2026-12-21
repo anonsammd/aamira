@@ -64,7 +64,7 @@ export function organizationJsonLd() {
     alternateName: COMPANY.brandName,
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-dark.png`,
-    image: `${SITE_URL}/images/projects/grand-dreams-site.png`,
+    image: `${SITE_URL}/images/projects/grand-dreams-hero.jpg`,
     description: COMPANY.about.intro,
     telephone: COMPANY.phoneDisplay,
     email: COMPANY.emailPrimary,

@@ -11,16 +11,16 @@ import { cn } from "@/lib/utils";
  */
 const HERO_SLIDES = [
   {
-    src: "/images/projects/grand-dreams-site.png",
-    alt: "Active RCC superstructure and tower crane execution at The Grand Dreams, New Delhi",
-    badge: "Ongoing • The Grand Dreams, New Delhi",
+    src: "/images/projects/grand-dreams-hero.jpg",
+    alt: "Active RCC superstructure and tower crane execution at The Grand Dreams (GD Hotel), Kapashera, New Delhi",
+    badge: "Ongoing • The Grand Dreams (GD Hotel), Delhi",
     headline: "Turnkey construction company in India",
     subline: "Building today, shaping tomorrow — Civil, PEB & EPC delivery up to Rs. 25 Cr.",
   },
   {
     src: "/images/projects/rs-healthcare-aurangabad.jpg",
-    alt: "Completed UG+6 multi-specialty hospital building for RS Healthcare, Aurangabad, Bihar",
-    badge: "Completed • RS Healthcare (UG+6), Bihar",
+    alt: "Million Hope Hospital",
+    badge: "Million Hope Hospital",
     headline: "Hospital & healthcare construction across India",
     subline: "NABH-ready clinical engineering, medical gas risers & multi-specialty execution.",
   },
