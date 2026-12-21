@@ -87,7 +87,7 @@ export function HomeHero() {
       onMouseLeave={() => setPaused(false)}
       onTouchStart={onTouchStart}
       onTouchEnd={onTouchEnd}
-      className="relative flex min-h-[540px] items-end overflow-hidden bg-[#061124] pt-24 pb-16 text-white sm:min-h-[82vh] md:min-h-[88vh] md:items-center md:pt-28 md:pb-20"
+      className="relative flex min-h-[500px] items-end overflow-hidden bg-[#061124] pt-20 pb-14 text-white sm:min-h-[82vh] md:min-h-[88vh] md:items-center md:pt-28 md:pb-20"
       aria-roledescription="carousel"
       aria-label="Featured Pan-India Construction Projects"
     >
@@ -149,24 +149,24 @@ export function HomeHero() {
             {current.subline}
           </p>
 
-          <div className="flex flex-col gap-2.5 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5 sm:pt-2">
+          <div className="flex flex-col gap-2 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5 sm:pt-2">
             <Link
               href="/contact-us"
-              className="inline-flex h-10 w-full items-center justify-center gap-2 rounded-full btn-gold px-5 text-[11px] font-bold uppercase tracking-wider shadow-lg shadow-[#d4af37]/25 transition-transform active:scale-[0.98] sm:h-auto sm:w-auto sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-widest sm:hover:scale-[1.03]"
+              className="inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-full btn-gold px-4 text-[10.5px] font-bold uppercase tracking-wider shadow-lg shadow-[#d4af37]/25 transition-transform active:scale-[0.98] sm:h-auto sm:w-auto sm:gap-2 sm:px-7 sm:py-3.5 sm:text-xs sm:tracking-widest sm:hover:scale-[1.03]"
             >
               Request a quote
               <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </Link>
-            <div className="grid grid-cols-2 gap-2.5 sm:flex sm:items-center sm:gap-3.5">
+            <div className="grid grid-cols-2 gap-2 sm:flex sm:items-center sm:gap-3.5">
               <Link
                 href="/projects/done"
-                className="inline-flex h-10 items-center justify-center rounded-full border border-white/40 bg-[#061124]/60 px-3 text-[11px] font-bold uppercase tracking-wide text-white backdrop-blur-sm transition-colors hover:border-[#d4af37] hover:text-[#e6c86b] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
+                className="inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full border border-white/40 bg-[#061124]/65 px-2.5 text-[10px] font-bold uppercase tracking-wide text-white backdrop-blur-sm transition-colors hover:border-[#d4af37] hover:text-[#e6c86b] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
               >
                 Projects Done
               </Link>
               <Link
                 href="/projects/running"
-                className="inline-flex h-10 items-center justify-center rounded-full border border-[#d4af37]/50 bg-[#061124]/60 px-3 text-[11px] font-bold uppercase tracking-wide text-[#e6c86b] backdrop-blur-sm transition-colors hover:bg-[#d4af37] hover:text-[#061124] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
+                className="inline-flex h-9 items-center justify-center whitespace-nowrap rounded-full border border-[#d4af37]/50 bg-[#061124]/65 px-2.5 text-[10px] font-bold uppercase tracking-wide text-[#e6c86b] backdrop-blur-sm transition-colors hover:bg-[#d4af37] hover:text-[#061124] sm:h-auto sm:px-6 sm:py-3.5 sm:text-xs sm:tracking-widest"
               >
                 Projects Running
               </Link>
@@ -176,19 +176,19 @@ export function HomeHero() {
       </div>
 
       {/* Bottom Slide Dots, Counter & Mobile Prev/Next */}
-      <div className="absolute bottom-3.5 left-1/2 z-20 flex -translate-x-1/2 items-center gap-2 rounded-full border border-white/20 bg-[#061124]/70 px-2.5 py-1.5 backdrop-blur-md sm:bottom-5 sm:gap-3 sm:px-4 sm:py-2">
+      <div className="absolute bottom-3 left-1/2 z-20 flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/20 bg-[#061124]/75 px-2 py-1 backdrop-blur-md sm:bottom-5 sm:gap-3 sm:px-4 sm:py-2">
         <button
           type="button"
           onClick={prevSlide}
           aria-label="Previous slide"
-          className="flex h-6 w-6 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
+          className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
         >
-          <ChevronLeft className="h-3.5 w-3.5" />
+          <ChevronLeft className="h-3 w-3" />
         </button>
-        <span className="text-[10px] font-bold tracking-wider text-[#e6c86b] sm:text-[11px]">
-          0{index + 1} / 0{HERO_SLIDES.length}
+        <span className="shrink-0 whitespace-nowrap text-[9.5px] font-semibold tracking-wider text-[#e6c86b] sm:text-[11px] sm:font-bold">
+          0{index + 1}/0{HERO_SLIDES.length}
         </span>
-        <div className="flex items-center gap-1.5">
+        <div className="flex shrink-0 items-center gap-1 sm:gap-1.5">
           {HERO_SLIDES.map((slide, idx) => (
             <button
               key={slide.src}
@@ -196,10 +196,10 @@ export function HomeHero() {
               onClick={() => setIndex(idx)}
               aria-label={`Go to slide ${idx + 1}: ${slide.badge}`}
               className={cn(
-                "h-1.5 rounded-full transition-all sm:h-2",
+                "h-1 rounded-full transition-all sm:h-2",
                 idx === index
-                  ? "w-4 bg-[#d4af37] sm:w-7"
-                  : "w-1.5 bg-white/40 hover:bg-white/75 sm:w-2"
+                  ? "w-3.5 bg-[#d4af37] sm:w-7"
+                  : "w-1 bg-white/40 hover:bg-white/75 sm:w-2"
               )}
             />
           ))}
@@ -208,9 +208,9 @@ export function HomeHero() {
           type="button"
           onClick={nextSlide}
           aria-label="Next slide"
-          className="flex h-6 w-6 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
+          className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-slate-200 transition active:bg-white/10 md:hidden"
         >
-          <ChevronRight className="h-3.5 w-3.5" />
+          <ChevronRight className="h-3 w-3" />
         </button>
       </div>
     </section>

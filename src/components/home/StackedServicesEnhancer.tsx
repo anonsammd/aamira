@@ -36,7 +36,9 @@ export function StackedServicesEnhancer({
           if (panels.length < 2) return;
 
           const mm = gsap.matchMedia();
-          mm.add("(prefers-reduced-motion: no-preference)", () => {
+          mm.add(
+            "(min-width: 1024px) and (prefers-reduced-motion: no-preference)",
+            () => {
             panels.forEach((panel, index) => {
               const nextPanel = panels[index + 1];
               if (!nextPanel) return;
@@ -54,7 +56,8 @@ export function StackedServicesEnhancer({
                 },
               });
             });
-          });
+          }
+          );
 
           revertFn = () => mm.revert();
         });

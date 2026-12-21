@@ -41,8 +41,8 @@ export function StackedServices({
           {featuredServices.map((svc, idx) => (
             <article
               key={svc.slug}
-              style={{ top: `calc(5.5rem + ${idx * 14}px)` }}
-              className="stacked-panel relative overflow-hidden rounded-2xl border border-[#d4af37]/30 bg-[#0b2249] shadow-xl shadow-black/40 lg:sticky lg:rounded-3xl lg:shadow-2xl lg:will-change-transform"
+              style={{ ["--stack-top" as string]: `calc(5.5rem + ${idx * 14}px)` }}
+              className="stacked-panel relative overflow-hidden rounded-2xl border border-[#d4af37]/30 bg-[#0b2249] shadow-xl shadow-black/40 lg:sticky lg:top-[var(--stack-top)] lg:rounded-3xl lg:shadow-2xl lg:will-change-transform"
             >
               <div className="grid items-stretch lg:grid-cols-12">
                 <div className="relative min-h-[180px] sm:min-h-[240px] lg:col-span-5 lg:min-h-[380px]">
