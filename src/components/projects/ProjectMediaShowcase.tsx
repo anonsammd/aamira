@@ -97,7 +97,7 @@ export function ProjectMediaShowcase({
                   Planning a Hotel, Banquet, or Commercial Build in India?
                 </div>
                 <div>
-                  Get BOQ estimation, structural concept design &amp; turnkey EPC execution up to {COMPANY.contractCapacity}.
+                  Get BOQ estimation, structural concept design &amp; turnkey EPC execution across India.
                 </div>
               </div>
 

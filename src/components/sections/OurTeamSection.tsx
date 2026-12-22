@@ -81,10 +81,10 @@ export function OurTeamSection({ showCta = true }: { showCta?: boolean }) {
           </div>
           <div className="rounded-xl border border-white/10 bg-[#0b1f3f]/60 p-4 sm:rounded-2xl sm:p-6">
             <div className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#f3cf7a] sm:text-xs">
-              <HardHat className="h-4 w-4 shrink-0" /> Rs. 25 Cr Execution Capacity
+              <HardHat className="h-4 w-4 shrink-0" /> Turnkey EPC Execution
             </div>
             <p className="mt-2 text-xs leading-relaxed text-slate-300 sm:mt-3 sm:text-sm">
-              From a founder-led fabrication workshop in 2018–2020 to a 50+ member organization capable of executing civil, electrical, and mechanical contracts up to {COMPANY.contractCapacity}.
+              From a founder-led fabrication workshop in 2018–2020 to a 50+ member organization delivering 10+ civil, electrical, PEB, and mechanical projects across India.
             </p>
           </div>
         </div>

@@ -49,7 +49,7 @@ const CORRIDORS: CorridorProfile[] = [
     highlights: [
       "Multi-specialty UG+6 and G+3 hospitals with OT, ICU & diagnostic readiness",
       "Central Government SLRB bridges & heavy civil hydraulic structures",
-      "Turnkey Design & Build EPC execution up to Rs. 25 Crore per contract",
+      "Turnkey Design & Build EPC execution across civil, PEB & MEP works",
     ],
     recommendedServices: [
       { label: "Hospitals & Healthcare", href: "/our-services/hospitals-healthcare-construction" },

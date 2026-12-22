@@ -21,7 +21,7 @@ import { JsonLd } from "@/components/sections/JsonLd";
 export const metadata = buildMetadata({
   title: "About Aamira Infraventure | Pan-India EPC & Builders",
   description:
-    "About Aamira Infraventure Pvt. Ltd. (MR Infratech Projects, Est. 2018) — Pan-India turnkey civil construction, PEB & infrastructure up to Rs. 25 Cr.",
+    "About Aamira Infraventure Pvt. Ltd. (MR Infratech Projects, Est. 2018) — Pan-India turnkey civil construction, PEB & infrastructure delivery.",
   path: "/about-us",
   keywords: [
     "turnkey construction company in India",
@@ -216,7 +216,7 @@ export default function AboutUsPage() {
               Civil Construction, PEB &amp; Turnkey EPC Execution Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-700">
-              Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure Private Limited operates as a Pan-India turnkey construction company—delivering single-contract civil, electrical, and mechanical works up to {COMPANY.contractCapacity} with a dedicated {COMPANY.teamStrength}.
+              Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure Private Limited operates as a Pan-India turnkey construction company—delivering end-to-end civil, electrical, PEB, and mechanical works with a dedicated {COMPANY.teamStrength}.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
               From multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality projects (The Grand Dreams for AroraCrest Holdings, Oberoi Group Rajgarh Fort), and Central Government SLRB canal bridges to TR34 FM2 warehouse flooring, DI water supply pipelines, and K-12 school campuses, our focus stays fixed on minimizing Total Cost of Ownership (TCO), zero-compromise EHS safety, and timely handover.
@@ -229,7 +229,7 @@ export default function AboutUsPage() {
 
       <PanIndiaScopeBlock
         title="Full-Scope Civil, PEB & Turnkey Construction Capabilities Across India"
-        intro="From single-window Design & Build EPC contracts up to Rs. 25 Crore to specialized hospital, hotel, bridge, and FM2 warehouse execution, our 50+ member team mobilizes nationwide."
+        intro="From single-window Design & Build EPC contracts to specialized hospital, hotel, bridge, and FM2 warehouse execution, our 50+ member team mobilizes nationwide."
       />
 
       <GiantTypeBanner />

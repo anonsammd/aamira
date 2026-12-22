@@ -1,5 +1,4 @@
 import { CheckCircle2, Layers, ShieldCheck } from "lucide-react";
-import { COMPANY } from "@/data/company";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { FaqSection } from "@/components/sections/FaqSection";
@@ -66,7 +65,7 @@ const TARGET_KEYWORDS: string[] = [
   "seismic resistant RCC superstructure contractors India",
   "value engineering and BOQ cost optimization India",
   "EHS compliant civil electrical mechanical contractors India",
-  "Rs 25 crore turnkey civil EPC contractor India",
+  "turnkey civil EPC contractor India",
   "Pan-India civil and PEB infrastructure company",
   "multi-state construction mobilization contractors India",
   "warehouse builders in Uttar Pradesh and Haryana",
@@ -78,7 +77,7 @@ const STANDALONE_FAQS = [
   {
     question: "What makes Aamira Infraventure a preferred turnkey construction company in India?",
     answer:
-      "Evolved from MR Infratech Projects (founded in 2018), Aamira Infraventure combines a 50+ member permanent engineering and field workforce, Rs. 25 Crore single-contract execution capacity, and proven multi-state delivery across hospitals, hotels, bridges, DI pipelines, and FM2 warehouses.",
+      "Evolved from MR Infratech Projects (founded in 2018), Aamira Infraventure combines a 50+ member permanent engineering and field workforce, 14+ years of leadership experience, and proven multi-state delivery across hospitals, hotels, bridges, DI pipelines, and FM2 warehouses.",
   },
   {
     question: "Which industrial, commercial, and institutional sectors do your EPC teams serve?",
@@ -139,7 +138,7 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
             <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
               Aamira Infraventure Private Limited is a Pan-India{" "}
               <strong className="text-white">turnkey construction company in India</strong> and{" "}
-              <strong className="text-white">design and build EPC contractor</strong> delivering civil construction, PEB and industrial warehouse construction, NABH-ready hospital and healthcare construction, luxury hotel and banquet builds, shopping malls, commercial high streets, schools, bridges, and Ductile Iron (DI) water supply pipelines up to {COMPANY.contractCapacity} per contract.
+              <strong className="text-white">design and build EPC contractor</strong> delivering civil construction, PEB and industrial warehouse construction, NABH-ready hospital and healthcare construction, luxury hotel and banquet builds, shopping malls, commercial high streets, schools, bridges, and Ductile Iron (DI) water supply pipelines across India.
             </p>
           </div>
         </div>
@@ -231,7 +230,7 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
               Specialized Construction, Civil &amp; MEP Services Executed Nationwide
             </h2>
             <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-              With a 50+ member permanent engineering and skilled labor workforce, EHS-compliant civil, electrical, and mechanical protocols, and single-contract capacity up to Rs. 25 Crore, Aamira Infraventure executes the following specialized construction and infrastructure scopes across North, East, West, Central, and South India:
+              With a 50+ member permanent engineering and skilled labor workforce, EHS-compliant civil, electrical, and mechanical protocols, and end-to-end turnkey EPC governance, Aamira Infraventure executes the following specialized construction and infrastructure scopes across North, East, West, Central, and South India:
             </p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {TARGET_KEYWORDS.map((kw) => (

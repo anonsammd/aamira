@@ -78,7 +78,7 @@ export default function ProjectsPage() {
               Civil Construction &amp; Turnkey EPC Execution Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              As a Pan-India turnkey construction company and civil infrastructure contractor, Aamira Infraventure mobilizes engineering teams across New Delhi, Haryana, Uttar Pradesh, Bihar, Madhya Pradesh, and growth corridors nationwide—delivering contracts up to Rs. 25 Crore across hospitals, hotels, schools, bridges, DI pipelines, and TR34 FM2 industrial warehouses.
+              As a Pan-India turnkey construction company and civil infrastructure contractor, Aamira Infraventure mobilizes engineering teams across New Delhi, Haryana, Uttar Pradesh, Bihar, Madhya Pradesh, and growth corridors nationwide—delivering hospitals, hotels, schools, bridges, DI pipelines, and TR34 FM2 industrial warehouses.
             </p>
           </GsapReveal>
         </div>
@@ -88,7 +88,7 @@ export default function ProjectsPage() {
 
       <PanIndiaScopeBlock
         title="Pan-India Construction & Infrastructure Scope Across All Project Sectors"
-        intro="Every completed and ongoing site is backed by Aamira Infraventure's 50+ member engineering team and Rs. 25 Crore single-contract execution capacity."
+        intro="Every completed and ongoing site is backed by Aamira Infraventure's 50+ member engineering team and end-to-end turnkey EPC execution standards."
       />
 
       <FaqSection

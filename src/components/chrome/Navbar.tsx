@@ -109,7 +109,7 @@ export function Navbar() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-1.5">
           <div className="flex items-center gap-5">
             <span className="font-medium tracking-wide text-[#e6c86b]">
-              Pan-India &bull; Turnkey EPC &bull; Up to Rs. 25 Cr
+              Pan-India &bull; Turnkey EPC &bull; Civil &amp; PEB Execution
             </span>
             <span className="text-slate-400">{COMPANY.hours}</span>
           </div>

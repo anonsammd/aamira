@@ -10,9 +10,9 @@ export const HOME_FAQS: FaqEntry[] = [
       "Aamira Infraventure Pvt. Ltd. is a turnkey construction company in India delivering Design & Build EPC execution, Construction Consultancy & PMC, Renovation & Expansion, and specialized builds for Hospitals, Hotels, Malls, Commercial High Streets, Residential High Streets, Warehouses, Bridges, and Schools/Universities Pan-India.",
   },
   {
-    question: "What is Aamira Infraventure's heritage and contract execution capacity?",
+    question: "What is Aamira Infraventure's heritage and project execution strength?",
     answer:
-      "Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure is backed by 14+ years of founder leadership, a 50+ member engineering and field workforce, and single-contract capacity up to Rs. 25 Crore across civil, electrical, PEB, and mechanical works.",
+      "Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure is backed by 14+ years of founder leadership, a 50+ member engineering and field workforce, and 10+ completed and ongoing turnkey projects across civil, electrical, PEB, and mechanical works.",
   },
   {
     question: "Who leads Aamira Infraventure and how is site quality controlled?",
@@ -55,7 +55,7 @@ export const ABOUT_FAQS: FaqEntry[] = [
   {
     question: "What differentiates Aamira Infraventure from generic civil contractors in India?",
     answer:
-      "Unlike labor-only sub-contractors, Aamira integrates Rs. 25 Cr contract capacity, a 50+ member permanent team, multi-sector technical specialization (hospitals, hotels, bridges, FM2 warehouses, DI pipelines), and director-led execution accountability.",
+      "Unlike labor-only sub-contractors, Aamira integrates a 50+ member permanent team, proven multi-state delivery, multi-sector technical specialization (hospitals, hotels, bridges, FM2 warehouses, DI pipelines), and director-led execution accountability.",
   },
   {
     question: "Which geographic regions in India does Aamira Infraventure serve?",
@@ -169,7 +169,7 @@ export const SERVICES_HUB_FAQS: FaqEntry[] = [
   {
     question: "Do you supply materials and labor (turnkey) or item-rate civil contracting?",
     answer:
-      "We support both full turnkey Design & Build (materials + labor + MEP + finishes) and structured item-rate civil construction contracts up to Rs. 25 Crore per contract.",
+      "We support both full turnkey Design & Build (materials + labor + MEP + finishes) and structured item-rate civil construction contracts across India.",
   },
   {
     question: "Are all services available across all states in India?",
@@ -197,7 +197,7 @@ export const PAN_INDIA_FAQS: FaqEntry[] = [
   {
     question: "Why choose Aamira Infraventure as your Pan-India construction partner?",
     answer:
-      "With Rs. 25 Crore single-contract capacity, a 50+ member permanent workforce, and multi-state execution experience across Delhi, Haryana, UP, Bihar, and Madhya Pradesh, Aamira delivers institutional-grade civil, PEB, and turnkey EPC projects anywhere in India.",
+      "With a 50+ member permanent workforce, 14+ years of leadership experience, and multi-state execution across Delhi, Haryana, UP, Bihar, and Madhya Pradesh, Aamira delivers institutional-grade civil, PEB, and turnkey EPC projects anywhere in India.",
   },
   {
     question: "Which regions and states does Aamira Infraventure actively cover?",
@@ -258,9 +258,9 @@ export const PROJECTS_FAQS: FaqEntry[] = [
       "Strict concrete strength testing, moisture barrier waterproofing, wide stretcher corridor geometry, seismic detailing, and pre-coordinated medical gas and HVAC shaft clearances.",
   },
   {
-    question: "What is Aamira's maximum single-contract execution capacity?",
+    question: "What is Aamira's turnkey execution strength across disciplines?",
     answer:
-      "Aamira Infraventure is equipped with resources, machinery, and a 50+ member workforce to execute civil, electrical, and mechanical construction contracts up to Rs. 25 Crore (INR).",
+      "Aamira Infraventure is equipped with resources, machinery, and a 50+ member workforce to execute end-to-end civil, electrical, PEB, and mechanical construction projects across India.",
   },
   {
     question: "How are new projects onboarded at Aamira Infraventure?",

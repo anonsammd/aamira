@@ -74,7 +74,7 @@ export default function ProjectsRunningPage() {
               Active Site Mobilization &amp; Zero-Compromise EHS Governance
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              Every active site under Aamira Infraventure operates with dedicated site engineers, safety marshals, tower-crane and batching logistics, and weekly critical-path milestone tracking—delivering up to Rs. 25 Crore per contract with full transparency.
+              Every active site under Aamira Infraventure operates with dedicated site engineers, safety marshals, tower-crane and batching logistics, and weekly critical-path milestone tracking—delivering turnkey projects with full transparency.
             </p>
           </GsapReveal>
         </div>

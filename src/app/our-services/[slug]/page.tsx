@@ -369,7 +369,7 @@ export default async function ServiceDetailPage({
       <PanIndiaScopeBlock
         eyebrow={`${svc.title} • Pan-India Capability`}
         title={`${svc.title} Across North, East, West & South India`}
-        intro={`Aamira Infraventure executes ${svc.primaryKeyword} and ${svc.secondaryKeywords.join(", ")} with single-contract capacity up to Rs. 25 Crore and a 50+ member engineering team.`}
+        intro={`Aamira Infraventure executes ${svc.primaryKeyword} and ${svc.secondaryKeywords.join(", ")} with turnkey multi-discipline execution and a 50+ member engineering team.`}
       />
 
       {/* 7 Service-Specific AEO FAQs */}
@@ -382,7 +382,7 @@ export default async function ServiceDetailPage({
       <SharedCTA
         eyebrow={`PLANNING A ${svc.shortTitle.toUpperCase()} PROJECT?`}
         heading={`Build Your ${svc.shortTitle} Asset With Aamira Infraventure`}
-        description="Speak directly with our Pan-India civil engineering team for BOQ guidance, feasibility assessment, and turnkey execution timelines up to Rs. 25 Cr."
+        description="Speak directly with our Pan-India civil engineering team for BOQ guidance, feasibility assessment, and turnkey execution timelines."
       />
     </>
   );

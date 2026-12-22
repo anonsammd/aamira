@@ -137,8 +137,8 @@ export default function HomePage() {
                   IS-Code Structural &amp; EHS Rigor
                 </strong>{" "}
                 &bull; {COMPANY.legalName} — Pan-India turnkey construction
-                company, Design &amp; Build EPC, and civil infrastructure up to{" "}
-                {COMPANY.contractCapacity}
+                company, Design &amp; Build EPC, and multi-discipline civil
+                infrastructure execution
               </span>
             </div>
             <div className="flex items-start gap-2 text-slate-300 sm:items-center lg:shrink-0">

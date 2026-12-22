@@ -15,7 +15,7 @@ import { JsonLd } from "@/components/sections/JsonLd";
 export const metadata = buildMetadata({
   title: "Turnkey Construction Services in India | Aamira Infra",
   description:
-    "Pan-India construction verticals: Design & Build EPC, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, High Streets & Campuses up to Rs. 25 Cr.",
+    "Pan-India construction verticals: Design & Build EPC, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, High Streets & Campuses by Aamira Infraventure.",
   path: "/our-services",
   keywords: [
     "turnkey construction company in India",

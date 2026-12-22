@@ -12,7 +12,7 @@ export const GD_HOTEL_FAQS = [
   {
     question: "Does Aamira Infraventure build luxury hotels and banquet halls across India?",
     answer:
-      "Yes. As one of the specialized luxury hotel and hospitality construction contractors in India and turnkey construction companies in India, we execute five-star resorts, business hotels, banquet halls, and commercial hospitality complexes nationwide up to Rs. 25 Crore per contract.",
+      "Yes. As one of the specialized luxury hotel and hospitality construction contractors in India and turnkey construction companies in India, we execute five-star resorts, business hotels, banquet halls, and commercial hospitality complexes nationwide.",
   },
   {
     question: "What structural engineering standards are used for GD Hotel Kapashera?",
@@ -81,7 +81,7 @@ const HOSPITALITY_AND_CONSTRUCTION_KEYWORDS: string[] = [
   "turnkey hotel woodwork and false ceiling contractors India",
   "interlocking paver driveway and landscaping contractors India",
   "BOQ estimation and value engineering consultancy India",
-  "Rs 25 crore turnkey civil EPC contractor India",
+  "turnkey civil EPC contractor India",
   "hotel builders in New Delhi and North India",
   "hospitality construction contractors in Haryana and UP",
   "resort construction company in Madhya Pradesh and Rajasthan",
@@ -139,7 +139,7 @@ export function GdHotelSeoDeepDive() {
                 Executed by <strong>Aamira Infraventure Private Limited</strong> for <strong>AroraCrest Holdings</strong>, <strong>The Grand Dreams (GD Hotel)</strong> at Kapashera, New Delhi showcases how disciplined <strong>hotel and banquet building construction</strong> pairs heavy civil engineering with five-star hospitality functionality. As one of India&apos;s trusted <strong>luxury hotel and hospitality construction contractors</strong> and <strong>turnkey construction companies in India</strong>, our engineering team manages deep foundations, tower-crane RCC superstructures, column-free banquet transfer spans, and pre-coordinated MEP risers under strict site safety and quality controls.
               </p>
               <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-                Beyond New Delhi, our <strong>Pan-India civil construction and infrastructure contractors</strong> division mobilizes across Haryana, Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Maharashtra, Gujarat, Karnataka, Telangana, and Tamil Nadu—delivering <strong>design and build EPC contracts</strong> up to {COMPANY.contractCapacity} across luxury hotels, wedding resorts, banquet halls, multi-specialty NABH hospitals, Grade-A commercial offices, shopping malls, PEB industrial warehouses with TR34 FM2 flooring, schools, SLRB bridges, and DI water pipelines.
+                Beyond New Delhi, our <strong>Pan-India civil construction and infrastructure contractors</strong> division mobilizes across Haryana, Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Maharashtra, Gujarat, Karnataka, Telangana, and Tamil Nadu—delivering <strong>design and build EPC contracts</strong> across luxury hotels, wedding resorts, banquet halls, multi-specialty NABH hospitals, Grade-A commercial offices, shopping malls, PEB industrial warehouses with TR34 FM2 flooring, schools, SLRB bridges, and DI water pipelines.
               </p>
             </div>
 
@@ -213,7 +213,7 @@ export function GdHotelSeoDeepDive() {
               Turnkey Hotel, Banquet, Commercial &amp; Civil Construction Services Across India
             </h3>
             <p className="text-sm leading-relaxed text-slate-600">
-              Backed by our heritage from MR Infratech Projects (Est. 2018), a 50+ member permanent engineering and labor workforce, and Rs. 25 Crore contract execution capacity, Aamira Infraventure executes all specialized hotel, banquet, commercial, healthcare, industrial, and civil infrastructure scopes nationwide:
+              Backed by our heritage from MR Infratech Projects (Est. 2018), a 50+ member permanent engineering and labor workforce, and 14+ years of leadership experience, Aamira Infraventure executes all specialized hotel, banquet, commercial, healthcare, industrial, and civil infrastructure scopes nationwide:
             </p>
             <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
               {HOSPITALITY_AND_CONSTRUCTION_KEYWORDS.map((kw) => (

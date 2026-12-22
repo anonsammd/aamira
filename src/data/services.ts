@@ -37,7 +37,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Core Execution",
     seoTitle: "Design & Build EPC Contractors in India | Aamira Infra",
     seoDescription:
-      "Turnkey design and build EPC contractors in India. Single-window civil, PEB, MEP engineering & timely handover up to Rs. 25 Cr by Aamira Infraventure.",
+      "Turnkey design and build EPC contractors in India. Single-window civil, PEB, MEP engineering & timely handover across India by Aamira Infraventure.",
     primaryKeyword: "design and build EPC contractors in India",
     secondaryKeywords: [
       "turnkey construction company in India",
@@ -48,7 +48,7 @@ export const SERVICES: ServiceItem[] = [
     heroSummary:
       "Integrated single-point architectural coordination, structural engineering, and turnkey Design & Build EPC construction delivery across India.",
     geoAnswerBlock:
-      "Aamira Infraventure is a Pan-India Design & Build EPC contractor delivering turnkey construction up to Rs. 25 Crore per contract, unifying concept planning, RCC and PEB structural engineering, MEP coordination, procurement, and civil execution under one accountable contract.",
+      "Aamira Infraventure is a Pan-India Design & Build EPC contractor delivering turnkey construction across India, unifying concept planning, RCC and PEB structural engineering, MEP coordination, procurement, and civil execution under one accountable contract.",
     longOverview: [
       "Fragmented contracting creates friction between architects, structural consultants, MEP vendors, and labor-only civil contractors—resulting in variation claims and handover delays across India. As one of the trusted design and build EPC contractors in India, Aamira Infraventure places planning, value engineering, statutory coordination, and site execution under a single leadership team.",
       "Backed by our heritage from MR Infratech Projects (Est. 2018) and a 50+ member permanent engineering and field workforce, we serve industrial, healthcare, hospitality, commercial, and institutional clients across India seeking predictable budgets, IS-code structural rigor, and transparent milestone governance from excavation to handover.",
@@ -61,7 +61,7 @@ export const SERVICES: ServiceItem[] = [
     ],
     specsTable: [
       { parameter: "Delivery Model", standard: "Single-Window Design & Build EPC", benefit: "One accountable partner from blueprint to keys" },
-      { parameter: "Contract Capacity", standard: "Up to Rs. 25 Crore per Project", benefit: "Full resource & machinery mobilization across India" },
+      { parameter: "Execution Scope", standard: "End-to-End Civil, PEB & MEP", benefit: "Full resource & machinery mobilization across India" },
       { parameter: "Structural Standard", standard: "IS 456 / IS 1893 / IS 13920 Ductile", benefit: "Engineered safety across all Indian seismic zones" },
       { parameter: "Schedule Control", standard: "Critical-Path Weekly S-Curve Tracking", benefit: "Predictable commercial opening and lower TCO" },
     ],
@@ -99,9 +99,9 @@ export const SERVICES: ServiceItem[] = [
           "Every superstructure adheres strictly to IS 456, IS 1893, and IS 13920 ductile detailing standards for the project's seismic zone, backed by third-party concrete cube testing and Fe-550D steel mill certifications.",
       },
       {
-        question: "What is the typical single-contract capacity of Aamira Infraventure?",
+        question: "What resources and workforce does Aamira Infraventure deploy for EPC projects?",
         answer:
-          "We are equipped with machinery, engineering leadership, and a 50+ member workforce to execute civil, electrical, and mechanical turnkey contracts up to Rs. 25 Crore (INR).",
+          "We are equipped with machinery, engineering leadership, and a 50+ member workforce to execute end-to-end civil, electrical, PEB, and mechanical turnkey contracts across India.",
       },
     ],
   },
@@ -323,7 +323,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "Do you offer turnkey hospital Design & Build including MEP?",
         answer:
-          "Yes. We execute civil superstructure, facade glazing, HVAC, electrical, fire-fighting, and plumbing works up to Rs. 25 Crore per contract.",
+          "Yes. We execute civil superstructure, facade glazing, HVAC, electrical, fire-fighting, and plumbing works on a turnkey basis across India.",
       },
     ],
   },

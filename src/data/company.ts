@@ -19,7 +19,6 @@ export const COMPANY = {
   cin: "U42909HR2026PTC140790",
   incorporationDate: "2026-01-20",
   legacyFoundedYear: "2018",
-  contractCapacity: "Rs. 25 Cr. (INR)",
   teamStrength: "50+ Engineers, Supervisors & Skilled Workforce",
   roc: "RoC-Delhi",
   phoneDisplay: "+91 98525-90489",
@@ -58,7 +57,7 @@ export const COMPANY = {
   },
   stats: [
     { value: 14, suffix: "+", label: "Years Leadership Experience", sub: "Pan-India Civil & PEB Execution" },
-    { value: 25, suffix: " Cr", label: "Single-Contract Capacity", sub: "Civil, Electrical & MEP Works" },
+    { value: 10, suffix: "+", label: "Major Projects Delivered", sub: "Hospitals, Hotels, Bridges & PEB" },
     { value: 50, suffix: "+", label: "Skilled Site Workforce", sub: "Engineers, Foremen & Technicians" },
     { value: 100, suffix: "%", label: "Pan-India Delivery", sub: "Concept to Handover" },
   ],
@@ -102,7 +101,7 @@ export const COMPANY = {
     intro:
       "Aamira Infraventure Private Limited (evolved from MR Infratech Projects, founded in 2018 and incorporated in 2020) is a Pan-India civil construction, PEB, infrastructure, and turnkey EPC company delivering durable, code-compliant assets across India.",
     extendedIntro:
-      "With contract execution capacity up to Rs. 25 Crore per project, our 50+ member engineering and site team executes Factory Units, RCC & PEB Structures, Warehouses, Hospitals, Hotels, Malls, Schools, Minor Bridges, Culverts, CC/Bituminous Roads, FM2 Industrial Flooring, DI Water Supply Pipelines, STP/Sewerage, Glazing, ACP Cladding, and complete MEP & Interior Works across India.",
+      "Backed by our 50+ member engineering and site team, we execute Factory Units, RCC & PEB Structures, Warehouses, Hospitals, Hotels, Malls, Schools, Minor Bridges, Culverts, CC/Bituminous Roads, FM2 Industrial Flooring, DI Water Supply Pipelines, STP/Sewerage, Glazing, ACP Cladding, and complete MEP & Interior Works across India.",
     vision:
       "Enacting to construct a spectrum of stature in quality, innovation, and performance—delivering environment-friendly, competitive, service-based turnkey construction solutions across India.",
     mission:

@@ -133,7 +133,7 @@ export default function PartnershipPage() {
               Joint Venture Land Development &amp; Institutional Execution Alliances Across India
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              Whether structuring joint venture land development partnerships across India for commercial high streets and mixed-use retail plazas, or collaborating as a turnkey construction partner for hospitals, hospitality resorts, and university campuses nationwide, Aamira Infraventure brings transparent BOQ feasibility, statutory technical alignment, and director-led execution accountability up to {COMPANY.contractCapacity}.
+              Whether structuring joint venture land development partnerships across India for commercial high streets and mixed-use retail plazas, or collaborating as a turnkey construction partner for hospitals, hospitality resorts, and university campuses nationwide, Aamira Infraventure brings transparent BOQ feasibility, statutory technical alignment, and director-led execution accountability.
             </p>
           </GsapReveal>
 

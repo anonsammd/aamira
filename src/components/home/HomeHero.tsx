@@ -15,7 +15,7 @@ const HERO_SLIDES = [
     alt: "Active RCC superstructure and tower crane execution at The Grand Dreams (GD Hotel), Kapashera, New Delhi",
     badge: "Ongoing • The Grand Dreams (GD Hotel), Delhi",
     headline: "Turnkey construction company in India",
-    subline: "Building today, shaping tomorrow — Civil, PEB & EPC delivery up to Rs. 25 Cr.",
+    subline: "Building today, shaping tomorrow — End-to-end Civil, PEB & EPC delivery.",
   },
   {
     src: "/images/projects/rs-healthcare-aurangabad.jpg",

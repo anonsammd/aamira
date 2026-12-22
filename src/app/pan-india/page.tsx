@@ -49,7 +49,7 @@ export default function PanIndiaPage() {
             </h1>
             <BlueprintRule />
             <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
-              Aamira Infraventure Private Limited mobilizes engineering teams, machinery, and a 50+ member workforce across India—delivering hospitals, luxury hotels, schools, SLRB bridges, DI water pipelines, and TR34 FM2 industrial warehouses up to {COMPANY.contractCapacity} per contract.
+              Aamira Infraventure Private Limited mobilizes engineering teams, machinery, and a 50+ member workforce across India—delivering hospitals, luxury hotels, schools, SLRB bridges, DI water pipelines, and TR34 FM2 industrial warehouses under turnkey EPC accountability.
             </p>
           </div>
         </div>
@@ -88,7 +88,7 @@ export default function PanIndiaPage() {
             </h2>
             <div className="grid gap-4 md:grid-cols-2">
               {[
-                "Single-contract execution capacity up to Rs. 25 Crore across civil, electrical, PEB & MEP works",
+                "End-to-end turnkey execution across civil, electrical, PEB & MEP works nationwide",
                 "Proven multi-state delivery in New Delhi, Haryana, Uttar Pradesh, Bihar & Madhya Pradesh",
                 "Full compliance with IS 1893 seismic zones (II–V), NBC 2016 Fire norms & NABH hospital standards",
                 "Direct founder oversight by Mr. Manish Kumar Rai with 14+ years field experience",
@@ -120,7 +120,7 @@ export default function PanIndiaPage() {
       <GoldSwooshDivider />
       <PanIndiaScopeBlock
         title="Pan-India Turnkey, Civil & Specialized Infrastructure Capabilities"
-        intro="Mobilizing across North, East, West, Central, and South India for commercial, healthcare, hospitality, educational, and industrial contracts up to Rs. 25 Crore."
+        intro="Mobilizing across North, East, West, Central, and South India for commercial, healthcare, hospitality, educational, and industrial turnkey projects."
       />
       <FaqSection title="Pan-India Construction & Mobilization FAQs" faqs={PAN_INDIA_FAQS} />
       <SharedCTA />
