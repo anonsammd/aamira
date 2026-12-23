@@ -193,37 +193,48 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     slug: "rs-healthcare-hospital-dehri-on-son-sasaram",
-    title: "Construction of Hospital Building for RS Healthcare at Dehri-on-Son, Sasaram",
-    shortTitle: "RS Healthcare Hospital, Dehri-on-Son",
+    title: "Construction of Hospital Building (G+5) for RS Healthcare at Dehri-on-Son, Sasaram",
+    shortTitle: "RS Healthcare (G+5), Dehri-on-Son",
     category: "Healthcare Infrastructure",
     location: "Dehri-on-Son, Sasaram, Bihar",
     client: "RS Healthcare",
     status: "Ongoing",
-    seoTitle: "RS Healthcare Hospital Dehri-on-Son | Aamira Infra",
+    seoTitle: "RS Healthcare G+5 Hospital Dehri-on-Son | Aamira",
     seoDescription:
-      "Ongoing multi-specialty hospital construction for RS Healthcare at Dehri-on-Son, Sasaram, Bihar by Aamira Infraventure.",
+      "Ongoing G+5 (Ground Floor + 5 Floors) multi-specialty hospital construction for RS Healthcare at Dehri-on-Son, Sasaram, Bihar by Aamira Infraventure.",
     primaryKeyword: "hospital and healthcare construction company in India",
-    image: "/images/projects/rs-healthcare-structure.jpg",
+    image: "/images/projects/rs-healthcare-dehri-on-son-g5.jpg",
+    gallery: [
+      "/images/projects/rs-healthcare-dehri-on-son-g5.jpg",
+    ],
+    galleryItems: [
+      {
+        src: "/images/projects/rs-healthcare-dehri-on-son-g5.jpg",
+        alt: "Ongoing G+5 RCC superstructure construction for RS Healthcare Hospital at Dehri-on-Son, Sasaram, Bihar by Aamira Infraventure",
+        caption: "Ongoing G+5 (Ground Floor + 5 Floors) RCC Superstructure — RS Healthcare, Dehri-on-Son",
+      },
+    ],
     summary:
-      "Ongoing multi-specialty hospital building construction for RS Healthcare at Dehri-on-Son, District Sasaram, Bihar—continuing our trusted healthcare partnership after successful delivery in Aurangabad.",
+      "Ongoing G+5 (Ground Floor + 5 Floors) multi-specialty hospital building construction for RS Healthcare at Dehri-on-Son, District Sasaram, Bihar—continuing our trusted healthcare partnership after successful delivery in Aurangabad.",
     challenge:
-      "Delivering a clinical-grade hospital structure in regional Bihar requires reliable material logistics, seismic-compliant RCC framing, and strict adherence to NABH-ready spatial and MEP clearances.",
+      "Delivering a 6-level (G+5) clinical-grade hospital structure in regional Bihar requires reliable material logistics, seismic-compliant RCC framing, and strict adherence to NABH-ready spatial and MEP clearances.",
     solution:
-      "Deploying Aamira Infraventure's dedicated regional civil and engineering team for continuous RCC framing, wide stretcher corridors, lift-core precision, and pre-planned medical gas and HVAC sleeves.",
+      "Deploying Aamira Infraventure's dedicated regional civil and engineering team for continuous G+5 RCC framing, wide stretcher corridors, lift-core precision, and pre-planned medical gas and HVAC sleeves.",
     highlights: [
+      "G+5 (Ground Floor + 5 Floors) multi-specialty hospital building under active execution",
       "Repeat institutional order from RS Healthcare following timely Aurangabad hospital delivery",
       "NABH-aligned clinical circulation with wide OPD, IPD, ICU, and OT floor zoning",
       "Seismic-resistant RCC frame with dedicated vertical risers for medical gases and power",
-      "Strict quality assurance on concrete mix, reinforcement detailing, and curing cycles",
     ],
     specs: [
       { label: "Client", value: "RS Healthcare" },
+      { label: "Configuration", value: "G + 5 Floors (Ground Floor + 5 Floors)" },
       { label: "Location", value: "Dehri-on-Son, Sasaram, Bihar" },
       { label: "Status", value: "Ongoing (Projects Running)" },
       { label: "Sector", value: "Healthcare Infrastructure" },
-      { label: "Execution Scope", value: "RCC Superstructure, Clinical Civil & MEP Readiness" },
+      { label: "Execution Scope", value: "G+5 RCC Superstructure, Clinical Civil & MEP Readiness" },
     ],
-    updatedAt: "2026-12-18",
+    updatedAt: "2026-12-23",
     relatedServiceSlugs: ["hospitals-healthcare-construction", "construction-consultancy"],
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
@@ -247,7 +258,55 @@ export const PROJECTS: ProjectItem[] = [
     image: "/images/projects/rs-healthcare-aurangabad.jpg",
     gallery: [
       "/images/projects/rs-healthcare-aurangabad.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-modular-ot.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-ward-icu.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-interior-hall.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-inauguration-exterior.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-prayer-wall.jpg",
+      "/images/projects/million-hope-hospital/million-hope-hospital-inauguration-team.jpg",
       "/images/projects/rs-healthcare-structure.jpg",
+    ],
+    galleryItems: [
+      {
+        src: "/images/projects/rs-healthcare-aurangabad.jpg",
+        alt: "Million Hope Hospital (RS Healthcare UG+6) completed exterior facade at Aurangabad, Bihar by Aamira Infraventure",
+        caption: "Completed UG+6 Exterior Facade — Million Hope Hospital (RS Healthcare), Aurangabad",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-modular-ot.jpg",
+        alt: "Modular Operation Theatre (OT) with dual LED surgical lights and OT table at Million Hope Hospital Aurangabad",
+        caption: "Modular Operation Theatre (OT) with Surgical Lights & Clinical Finishes",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-ward-icu.jpg",
+        alt: "ICU and inpatient ward beds with monitors and infusion pumps at Million Hope Hospital Aurangabad",
+        caption: "Inpatient Ward & ICU Setup with Patient Monitors and Medical Gas Readiness",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-interior-hall.jpg",
+        alt: "Finished interior hall with false ceiling, LED lighting and polished flooring at Million Hope Hospital",
+        caption: "Finished Interior Hall with False Ceiling, Recessed Lighting & Polished Flooring",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-inauguration-exterior.jpg",
+        alt: "Inauguration ceremony at the entrance of Million Hope Hospital Aurangabad Bihar",
+        caption: "Hospital Inauguration Ceremony — Million Hope Hospital Entrance",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-prayer-wall.jpg",
+        alt: "Decorative etched glass prayer wall interior finishing at Million Hope Hospital",
+        caption: "Custom Interior Etched Glass & Woodwork Finishing",
+      },
+      {
+        src: "/images/projects/million-hope-hospital/million-hope-hospital-inauguration-team.jpg",
+        alt: "Project handover and inauguration team moment at Million Hope Hospital Aurangabad",
+        caption: "Project Handover & Team Celebration — Million Hope Hospital",
+      },
+      {
+        src: "/images/projects/rs-healthcare-structure.jpg",
+        alt: "RS Healthcare hospital RCC superstructure execution in Bihar by Aamira Infraventure",
+        caption: "RCC Superstructure Execution Phase — RS Healthcare",
+      },
     ],
     legacyThumb: "/images/projects/rs-healthcare-aurangabad.jpg",
     summary:
