@@ -48,7 +48,7 @@ const TARGET_KEYWORDS: string[] = [
   "TR34 FM2 superflat concrete flooring contractor India",
   "laser screed industrial warehouse flooring India",
   "lithium silicate concrete densification and polishing India",
-  "single lane road bridge SLRB construction contractor India",
+  "canal and culvert civil engineering contractor India",
   "canal bridge and culvert civil engineering contractor India",
   "CC and interlocking road construction contractors India",
   "bituminous road and industrial apron contractor India",
@@ -92,7 +92,7 @@ const STANDALONE_FAQS = [
   {
     question: "What specialized flooring and utility infrastructure scopes do you execute?",
     answer:
-      "We execute TR34 FM2 superflat laser-screed warehouse flooring with lithium-silicate diamond polishing, 100mm+ Ductile Iron (DI) and Cast Iron (CI) water supply pipelines, SLRB bridges, culverts, CC/bituminous roads, STP/sewerage, and rainwater harvesting systems.",
+      "We execute TR34 FM2 superflat laser-screed warehouse flooring with lithium-silicate diamond polishing, 100mm+ Ductile Iron (DI) and Cast Iron (CI) water supply pipelines, culverts, CC/bituminous roads, STP/sewerage, and rainwater harvesting systems.",
   },
   {
     question: "How does Aamira Infraventure minimize Total Cost of Ownership (TCO) for clients?",
@@ -201,10 +201,10 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
                 <Layers className="h-4 w-4" /> Bridges, Roads &amp; Water Infra
               </div>
               <h2 className="font-display text-xl font-semibold text-[#0b2249]">
-                SLRB Bridges, DI Pipelines &amp; STP Utilities
+                DI Pipelines, Roads &amp; STP Utilities
               </h2>
               <p className="text-sm leading-relaxed text-slate-600">
-                Our civil construction and infrastructure contractors in India team executes Single Lane Road Bridges (SLRB), canal bridges and culverts, CC and interlocking roads, bituminous roads, Ductile Iron (DI) and CI water supply pipeline laying under Jal Jeevan Mission (JJM), rainwater harvesting, and STP/sewerage networks.
+                Our civil construction and infrastructure contractors in India team executes culverts, CC and interlocking roads, bituminous roads, Ductile Iron (DI) and CI water supply pipeline laying under Jal Jeevan Mission (JJM), rainwater harvesting, and STP/sewerage networks.
               </p>
             </div>
 

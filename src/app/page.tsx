@@ -98,8 +98,9 @@ const PROCESS_STEPS = [
 
 export default function HomePage() {
   const projects = getAllProjects();
+  const visibleHomeServices = SERVICES.filter((s) => s.slug !== "industrial-warehousing");
   const featuredServices = FEATURED_SLUGS.map((slug) =>
-    SERVICES.find((s) => s.slug === slug)
+    visibleHomeServices.find((s) => s.slug === slug)
   ).filter((s): s is (typeof SERVICES)[number] => Boolean(s));
 
   return (
@@ -152,7 +153,7 @@ export default function HomePage() {
       {/* 3. Stacked Sticky Panels (Hospitals, Hotels, Malls, Design & Build) + All 9 Services */}
       <StackedServices
         featuredServices={featuredServices}
-        allServices={SERVICES}
+        allServices={visibleHomeServices}
       />
 
       <GoldSwooshDivider dark />
@@ -485,7 +486,7 @@ export default function HomePage() {
                 PMC, PEB Warehouses &amp; Civil Infrastructure
               </h3>
               <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-                We provide construction project management consultancy in India, PEB and industrial warehouse construction with TR34 FM2 superflat flooring, SLRB bridges, culverts, CC/bituminous roads, and Ductile Iron (DI) water pipeline laying.
+                We provide construction project management consultancy in India, PEB and industrial warehouse construction with TR34 FM2 superflat flooring, culverts, CC/bituminous roads, and Ductile Iron (DI) water pipeline laying.
               </p>
             </div>
           </GsapReveal>

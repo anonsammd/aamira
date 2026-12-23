@@ -27,7 +27,7 @@ export const HOME_FAQS: FaqEntry[] = [
   {
     question: "What completed and ongoing projects has Aamira Infraventure delivered?",
     answer:
-      "Completed projects (Projects Done) include RS Healthcare UG+6 Hospital (Aurangabad), Shalyam Hospital (Gopalganj), Oberoi Group Staff Accommodation at Rajgarh Fort (Khajuraho), 2 No. SLRB Bridges at North Koel Canal, Warehouse FM2 Flooring for LM Steel (Ghaziabad), 100mm DI Water Pipeline (Faridabad), Seth MR Jaipuriya School (Lucknow), UP Govt. School & Hostel (Chandauli), and HSBC Bank Vault Room (New Delhi). Ongoing projects (Projects Running) include The Grand Dreams for AroraCrest Holdings (GD Hotel, Kapashera, Delhi) and RS Healthcare Hospital (Dehri-on-Son).",
+      "Completed projects (Projects Done) include RS Healthcare UG+6 Hospital (Aurangabad), Shalyam Hospital (Gopalganj), Warehouse FM2 Flooring for LM Steel (Ghaziabad), 100mm DI Water Pipeline (Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). Ongoing projects (Projects Running) include The Grand Dreams for AroraCrest Holdings (GD Hotel, Kapashera, Delhi) and RS Healthcare Hospital (Dehri-on-Son).",
   },
   {
     question: "How can landowners or investors collaborate with Aamira Infraventure Pan-India?",
@@ -70,7 +70,7 @@ export const ABOUT_FAQS: FaqEntry[] = [
   {
     question: "Do you handle both private real estate developments and government/institutional works?",
     answer:
-      "Yes. We serve private commercial developers, hospitality groups (Oberoi Group, AroraCrest Holdings), healthcare institutions (RS Healthcare, Shalyam Hospital), banking clients (HSBC), and Central/State Government infrastructure agencies.",
+      "Yes. We serve private commercial developers, hospitality groups (AroraCrest Holdings), healthcare institutions (RS Healthcare, Shalyam Hospital), banking clients (HSBC), and public infrastructure agencies.",
   },
   {
     question: "How can we contact Aamira Infraventure for tenders or turnkey inquiries?",
@@ -93,7 +93,7 @@ export const LEADERSHIP_FAQS: FaqEntry[] = [
   {
     question: "What technical domains does Mr. Manish Kumar Rai specialize in?",
     answer:
-      "His field experience spans full-lifecycle execution—RCC framing, PEB industrial buildings, TR34 FM2 warehouse flooring, DI utility pipelines, SLRB bridges, multi-specialty hospitals, and luxury hotel structures.",
+      "His field experience spans full-lifecycle execution—RCC framing, PEB industrial buildings, TR34 FM2 warehouse flooring, DI utility pipelines, multi-specialty hospitals, and luxury hotel structures.",
   },
   {
     question: "How large is Aamira Infraventure's engineering and site execution team?",
@@ -184,7 +184,7 @@ export const SERVICES_HUB_FAQS: FaqEntry[] = [
   {
     question: "What industrial and utility infrastructure services do you execute?",
     answer:
-      "Alongside buildings, our civil infrastructure portfolio covers PEB factory units, TR34 FM2 superflat warehouse flooring & polishing, Ductile Iron (DI) water pipelines, SLRB bridges, culverts, and CC/bituminous roads.",
+      "Alongside buildings, our civil infrastructure portfolio covers PEB factory units, industrial warehousing, TR34 FM2 superflat warehouse flooring & polishing, Ductile Iron (DI) water pipelines, culverts, and CC/bituminous roads.",
   },
   {
     question: "How soon can Aamira mobilize a site team after contract award?",
@@ -217,7 +217,7 @@ export const PAN_INDIA_FAQS: FaqEntry[] = [
   {
     question: "Do you execute hospital and hotel projects in Tier-2 and Tier-3 cities across India?",
     answer:
-      "Yes. We have delivered multi-specialty hospitals in Aurangabad and Gopalganj (Bihar), heritage hospitality quarters in Khajuraho (MP), and active projects in Sasaram, Chandauli, and New Delhi.",
+      "Yes. We have delivered multi-specialty hospitals in Aurangabad and Gopalganj (Bihar), commercial and industrial works in UP and Haryana, and active projects in Sasaram and New Delhi.",
   },
   {
     question: "Do you build warehouses and FM2 industrial flooring Pan-India?",
@@ -235,7 +235,7 @@ export const PROJECTS_FAQS: FaqEntry[] = [
   {
     question: "What completed projects (Projects Done) has Aamira Infraventure delivered?",
     answer:
-      "Our Projects Done portfolio includes RS Healthcare UG+6 Hospital (Aurangabad, Bihar), Shalyam Hospital G+3 (Gopalganj, Bihar), Oberoi Group Staff Accommodation at Rajgarh Fort (Khajuraho, MP), 2 No. SLRB Bridges at North Koel Canal (Central Govt. Project), Warehouse FM2 Flooring for LM Steel (Ghaziabad, UP), 100mm DI Water Pipeline under JJM (Faridabad, Haryana), Seth MR Jaipuriya School (Lucknow, UP), UP Government School & Hostel (Awanti, Chandauli, UP), and HSBC Bank Vault Room (New Delhi).",
+      "Our Projects Done portfolio includes RS Healthcare UG+6 Hospital (Aurangabad, Bihar), Shalyam Hospital G+3 (Gopalganj, Bihar), Warehouse FM2 Flooring for LM Steel (Ghaziabad, UP), 100mm DI Water Pipeline under JJM (Faridabad, Haryana), Seth MR Jaipuriya School (Lucknow, UP), and HSBC Bank Vault Room (New Delhi).",
   },
   {
     question: "What ongoing projects (Projects Running) is Aamira Infraventure currently executing?",

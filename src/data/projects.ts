@@ -227,42 +227,6 @@ export const PROJECTS: ProjectItem[] = [
     relatedServiceSlugs: ["hospitals-healthcare-construction", "construction-consultancy"],
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
-  {
-    slug: "government-school-hostel-awanti-chandauli",
-    title: "Construction of Government School & Hostel Building at Awanti, Chandauli",
-    shortTitle: "Govt. School & Hostel, Chandauli UP",
-    category: "Educational & Institutional",
-    location: "Awanti, District Chandauli, Uttar Pradesh",
-    client: "UP Government",
-    status: "Completed",
-    seoTitle: "Govt School & Hostel Construction Chandauli | Aamira",
-    seoDescription:
-      "Completed construction of Government School and Hostel building at Awanti, Chandauli, UP for UP Government by Aamira Infraventure.",
-    primaryKeyword: "school and university campus construction contractors in India",
-    image: "/images/projects/school-campus.jpg",
-    summary:
-      "Completed institutional construction of a Government School and residential Hostel Building at Awanti, District Chandauli, Uttar Pradesh for the UP Government—engineered for student safety, daylighting, and long-term durability.",
-    challenge:
-      "Public educational and residential hostel campuses demand strict government quality audits, high-durability finishes, hygienic sanitation blocks, and timely milestone execution in semi-urban terrain.",
-    solution:
-      "Mobilized an on-site civil engineering and skilled masonry team executing foundation, RCC superstructures, classroom wings, dormitory blocks, and utility infrastructure under strict schedule tracking.",
-    highlights: [
-      "Public-sector institutional compliance with NBC fire, ventilation, and daylight norms",
-      "Integrated classroom academic block and multi-capacity residential student hostel",
-      "Heavy-duty sanitary, plumbing, and rainwater drainage infrastructure",
-      "Milestone-driven schedule control aligned with UP Government engineering audits",
-    ],
-    specs: [
-      { label: "Client", value: "UP Government" },
-      { label: "Location", value: "Awanti, Chandauli, Uttar Pradesh" },
-      { label: "Status", value: "Completed (Projects Done)" },
-      { label: "Sector", value: "Educational & Institutional Infrastructure" },
-      { label: "Execution Scope", value: "Academic Block, Hostel RCC Structure & Utilities" },
-    ],
-    updatedAt: "2026-12-18",
-    relatedServiceSlugs: ["schools-universities-construction", "design-and-build"],
-    relatedInsightSlugs: ["turnkey-construction-guide-india"],
-  },
 
   // ========================
   // COMPLETED PROJECTS (PROJECTS DONE)
@@ -348,48 +312,6 @@ export const PROJECTS: ProjectItem[] = [
     relatedInsightSlugs: ["nabh-ready-hospital-construction-checklist-india"],
   },
   {
-    slug: "construction-of-staff-accommodation-building",
-    oldSlug: "/project/construction-of-staff-accommodation-building",
-    title: "Staff Accommodation Building at Rajgarh Fort for Oberoi Group, Khajuraho",
-    shortTitle: "Rajgarh Fort Staff Housing (Oberoi)",
-    category: "Hospitality Infrastructure",
-    location: "Rajgarh Fort, Khajuraho, Madhya Pradesh",
-    client: "Stainless Buildtech Pvt. Ltd. (Oberoi Group)",
-    status: "Completed",
-    seoTitle: "Oberoi Group Rajgarh Fort Staff Building | Aamira Infra",
-    seoDescription:
-      "Completed staff accommodation building at Rajgarh Fort for Oberoi Group in Khajuraho, MP. Luxury hospitality civil works by Aamira Infraventure.",
-    primaryKeyword: "luxury hotel and hospitality construction contractors in India",
-    image: "/images/projects/oberoi-rajgarh-fort.jpg",
-    gallery: [
-      "/images/projects/oberoi-rajgarh-fort.jpg",
-      "/images/projects/oberoi-rajgarh-aerial.jpg",
-    ],
-    legacyThumb: "/images/projects/oberoi-rajgarh-fort.jpg",
-    summary:
-      "Completed civil construction and finishing of dedicated hospitality staff accommodation wings at Rajgarh Fort, Khajuraho, Madhya Pradesh for the Oberoi Group (through Stainless Buildtech Pvt. Ltd.).",
-    challenge:
-      "Executing institutional-grade residential quarters near a luxury heritage fort resort required strict site-cleanliness protocols, zero disruption to surrounding heritage fabric, and five-star operator QA compliance.",
-    solution:
-      "Mobilized disciplined site teams to deliver symmetrical multi-wing RCC residential blocks, landscaped central courtyard paving, multi-layer wet-area waterproofing, and durable MEP utility cores.",
-    highlights: [
-      "Executed to stringent luxury hospitality group EHS and quality benchmarks",
-      "Heritage-sensitive site logistics, dust suppression, and material staging",
-      "Durable residential utility cores engineered for round-the-clock staff occupancy",
-      "Interlocking paver driveway, perimeter boundary wall, and weather-resistant exterior envelope",
-    ],
-    specs: [
-      { label: "Location", value: "Rajgarh Fort, Khajuraho, MP" },
-      { label: "Client", value: "Stainless Buildtech Pvt. Ltd. / Oberoi Group" },
-      { label: "Status", value: "Completed (Projects Done)" },
-      { label: "Sector", value: "Hospitality Infrastructure" },
-      { label: "Execution Scope", value: "RCC Blocks, Waterproofing, Roads & Finishing" },
-    ],
-    updatedAt: "2026-12-18",
-    relatedServiceSlugs: ["hotels-hospitality-construction", "residential-high-streets"],
-    relatedInsightSlugs: ["turnkey-construction-guide-india"],
-  },
-  {
     slug: "warehouse-fm2-flooring-polish-work",
     oldSlug: "/project/smart-apartment",
     title: "Warehouse Dust-Proof FM2 Superflat Flooring & Polish Work at Ghaziabad",
@@ -463,42 +385,6 @@ export const PROJECTS: ProjectItem[] = [
     ],
     updatedAt: "2026-12-18",
     relatedServiceSlugs: ["design-and-build", "residential-high-streets"],
-    relatedInsightSlugs: ["turnkey-construction-guide-india"],
-  },
-  {
-    slug: "slrb-bridges-north-koel-canal-aurangabad",
-    title: "Construction of 2 No. SLRB Bridges at North Koel Canal, Aurangabad, Bihar",
-    shortTitle: "2 No. SLRB Bridges, North Koel Canal",
-    category: "Bridges & Public Infrastructure",
-    location: "North Koel Canal, Aurangabad, Bihar",
-    client: "KAVARI Engineering Projects Pvt. Ltd. (Central Govt. Project)",
-    status: "Completed",
-    seoTitle: "2 No. SLRB Bridges North Koel Canal Bihar | Aamira",
-    seoDescription:
-      "Completed construction of 2 Single Lane Road Bridges (SLRB) at North Koel Canal, Aurangabad, Bihar (Central Government Project) by Aamira Infraventure.",
-    primaryKeyword: "civil construction and infrastructure contractors in India",
-    image: "/images/projects/slrb-bridge.jpg",
-    summary:
-      "Completed heavy civil construction of 2 No. Single Lane Road Bridges (SLRB) across the North Koel Canal in Aurangabad, Bihar under a Central Government infrastructure project for KAVARI Engineering Projects Pvt. Ltd.",
-    challenge:
-      "Canal bridge construction requires hydraulic scour protection, deep abutment and pier foundations adjacent to active water channels, and strict Central Government structural load compliance.",
-    solution:
-      "Executed controlled dewatering, deep RCC abutments and piers, deck slab concreting, expansion joints, and approach road embankments with rigorous cube-strength and reinforcement testing.",
-    highlights: [
-      "Central Government canal infrastructure project executed to IRC bridge standards",
-      "2 complete Single Lane Road Bridges (SLRB) with RCC abutments, piers & deck slabs",
-      "Hydraulic wing walls, apron protection, and approach road stabilization",
-      "Zero-compromise structural concrete QA/QC and safety compliance",
-    ],
-    specs: [
-      { label: "Client", value: "KAVARI Engineering Projects Pvt. Ltd." },
-      { label: "Project Type", value: "Central Government Canal Bridge Project" },
-      { label: "Location", value: "North Koel Canal, Aurangabad, Bihar" },
-      { label: "Status", value: "Completed (Projects Done)" },
-      { label: "Execution Scope", value: "2 No. SLRB Bridges, Abutments, Decks & Approaches" },
-    ],
-    updatedAt: "2026-12-18",
-    relatedServiceSlugs: ["design-and-build", "construction-consultancy"],
     relatedInsightSlugs: ["turnkey-construction-guide-india"],
   },
   {

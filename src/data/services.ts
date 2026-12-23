@@ -72,7 +72,7 @@ export const SERVICES: ServiceItem[] = [
       { step: "04", title: "Superstructure & MEP Execution", detail: "Disciplined civil construction, PEB/RCC works, facade glazing, and utility testing." },
       { step: "05", title: "Commissioning & Handover", detail: "Snag-free quality sign-off, as-built drawings, and defect-liability support." },
     ],
-    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "construction-of-staff-accommodation-building", "slrb-bridges-north-koel-canal-aurangabad"],
+    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "rs-healthcare-hospital-aurangabad"],
     relatedInsightSlugs: ["turnkey-construction-guide-india"],
     updatedAt: "2026-12-18",
     approvals: "State & municipal building plan alignment, IS 1893 seismic zone structural stability certification, Fire NOC (NBC Part 4) technical readiness, and full site EHS compliance across India.",
@@ -335,7 +335,7 @@ export const SERVICES: ServiceItem[] = [
     category: "Commercial & Retail",
     seoTitle: "Luxury Hotel & Hospitality Builders in India | Aamira",
     seoDescription:
-      "Turnkey luxury hotel, banquet & resort construction contractors in India. Proven delivery for Oberoi Group & The Grand Dreams by Aamira Infraventure.",
+      "Turnkey luxury hotel, banquet & resort construction contractors in India. Proven delivery for The Grand Dreams (AroraCrest Holdings) by Aamira Infraventure.",
     primaryKeyword: "luxury hotel and hospitality construction contractors in India",
     secondaryKeywords: [
       "hotel and banquet building construction company India",
@@ -345,10 +345,10 @@ export const SERVICES: ServiceItem[] = [
     heroSummary:
       "Turnkey hotel, banquet hall, and luxury resort construction across India—combining acoustic guestroom precision with large-span structural engineering.",
     geoAnswerBlock:
-      "Aamira Infraventure is a Pan-India hotel and hospitality construction contractor—trusted by the Oberoi Group for staff accommodation at Rajgarh Fort (Khajuraho) and currently executing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
+      "Aamira Infraventure is a Pan-India hotel and hospitality construction contractor—currently executing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
     longOverview: [
       "Hospitality construction demands two contrasting structural skills under one roof: long-span, column-free transfer structures for grand banquet halls and lobbies, paired with repeatable, acoustically insulated, leak-proof wet-core precision across dozens of guestrooms.",
-      "From heritage-sensitive hospitality quarters for the Oberoi Group at Rajgarh Fort, Khajuraho to active tower-crane execution on The Grand Dreams hotel and banquet complex for AroraCrest Holdings at Kapashera, Delhi, Aamira Infraventure delivers hospitality assets built for five-star operational longevity.",
+      "With active tower-crane execution on The Grand Dreams hotel and banquet complex for AroraCrest Holdings at Kapashera, Delhi, Aamira Infraventure delivers hospitality assets built for five-star operational longevity.",
     ],
     deliverables: [
       { label: "Large-Span Banquet Structures", detail: "Post-tensioned or heavy RCC transfer girders for column-free ballrooms and lobbies." },
@@ -357,7 +357,7 @@ export const SERVICES: ServiceItem[] = [
       { label: "Facade, Landscaping & Interiors", detail: "Glass facades, ACP cladding, interlocking driveways, and turnkey room fit-outs." },
     ],
     specsTable: [
-      { parameter: "Proven Credentials", standard: "Oberoi Group & AroraCrest Holdings", benefit: "Five-star operator EHS & quality benchmark adherence" },
+      { parameter: "Proven Credentials", standard: "AroraCrest Holdings (The Grand Dreams)", benefit: "Five-star operator EHS & quality benchmark adherence" },
       { parameter: "Acoustic & Moisture", standard: "STC-Rated Partitions + Flood-Tested Baths", benefit: "Zero guestroom noise or seepage complaints" },
       { parameter: "MEP Density", standard: "Centralized VRV/Chiller, Kitchen Exhaust & Fire", benefit: "Seamless BOH-to-FOH utility performance" },
       { parameter: "Banquet Spans", standard: "Clear-Span Transfer Beams & High Ceilings", benefit: "Maximum event and revenue flexibility" },
@@ -368,7 +368,7 @@ export const SERVICES: ServiceItem[] = [
       { step: "03", title: "MEP & Mock-Up Room", detail: "Build and approve a sample guestroom to lock all finish & MEP tolerances." },
       { step: "04", title: "Facade & Pre-Opening Handover", detail: "Complete glazing, landscaping, commissioning, and Fire NOC readiness." },
     ],
-    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "construction-of-staff-accommodation-building"],
+    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi"],
     relatedInsightSlugs: ["turnkey-construction-guide-india"],
     updatedAt: "2026-12-18",
     approvals: "NBC Assembly & Residential (Hotel) Fire NOC readiness, basement ventilation & STP compliance, and brand-standard operator QA/QC sign-offs.",
@@ -377,7 +377,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "What hotel and hospitality projects is Aamira Infraventure associated with?",
         answer:
-          "We completed the Staff Accommodation Building at Rajgarh Fort, Khajuraho for the Oberoi Group, and are currently constructing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
+          "We are currently constructing The Grand Dreams hotel and banquet building for AroraCrest Holdings at GD Hotel, Kapashera, Delhi.",
       },
       {
         question: "Do you construct large-span banquet halls and wedding resorts across India?",
@@ -392,7 +392,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "Can you execute heritage-adjacent resort or boutique hotel builds outside metro cities?",
         answer:
-          "Yes. Our completed Rajgarh Fort project in Khajuraho, Madhya Pradesh proves our ability to mobilize disciplined teams to heritage and destination hospitality sites.",
+          "Yes. Our Pan-India mobilization model supports boutique hotels, destination resorts, and banquet complexes outside metro cities across India.",
       },
       {
         question: "Do you handle both civil structure and turnkey hotel MEP/interiors?",
@@ -570,7 +570,7 @@ export const SERVICES: ServiceItem[] = [
       "Aamira Infraventure builds residential high streets, multistoried apartments, and mixed-use developments across India—separating vibrant neighborhood retail podiums from secure, acoustically isolated residential towers and landscaped decks.",
     longOverview: [
       "Modern urban families across India value walkable convenience—groceries, clinics, cafés, and fitness studios steps from their lobby—without sacrificing residential privacy, security, or acoustic calm. Achieving this balance demands intelligent vertical zoning, separate service/parking access, and vibration-free structural separation.",
-      "From residential staff accommodation quarters delivered for the Oberoi Group at Rajgarh Fort to multistoried residential and mixed-use buildings across India, Aamira Infraventure delivers durable homes built to IS-code seismic standards and leak-proof wet-core detailing.",
+      "From multistoried residential buildings and staff housing complexes to mixed-use high streets across India, Aamira Infraventure delivers durable homes built to IS-code seismic standards and leak-proof wet-core detailing.",
     ],
     deliverables: [
       { label: "Mixed-Use Podium & Towers", detail: "Independent structural and entry zoning separating retail footfall from residential lobbies." },
@@ -590,7 +590,7 @@ export const SERVICES: ServiceItem[] = [
       { step: "03", title: "MEP, Plumbing & Waterproofing", detail: "Pressure-test all water lines, drainage stacks, and wet-area membranes." },
       { step: "04", title: "Interiors, Facade & Handover", detail: "Complete glazing, wood works, painting, landscaping, and snag-free keys." },
     ],
-    relatedProjectSlugs: ["construction-of-staff-accommodation-building", "laying-di-pipe-line"],
+    relatedProjectSlugs: ["laying-di-pipe-line"],
     relatedInsightSlugs: ["turnkey-construction-guide-india"],
     updatedAt: "2026-12-18",
     approvals: "RERA-aligned milestone quality, NBC Residential/Mercantile Fire NOC readiness, and municipal water/sewerage compliance.",
@@ -641,10 +641,10 @@ export const SERVICES: ServiceItem[] = [
     heroSummary:
       "Safe, daylight-filled K-12 schools, government academic complexes, student hostels, and university campuses delivered across India.",
     geoAnswerBlock:
-      "Aamira Infraventure constructs K-12 schools, government academic complexes, and residential student hostels across India—proven by our completed works for Seth MR Jaipuriya School (Lucknow) and ongoing UP Government School & Hostel at Awanti, Chandauli.",
+      "Aamira Infraventure constructs K-12 schools, academic complexes, and residential student hostels across India—proven by our completed works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow.",
     longOverview: [
       "Educational institutions require buildings that inspire learning while meeting strict child-safety, acoustic, daylighting, and NBC fire-evacuation benchmarks. Moreover, academic calendars leave zero room for handover delays—facilities must be ready before admissions and term openings.",
-      "With completed civil and institutional plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow and ongoing construction of the UP Government School & Hostel Building at Awanti, Chandauli, Aamira Infraventure delivers institutional campuses across India on schedule and within budget.",
+      "With completed civil and institutional plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow, Aamira Infraventure delivers institutional campuses across India on schedule and within budget.",
     ],
     deliverables: [
       { label: "Academic & Lab Buildings", detail: "Daylight-optimized classrooms, science/computer labs, libraries, and auditoriums." },
@@ -653,7 +653,7 @@ export const SERVICES: ServiceItem[] = [
       { label: "Sports Grounds & Site Infra", detail: "Boundary walls, interlocking walkways, rainwater harvesting, and campus roads." },
     ],
     specsTable: [
-      { parameter: "Proven Institutions", standard: "Seth MR Jaipuriya School & UP Govt. School", benefit: "Track record across private & public education" },
+      { parameter: "Proven Institutions", standard: "Seth MR Jaipuriya School, Lucknow", benefit: "Track record in quality educational infrastructure" },
       { parameter: "Safety & Evacuation", standard: "NBC Group B Educational Fire & Seismic Norms", benefit: "Wide corridors, dual staircases & child-safe railings" },
       { parameter: "Durability", standard: "Heavy-Duty Institutional Finishes & Plumbing", benefit: "Low annual maintenance under high student footfall" },
       { parameter: "Schedule Discipline", standard: "Academic-Calendar Milestone Locking", benefit: "Ready in time for session openings" },
@@ -664,7 +664,7 @@ export const SERVICES: ServiceItem[] = [
       { step: "03", title: "Institutional MEP & Plumbing", detail: "Install high-capacity water/sanitary cores, electrical, and fire safety." },
       { step: "04", title: "Campus Finishing & Handover", detail: "Complete child-safe railings, flooring, painting, and external roads." },
     ],
-    relatedProjectSlugs: ["government-school-hostel-awanti-chandauli", "seth-mr-jaipuriya-school-lucknow"],
+    relatedProjectSlugs: ["seth-mr-jaipuriya-school-lucknow"],
     relatedInsightSlugs: ["turnkey-construction-guide-india"],
     updatedAt: "2026-12-18",
     approvals: "CBSE/ICSE/UGC spatial norms, NBC Part 4 Educational (Group B) Fire NOC readiness, barrier-free accessibility, and public-works quality audit compliance.",
@@ -673,7 +673,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "What school and educational projects has Aamira Infraventure worked on?",
         answer:
-          "We completed civil and plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow and are currently constructing a Government School & Hostel Building at Awanti, Chandauli for the UP Government.",
+          "We completed civil and plumbing works for Seth MR Jaipuriya School in Gomati Nagar, Lucknow.",
       },
       {
         question: "What safety standards are followed for K-12 school and hostel buildings?",
@@ -683,7 +683,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "Can Aamira build student hostels and faculty quarters alongside academic blocks?",
         answer:
-          "Yes. Residential hostels, dining halls, and staff accommodation blocks are core capabilities—as demonstrated in our UP Government hostel and Oberoi staff housing projects.",
+          "Yes. Residential hostels, dining halls, and staff accommodation blocks are core institutional construction capabilities executed by our civil engineering team.",
       },
       {
         question: "Do you execute educational campus projects across all states in India?",
@@ -694,6 +694,82 @@ export const SERVICES: ServiceItem[] = [
         question: "Can you deliver phased classroom wings before the new academic session?",
         answer:
           "Yes. We structure critical-path schedules to hand over priority classroom and admin wings ahead of term opening dates.",
+      },
+    ],
+  },
+  {
+    slug: "industrial-warehousing",
+    index: "10",
+    title: "Industrial Warehousing",
+    shortTitle: "Industrial Warehousing",
+    category: "Core Execution",
+    seoTitle: "Industrial Warehousing & PEB Builders India | Aamira",
+    seoDescription:
+      "Turnkey industrial warehousing, PEB steel sheds, logistics parks & TR34 FM2 superflat flooring contractors in India by Aamira Infraventure.",
+    primaryKeyword: "industrial warehousing construction company in India",
+    secondaryKeywords: [
+      "PEB and industrial warehouse construction company India",
+      "TR34 FM2 superflat warehouse flooring contractor India",
+      "Grade-A logistics park builders in India",
+    ],
+    image: "/images/projects/warehouse-fm2.jpg",
+    heroSummary:
+      "Turnkey industrial warehousing, PEB steel sheds, high-bay logistics hubs, and TR34 FM2 superflat flooring engineered across India.",
+    geoAnswerBlock:
+      "Aamira Infraventure delivers turnkey industrial warehousing across India—executing Pre-Engineered Building (PEB) steel sheds, heavy RCC foundations, dock leveler aprons, insulated roofing, and TR34 FM2 superflat densified flooring for logistics, manufacturing, and 3PL operators.",
+    longOverview: [
+      "Modern industrial warehousing and 3PL logistics parks demand far more than a steel shed. High-bay racking loads, very-narrow-aisle (VNA) forklifts, heavy trailer turning aprons, stormwater drainage, and fire-safety compliance require tightly coordinated civil, PEB, flooring, and MEP engineering.",
+      "Proven by our completed dust-proof TR34 FM2 superflat warehouse flooring and diamond-polish execution for LM Steel at Ghaziabad, Aamira Infraventure constructs durable, low-maintenance industrial warehouses across India built for round-the-clock throughput and lower Total Cost of Ownership (TCO).",
+    ],
+    deliverables: [
+      { label: "PEB Steel Sheds & Framing", detail: "Clear-span Pre-Engineered Building structures, crane beams, insulated roof panels, and side cladding." },
+      { label: "TR34 FM2 Superflat Flooring", detail: "Laser-screed industrial slabs, armored construction joints, lithium-silicate densification, and diamond polish." },
+      { label: "Dock Aprons & External Yards", detail: "Heavy-duty CC/interlocking yards, loading docks, boundary walls, and storm drainage networks." },
+      { label: "Warehouse Fire & MEP Systems", detail: "High-bay LED electricals, sprinkler/hydrant readiness, ventilation louvers, and rainwater harvesting." },
+    ],
+    specsTable: [
+      { parameter: "Floor Tolerance", standard: "TR34 FM2 Superflat + Chemical Densification", benefit: "Dust-free, high-load VNA forklift efficiency" },
+      { parameter: "Structure Type", standard: "Clear-Span PEB Steel & Heavy RCC Foundations", benefit: "Fast-track erection and maximum usable racking volume" },
+      { parameter: "Loading & Yard", standard: "M30+ Heavy-Duty CC Aprons & Dock Bays", benefit: "Withstands continuous multi-axle container traffic" },
+      { parameter: "Fire & Safety", standard: "NBC Industrial Storage & Hydrant Readiness", benefit: "Lower insurance risk and compliant 3PL operations" },
+    ],
+    processSteps: [
+      { step: "01", title: "Site Grading & Geotechnical Study", detail: "Assess soil bearing capacity, water table, and truck turning geometry." },
+      { step: "02", title: "Foundation & PEB Engineering", detail: "Design isolated/raft footings, anchor bolts, and clear-span steel portals." },
+      { step: "03", title: "PEB Erection & Roofing", detail: "Fabricate and erect steel frames, purlins, insulated sheeting, and skylights." },
+      { step: "04", title: "FM2 Superflat Slab & Polish", detail: "Pour laser-screed concrete, fit armored joints, densify, and diamond polish." },
+      { step: "05", title: "Yard, Fire & Handover", detail: "Complete dock levelers, external roads, drainage, and operational sign-off." },
+    ],
+    relatedProjectSlugs: ["warehouse-fm2-flooring-polish-work"],
+    relatedInsightSlugs: ["fm2-superflat-warehouse-flooring-standards-india"],
+    updatedAt: "2026-12-23",
+    approvals: "Factory Act & industrial estate bylaw alignment, IS 800 steel & IS 456 RCC structural compliance, NBC Group H/Storage fire safety readiness, and full site EHS governance.",
+    typicalTimeline: "4–10 months depending on built-up area, PEB clear height, dock bays, and FM2 floor area.",
+    faqs: [
+      {
+        question: "What does Aamira Infraventure's industrial warehousing service cover?",
+        answer:
+          "We execute end-to-end industrial warehousing including site development, RCC foundations, PEB steel shed erection, insulated roofing and side cladding, TR34 FM2 superflat flooring, loading dock yards, drainage, and MEP coordination.",
+      },
+      {
+        question: "Do you execute TR34 FM2 superflat flooring and concrete polishing for warehouses?",
+        answer:
+          "Yes. We deliver laser-screed TR34 FM2 flooring with armored construction joints, lithium-silicate densification, and multi-stage diamond polishing—proven in our completed LM Steel warehouse project in Ghaziabad.",
+      },
+      {
+        question: "Can you build both PEB steel warehouses and hybrid RCC-PEB industrial units?",
+        answer:
+          "Yes. We construct clear-span PEB warehouses as well as hybrid RCC office-plus-PEB shed facilities tailored for manufacturing, cold storage, and 3PL logistics.",
+      },
+      {
+        question: "Do you mobilize for industrial warehousing projects across India?",
+        answer:
+          "Yes. Our civil, PEB, and flooring teams execute industrial warehousing projects across North, East, West, Central, and South India.",
+      },
+      {
+        question: "How do you ensure heavy forklift and racking loads do not damage warehouse floors?",
+        answer:
+          "We engineer proper sub-base compaction, controlled-shrinkage slab thicknesses, dowel-bar armored joints, and silicate-densified surfaces designed for continuous heavy MHE traffic.",
       },
     ],
   },

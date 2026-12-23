@@ -49,7 +49,7 @@ export default function PanIndiaPage() {
             </h1>
             <BlueprintRule />
             <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
-              Aamira Infraventure Private Limited mobilizes engineering teams, machinery, and a 50+ member workforce across India—delivering hospitals, luxury hotels, schools, SLRB bridges, DI water pipelines, and TR34 FM2 industrial warehouses under turnkey EPC accountability.
+              Aamira Infraventure Private Limited mobilizes engineering teams, machinery, and a 50+ member workforce across India—delivering hospitals, luxury hotels, schools, DI water pipelines, and TR34 FM2 industrial warehouses under turnkey EPC accountability.
             </p>
           </div>
         </div>

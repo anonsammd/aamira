@@ -17,6 +17,7 @@ import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { cn } from "@/lib/utils";
 
+const NAV_SERVICES = SERVICES.filter((s) => s.slug !== "industrial-warehousing");
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
@@ -224,7 +225,7 @@ export function Navbar() {
                   </Link>
                 </div>
                 <div className="grid grid-cols-3 gap-2">
-                  {SERVICES.map((svc) => (
+                  {NAV_SERVICES.map((svc) => (
                     <Link
                       key={svc.slug}
                       href={`/our-services/${svc.slug}`}
@@ -339,7 +340,7 @@ export function Navbar() {
                 Construction Verticals
               </p>
               <div className="grid grid-cols-1 gap-1">
-                {SERVICES.map((s) => (
+                {NAV_SERVICES.map((s) => (
                   <Link
                     key={s.slug}
                     href={`/our-services/${s.slug}`}

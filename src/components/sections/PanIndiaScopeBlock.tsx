@@ -37,7 +37,7 @@ const DEFAULT_GROUPS: ScopeGroup[] = [
       "Industrial warehouse FM2 flooring and polish contractor India",
       "Ductile iron DI water pipeline laying contractor India",
       "Factory unit and heavy industrial shed builders India",
-      "SLRB canal bridges, culverts & CC/bituminous roads",
+      "Culverts, RCC drainage & CC/bituminous roads",
       "Rainwater harvesting & STP sewerage infrastructure",
     ],
   },

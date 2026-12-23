@@ -22,9 +22,9 @@ const CORRIDORS: CorridorProfile[] = [
     label: "North India Belt",
     title: "New Delhi, Haryana, Uttar Pradesh, Rajasthan & Punjab",
     zones:
-      "New Delhi (Kapashera, Lajpat Nagar), Faridabad, Ghaziabad, Lucknow, Chandauli, Jaipur & Chandigarh",
+      "New Delhi (Kapashera, Lajpat Nagar), Faridabad, Ghaziabad, Lucknow, Jaipur & Chandigarh",
     summary:
-      "Active execution across North India's commercial, hospitality, educational, and logistics hubs—including The Grand Dreams hotel & banquet in Delhi, LM Steel FM2 warehouse flooring in Ghaziabad, DI water pipelines in Faridabad, and UP Govt. School & Hostel in Chandauli.",
+      "Active execution across North India's commercial, hospitality, educational, and logistics hubs—including The Grand Dreams hotel & banquet in Delhi, LM Steel FM2 warehouse flooring in Ghaziabad, DI water pipelines in Faridabad, and Seth MR Jaipuriya School in Lucknow.",
     approvals: "State & Municipal Bylaws • NBC Part 4 Fire NOC • IS 1893 Seismic Zone Compliance",
     highlights: [
       "Luxury hotels, banquet halls & high-security banking infrastructure",
@@ -44,11 +44,11 @@ const CORRIDORS: CorridorProfile[] = [
     zones:
       "Aurangabad, Gopalganj, Sasaram (Dehri-on-Son), Patna, Ranchi, Bhubaneswar & Kolkata",
     summary:
-      "Strong regional mobilization across East India's healthcare and public infrastructure corridors—delivering UG+6 and G+3 multi-specialty hospitals for RS Healthcare and Shalyam Hospital alongside Central Government SLRB canal bridges.",
-    approvals: "NABH Healthcare Norms • IRC Bridge Standards • State PWD & Municipal Audits",
+      "Strong regional mobilization across East India's healthcare and commercial corridors—delivering UG+6 and G+3 multi-specialty hospitals for RS Healthcare and Shalyam Hospital alongside turnkey civil EPC works.",
+    approvals: "NABH Healthcare Norms • IS-Code Structural Standards • State PWD & Municipal Audits",
     highlights: [
       "Multi-specialty UG+6 and G+3 hospitals with OT, ICU & diagnostic readiness",
-      "Central Government SLRB bridges & heavy civil hydraulic structures",
+      "Commercial, institutional & utility infrastructure execution",
       "Turnkey Design & Build EPC execution across civil, PEB & MEP works",
     ],
     recommendedServices: [
@@ -62,9 +62,9 @@ const CORRIDORS: CorridorProfile[] = [
     label: "Central & West India",
     title: "Madhya Pradesh, Maharashtra & Gujarat",
     zones:
-      "Khajuraho (Rajgarh Fort), Indore, Bhopal, Mumbai, Pune, Ahmedabad & Surat",
+      "Indore, Bhopal, Mumbai, Pune, Ahmedabad & Surat",
     summary:
-      "Heritage-sensitive hospitality construction and industrial PEB execution across Central and West India—backed by our completed Staff Accommodation Building at Rajgarh Fort for the Oberoi Group.",
+      "Commercial, hospitality, and industrial PEB execution across Central and West India—supporting logistics warehouses, retail hubs, and turnkey building contracts.",
     approvals: "Heritage-Sensitive EHS • IGBC / Green Building Norms • Industrial Factory Acts",
     highlights: [
       "Five-star hospitality resorts, heritage-adjacent quarters & boutique hotels",

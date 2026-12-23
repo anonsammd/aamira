@@ -14,7 +14,7 @@ import { JsonLd } from "@/components/sections/JsonLd";
 export const metadata = buildMetadata({
   title: "Projects Done | Completed Works India | Aamira Infra",
   description:
-    "Projects Done by Aamira Infraventure across India: RS Healthcare, Shalyam Hospital, Oberoi Rajgarh Fort, SLRB Bridges, FM2 Flooring & DI Pipelines.",
+    "Projects Done by Aamira Infraventure across India: RS Healthcare, Shalyam Hospital, FM2 Warehouse Flooring, DI Pipelines, School & Bank Vault.",
   path: "/projects/done",
   keywords: [
     "completed civil construction projects India",
@@ -49,7 +49,7 @@ export default function ProjectsDonePage() {
             </h1>
             <BlueprintRule />
             <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
-              Delivered on schedule across Bihar, Uttar Pradesh, Madhya Pradesh, Haryana, and New Delhi—our completed portfolio spans UG+6 and G+3 multi-specialty hospitals, Oberoi Group hospitality staff quarters, Central Government SLRB canal bridges, TR34 FM2 warehouse flooring, DI water pipelines, school infrastructure, and HSBC Bank vault construction.
+              Delivered on schedule across Bihar, Uttar Pradesh, Haryana, and New Delhi—our completed portfolio spans UG+6 and G+3 multi-specialty hospitals, TR34 FM2 warehouse flooring, DI water pipelines, school infrastructure, and HSBC Bank vault construction.
             </p>
             <div className="flex flex-wrap gap-2.5 pt-1 sm:gap-3 sm:pt-2">
               <span className="inline-flex h-9 items-center gap-1.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 px-4 text-xs font-semibold text-emerald-200 sm:h-auto sm:gap-2 sm:px-5 sm:py-2.5 sm:text-sm">
@@ -74,7 +74,7 @@ export default function ProjectsDonePage() {
               Verified Track Record Across Healthcare, Hospitality &amp; Public Infra
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              From RS Healthcare&apos;s UG+6 multi-specialty hospital in Aurangabad and Shalyam Hospital in Gopalganj to Central Government SLRB bridges at North Koel Canal, Oberoi Group&apos;s Rajgarh Fort staff housing, LM Steel&apos;s FM2 warehouse floor in Ghaziabad, and JJM DI pipelines in Faridabad, every completed project reflects Aamira Infraventure&apos;s commitment to quality and timely completion.
+              From RS Healthcare&apos;s UG+6 multi-specialty hospital in Aurangabad and Shalyam Hospital in Gopalganj to LM Steel&apos;s FM2 warehouse floor in Ghaziabad, JJM DI pipelines in Faridabad, Seth MR Jaipuriya School in Lucknow, and HSBC Bank Vault Room in New Delhi, every completed project reflects Aamira Infraventure&apos;s commitment to quality and timely completion.
             </p>
           </GsapReveal>
         </div>

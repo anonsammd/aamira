@@ -144,17 +144,17 @@ export const COMPANY = {
   panIndiaCorridors: [
     {
       name: "North India Infrastructure & Industrial Belt",
-      zones: "New Delhi, Haryana, Uttar Pradesh (Ghaziabad, Lucknow, Chandauli), Rajasthan, Punjab & Uttarakhand",
+      zones: "New Delhi, Haryana, Uttar Pradesh (Ghaziabad, Lucknow), Rajasthan, Punjab & Uttarakhand",
       focus: "Luxury Hotels & Banquets, Government Schools & Hostels, Warehouses with FM2 Flooring, DI Pipelines & Vault Rooms",
     },
     {
       name: "East India Healthcare & Public Infra Corridor",
       zones: "Bihar (Aurangabad, Gopalganj, Sasaram / Dehri-on-Son), Jharkhand, Odisha & West Bengal",
-      focus: "Multi-Specialty Hospitals (UG+6, G+3), SLRB Bridges, Canal Infrastructure & Institutional Buildings",
+      focus: "Multi-Specialty Hospitals (UG+6, G+3), Commercial & Institutional Buildings",
     },
     {
       name: "Central & West India Hospitality & Industrial Hubs",
-      zones: "Madhya Pradesh (Khajuraho / Rajgarh Fort), Maharashtra (Mumbai, Pune), Gujarat (Ahmedabad, Surat)",
+      zones: "Madhya Pradesh (Indore, Bhopal), Maharashtra (Mumbai, Pune), Gujarat (Ahmedabad, Surat)",
       focus: "Heritage Hospitality Staff Quarters, Manufacturing Plants, PEB Sheds & Commercial High-Streets",
     },
     {

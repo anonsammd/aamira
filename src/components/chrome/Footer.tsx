@@ -56,7 +56,7 @@ export function Footer() {
               Construction Verticals
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {SERVICES.map((svc) => (
+              {SERVICES.filter((svc) => svc.slug !== "industrial-warehousing").map((svc) => (
                 <li key={svc.slug}>
                   <Link
                     href={`/our-services/${svc.slug}`}

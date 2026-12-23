@@ -219,7 +219,7 @@ export default function AboutUsPage() {
               Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure Private Limited operates as a Pan-India turnkey construction company—delivering end-to-end civil, electrical, PEB, and mechanical works with a dedicated {COMPANY.teamStrength}.
             </p>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              From multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality projects (The Grand Dreams for AroraCrest Holdings, Oberoi Group Rajgarh Fort), and Central Government SLRB canal bridges to TR34 FM2 warehouse flooring, DI water supply pipelines, and K-12 school campuses, our focus stays fixed on minimizing Total Cost of Ownership (TCO), zero-compromise EHS safety, and timely handover.
+              From multi-specialty hospitals (RS Healthcare, Shalyam Hospital) and luxury hospitality projects (The Grand Dreams for AroraCrest Holdings) to TR34 FM2 warehouse flooring, DI water supply pipelines, and K-12 school campuses, our focus stays fixed on minimizing Total Cost of Ownership (TCO), zero-compromise EHS safety, and timely handover.
             </p>
           </GsapReveal>
         </div>

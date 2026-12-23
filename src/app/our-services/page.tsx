@@ -56,7 +56,7 @@ export default function OurServicesPage() {
         </div>
       </section>
 
-      {/* 9 Sub-Service Cards */}
+      {/* 10 Sub-Service Cards */}
       <section className="bg-[#f8f7f3] py-10 text-[#0f172a] sm:py-16 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <GsapReveal stagger={0.07} className="grid gap-4 sm:gap-8 md:grid-cols-2 lg:grid-cols-3">

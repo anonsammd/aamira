@@ -50,7 +50,7 @@ export default function ProjectsPage() {
             </h1>
             <BlueprintRule />
             <p className="text-sm leading-relaxed text-slate-300 sm:text-lg">
-              Every project reflects disciplined Pan-India civil engineering—spanning multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality (The Grand Dreams for AroraCrest Holdings, Oberoi Group Rajgarh Fort), SLRB bridges, Ductile Iron water pipelines, FM2 superflat warehouse flooring, and government schools.
+              Every project reflects disciplined Pan-India civil engineering—spanning multi-specialty hospitals (RS Healthcare, Shalyam Hospital), luxury hospitality (The Grand Dreams for AroraCrest Holdings), Ductile Iron water pipelines, FM2 superflat warehouse flooring, and school infrastructure.
             </p>
             <div className="grid grid-cols-2 gap-2.5 pt-1 sm:flex sm:flex-wrap sm:gap-3 sm:pt-2">
               <Link
