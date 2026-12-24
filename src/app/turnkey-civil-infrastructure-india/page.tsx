@@ -1,76 +1,77 @@
-import { CheckCircle2, Layers, ShieldCheck } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Layers, ShieldCheck } from "lucide-react";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
-const TARGET_KEYWORDS: string[] = [
-  "turnkey construction company in India",
-  "civil construction and infrastructure contractors in India",
-  "design and build EPC contractors in India",
-  "PEB and industrial warehouse construction company India",
-  "hospital and healthcare construction company in India",
-  "luxury hotel and hospitality construction contractors in India",
-  "shopping mall and retail destination builders in India",
-  "commercial high street retail development company in India",
-  "residential high street and mixed-use builders in India",
-  "school and university campus construction contractors in India",
-  "construction project management consultancy in India",
-  "commercial building renovation and structural expansion India",
-  "industrial warehouse FM2 flooring and polish contractor India",
-  "ductile iron DI water pipeline laying contractor India",
-  "joint venture land development partners in India",
-  "best real estate and civil infrastructure developer in India",
-  "pre-engineered building PEB manufacturers and builders India",
-  "Grade A warehousing construction contractors India",
-  "e-commerce fulfillment center construction company India",
-  "large-span steel structure warehouse builders India",
-  "logistics park infrastructure development company India",
-  "turnkey industrial plant construction company in India",
-  "heavy industrial shed fabrication and construction contractors",
-  "manufacturing unit and factory civil construction company India",
-  "industrial EPC contractors for processing plants India",
-  "NABH compliant hospital architecture and construction contractors",
-  "multi-specialty hospital building construction India",
-  "healthcare infrastructure and clinic construction services India",
-  "medical gas pipeline and hospital MEP construction company",
-  "hospitality sector general contractors and builders India",
-  "banquet hall and resort civil construction contractors India",
-  "commercial hotel interior fit-out and civil construction services",
-  "Grade-A commercial office space construction company India",
-  "IT park and corporate campus construction contractors India",
-  "high-rise commercial building construction company India",
-  "turnkey corporate interior fit-out contractors India",
-  "end-to-end turnkey construction companies in India",
-  "fast-track commercial and industrial construction contractors",
-  "PMC consultants for infrastructure projects India",
-  "TR34 FM2 superflat concrete flooring contractor India",
-  "laser screed industrial warehouse flooring India",
-  "lithium silicate concrete densification and polishing India",
-  "canal and culvert civil engineering contractor India",
-  "canal bridge and culvert civil engineering contractor India",
-  "CC and interlocking road construction contractors India",
-  "bituminous road and industrial apron contractor India",
-  "rainwater harvesting and RCC drainage contractors India",
-  "sewerage line and STP civil construction company India",
-  "water supply DI CI pipeline laying contractors India",
-  "Jal Jeevan Mission JJM pipeline contractor India",
-  "structural glazing and glass facade contractors India",
-  "ACP cladding and aluminium window facade builders India",
-  "false ceiling and turnkey wood work contractors India",
-  "high-security bank vault room construction India",
-  "government school and hostel building contractors India",
-  "institutional civil and plumbing contractors India",
-  "seismic resistant RCC superstructure contractors India",
-  "value engineering and BOQ cost optimization India",
-  "EHS compliant civil electrical mechanical contractors India",
-  "turnkey civil EPC contractor India",
-  "Pan-India civil and PEB infrastructure company",
-  "multi-state construction mobilization contractors India",
-  "warehouse builders in Uttar Pradesh and Haryana",
-  "hospital construction contractors in Bihar and North India",
-  "hospitality builders in New Delhi and Madhya Pradesh",
+const DELIVERY_COMPARISON = [
+  {
+    factor: "Single-Point Accountability",
+    turnkey: "One EPC contract covering structural, civil, PEB, MEP & handover",
+    itemRate: "Split across architect, structural vendor, civil & MEP contractors",
+  },
+  {
+    factor: "Budget Predictability",
+    turnkey: "Locked itemized BOQ with upfront value engineering before pouring",
+    itemRate: "Frequent mid-project variation claims from drawing clashes",
+  },
+  {
+    factor: "Schedule Speed",
+    turnkey: "Design detailing overlaps with excavation & mobilization",
+    itemRate: "Sequential delays between consultant revisions & site teams",
+  },
+  {
+    factor: "Quality & Compliance",
+    turnkey: "Unified cube testing, Fe-550D certs, IS/NBC & EHS governance",
+    itemRate: "Inconsistent site supervision across separate labor vendors",
+  },
+];
+
+const SECTOR_STANDARDS = [
+  {
+    sector: "Multi-Specialty Hospitals",
+    code: "NABH Spatial, NBC Group C & AERB Prep",
+    typicalTimeline: "12–20 Months",
+    proofHref: "/locations/bihar",
+    proofLabel: "hospital construction company in Bihar",
+  },
+  {
+    sector: "Hotels & Banquet Complexes",
+    code: "NBC Assembly Fire, STC Acoustics & Transfer Beams",
+    typicalTimeline: "12–22 Months",
+    proofHref: "/locations/delhi",
+    proofLabel: "turnkey construction company in Delhi",
+  },
+  {
+    sector: "PEB Warehouses & FM2 Slabs",
+    code: "IS 800 Steel, TR34 FM2 Flatness & Armored Joints",
+    typicalTimeline: "4–10 Months",
+    proofHref: "/locations/ghaziabad",
+    proofLabel: "FM2 warehouse flooring in Ghaziabad",
+  },
+  {
+    sector: "DI Water Pipelines & Roads",
+    code: "JJM / PHED Hydro-Test, Thrust Blocks & IRC Norms",
+    typicalTimeline: "3–12 Months",
+    proofHref: "/locations/faridabad",
+    proofLabel: "DI water pipeline contractors in Faridabad",
+  },
+  {
+    sector: "Commercial High Streets & Banks",
+    code: "NBC Mercantile/Business, DGU Facades & M40+ Vaults",
+    typicalTimeline: "9–16 Months",
+    proofHref: "/locations/gurugram",
+    proofLabel: "turnkey construction company in Gurugram",
+  },
+  {
+    sector: "Schools, Hostels & Campuses",
+    code: "NBC Group B Fire, Seismic RCC & Academic Deadlines",
+    typicalTimeline: "10–18 Months",
+    proofHref: "/locations/lucknow",
+    proofLabel: "school and turnkey construction company in Lucknow",
+  },
 ];
 
 const STANDALONE_FAQS = [
@@ -106,7 +107,14 @@ export const metadata = buildMetadata({
   description:
     "Pan-India turnkey construction company, design & build EPC, PEB warehouses, FM2 flooring, NABH hospitals, hotels, bridges & DI pipeline contractors.",
   path: "/turnkey-civil-infrastructure-india",
-  keywords: TARGET_KEYWORDS.slice(0, 30),
+  keywords: [
+    "turnkey construction company in India",
+    "design and build EPC contractors in India",
+    "PEB and industrial warehouse construction company India",
+    "hospital and healthcare construction company in India",
+    "luxury hotel and hospitality construction contractors in India",
+    "TR34 FM2 superflat concrete flooring contractor India",
+  ],
 });
 
 export default function TurnkeyCivilInfrastructureIndiaPage() {
@@ -221,27 +229,76 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
             </div>
           </GsapReveal>
 
-          {/* Complete Pan-India Keyword & Technical Capability Directory */}
-          <div className="rounded-3xl border border-[#e2dfd7] bg-white p-8 sm:p-10 space-y-6 shadow-sm">
+          {/* Structured Delivery Comparison Table (AEO / GEO Extractable) */}
+          <div className="rounded-3xl border border-[#e2dfd7] bg-white p-6 sm:p-10 space-y-6 shadow-sm">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#9a6e04]">
-              <ShieldCheck className="h-4 w-4" /> Comprehensive Pan-India Scope Index
+              <ShieldCheck className="h-4 w-4" /> Procurement Model Comparison
             </div>
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
-              Specialized Construction, Civil &amp; MEP Services Executed Nationwide
+              Turnkey Design &amp; Build EPC vs. Fragmented Contracting in India
             </h2>
             <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-              With a 50+ member permanent engineering and skilled labor workforce, EHS-compliant civil, electrical, and mechanical protocols, and end-to-end turnkey EPC governance, Aamira Infraventure executes the following specialized construction and infrastructure scopes across North, East, West, Central, and South India:
+              Whether you are commissioning a commercial plaza in Gurugram, a hospitality venue in New Delhi, or a manufacturing unit in Gujarat or Rajasthan, choosing the right delivery model determines final capex, handover speed, and structural accountability.
             </p>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {TARGET_KEYWORDS.map((kw) => (
-                <div
-                  key={kw}
-                  className="flex items-start gap-2 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] px-4 py-3 text-xs font-medium text-[#0b2249]"
-                >
-                  <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#9a6e04]" />
-                  <span className="capitalize">{kw}</span>
-                </div>
-              ))}
+            <div className="overflow-x-auto rounded-2xl border border-[#e2dfd7]">
+              <table className="w-full min-w-[580px] text-left text-xs sm:text-sm">
+                <thead className="bg-[#0b2249] text-white">
+                  <tr>
+                    <th className="px-5 py-4 font-display">Evaluation Factor</th>
+                    <th className="px-5 py-4 font-display">Single-Window Turnkey EPC</th>
+                    <th className="px-5 py-4 font-display">Fragmented Item-Rate Model</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#e2dfd7]">
+                  {DELIVERY_COMPARISON.map((row, idx) => (
+                    <tr key={row.factor} className={idx % 2 === 0 ? "bg-white" : "bg-[#f8f7f3]"}>
+                      <td className="px-5 py-4 font-semibold text-[#0b2249]">{row.factor}</td>
+                      <td className="px-5 py-4 text-slate-700">{row.turnkey}</td>
+                      <td className="px-5 py-4 text-slate-600">{row.itemRate}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          {/* Sector Compliance & Regional Proof Table */}
+          <div className="rounded-3xl border border-[#e2dfd7] bg-white p-6 sm:p-10 space-y-6 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#9a6e04]">
+              <Layers className="h-4 w-4" /> Technical Standards &amp; Regional Proof
+            </div>
+            <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-3xl">
+              Asset-Type Codes, Typical Timelines &amp; Delivered Regional Hubs
+            </h2>
+            <div className="overflow-x-auto rounded-2xl border border-[#e2dfd7]">
+              <table className="w-full min-w-[640px] text-left text-xs sm:text-sm">
+                <thead className="bg-[#0b2249] text-white">
+                  <tr>
+                    <th className="px-5 py-4 font-display">Asset Sector</th>
+                    <th className="px-5 py-4 font-display">Applicable Standards</th>
+                    <th className="px-5 py-4 font-display">Indicative Timeline</th>
+                    <th className="px-5 py-4 font-display">Regional Proof Hub</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#e2dfd7]">
+                  {SECTOR_STANDARDS.map((row, idx) => (
+                    <tr key={row.sector} className={idx % 2 === 0 ? "bg-white" : "bg-[#f8f7f3]"}>
+                      <td className="px-5 py-4 font-semibold text-[#0b2249]">{row.sector}</td>
+                      <td className="px-5 py-4 text-slate-700">{row.code}</td>
+                      <td className="px-5 py-4 text-slate-600">{row.typicalTimeline}</td>
+                      <td className="px-5 py-4">
+                        <Link
+                          href={row.proofHref}
+                          className="inline-flex items-center gap-1 font-semibold capitalize text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]"
+                        >
+                          {row.proofLabel}
+                          <ArrowRight className="h-3.5 w-3.5 shrink-0 text-[#9a6e04]" />
+                        </Link>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </div>

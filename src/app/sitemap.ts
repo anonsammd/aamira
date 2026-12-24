@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/data/company";
 import { SERVICES } from "@/data/services";
+import { LOCATIONS } from "@/data/locations";
 import { getAllProjects, getAllInsights } from "@/lib/content";
 
 const CORE_UPDATED_AT = new Date("2026-12-15");
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/projects/done`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/projects/running`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/pan-india`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/locations`, lastModified: new Date("2026-12-24"), changeFrequency: "weekly", priority: 0.95 },
     { url: `${SITE_URL}/turnkey-civil-infrastructure-india`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/about-us`, lastModified: CORPORATE_UPDATED_AT, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/leadership`, lastModified: CORPORATE_UPDATED_AT, changeFrequency: "monthly", priority: 0.8 },
@@ -49,5 +51,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...corePages, ...servicePages, ...projectPages, ...insightPages];
+  const locationPages: MetadataRoute.Sitemap = LOCATIONS.map((loc) => ({
+    url: `${SITE_URL}/locations/${loc.slug}`,
+    lastModified: new Date(loc.updatedAt),
+    changeFrequency: "monthly",
+    priority: loc.group === "ncr-core" ? 0.92 : 0.85,
+  }));
+
+  return [...corePages, ...servicePages, ...locationPages, ...projectPages, ...insightPages];
 }

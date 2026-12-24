@@ -17,13 +17,13 @@ import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { cn } from "@/lib/utils";
 
-const NAV_SERVICES = SERVICES.filter((s) => s.slug !== "industrial-warehousing");
+const NAV_SERVICES = SERVICES;
 const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about-us" },
   { label: "Projects Done", href: "/projects/done" },
   { label: "Projects Running", href: "/projects/running" },
-  { label: "Pan-India", href: "/pan-india" },
+  { label: "Locations", href: "/locations" },
   { label: "Partnership", href: "/partnership" },
   { label: "Leadership", href: "/leadership" },
 ];

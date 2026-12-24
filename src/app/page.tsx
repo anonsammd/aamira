@@ -98,7 +98,7 @@ const PROCESS_STEPS = [
 
 export default function HomePage() {
   const projects = getAllProjects();
-  const visibleHomeServices = SERVICES.filter((s) => s.slug !== "industrial-warehousing");
+  const visibleHomeServices = SERVICES;
   const featuredServices = FEATURED_SLUGS.map((slug) =>
     visibleHomeServices.find((s) => s.slug === slug)
   ).filter((s): s is (typeof SERVICES)[number] => Boolean(s));
@@ -410,11 +410,49 @@ export default function HomePage() {
                 </Link>{" "}
                 for pre-excavation checklists.
               </p>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <Link
+                  href="/locations/gurugram"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  Turnkey Builders Gurugram
+                </Link>
+                <Link
+                  href="/locations/delhi"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  Construction Delhi
+                </Link>
+                <Link
+                  href="/locations/delhi-ncr"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  EPC Delhi NCR
+                </Link>
+                <Link
+                  href="/locations/haryana"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  Haryana
+                </Link>
+                <Link
+                  href="/locations/gujarat"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  Gujarat
+                </Link>
+                <Link
+                  href="/locations/rajasthan"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-[#0b2249]/20 bg-white px-4 py-2 text-xs font-semibold text-[#0b2249] hover:border-[#d4af37] hover:text-[#9a6e04]"
+                >
+                  Rajasthan
+                </Link>
+              </div>
               <Link
-                href="/pan-india"
+                href="/locations"
                 className="inline-flex items-center gap-2 rounded-full bg-[#0b2249] px-6 py-3 text-xs font-bold tracking-wide text-white hover:bg-[#163870]"
               >
-                Explore Pan-India Coverage{" "}
+                Explore All Service Locations{" "}
                 <ArrowRight className="h-4 w-4 text-[#d4af37]" />
               </Link>
             </div>

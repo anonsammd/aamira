@@ -45,7 +45,7 @@ export const INSIGHTS: InsightArticle[] = [
       },
     ],
     relatedServiceSlugs: ["design-and-build", "construction-consultancy", "commercial-high-streets"],
-    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "construction-of-staff-accommodation-building"],
+    relatedProjectSlugs: ["the-grand-dreams-hotel-kapashera-delhi", "hsbc-bank-vault-room-lajpat-nagar-delhi"],
   },
   {
     slug: "fm2-superflat-warehouse-flooring-standards-india",

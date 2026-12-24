@@ -68,7 +68,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/delhi-ncr",
-        destination: "/pan-india",
+        destination: "/locations/delhi-ncr",
         permanent: true,
       },
       {

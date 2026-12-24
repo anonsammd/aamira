@@ -56,7 +56,7 @@ export function Footer() {
               Construction Verticals
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
-              {SERVICES.filter((svc) => svc.slug !== "industrial-warehousing").map((svc) => (
+              {SERVICES.map((svc) => (
                 <li key={svc.slug}>
                   <Link
                     href={`/our-services/${svc.slug}`}
@@ -103,6 +103,11 @@ export function Footer() {
               <li>
                 <Link href="/pan-india" className="hover:text-[#e6c86b] transition-colors">
                   Pan-India Execution
+                </Link>
+              </li>
+              <li>
+                <Link href="/locations" className="hover:text-[#e6c86b] transition-colors">
+                  Service Locations
                 </Link>
               </li>
               <li>
@@ -166,6 +171,45 @@ export function Footer() {
                 <span>{COMPANY.hours}</span>
               </div>
             </div>
+          </div>
+        </div>
+
+        {/* Regional Service Hubs Strip */}
+        <div className="mt-8 border-t border-white/10 pt-6">
+          <div className="mb-3 text-xs font-semibold uppercase tracking-widest text-[#d4af37]">
+            Regional Construction Hubs
+          </div>
+          <div className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-300">
+            <Link href="/locations/gurugram" className="hover:text-[#e6c86b] transition-colors">
+              Turnkey Construction Gurugram
+            </Link>
+            <Link href="/locations/delhi" className="hover:text-[#e6c86b] transition-colors">
+              Construction Company Delhi
+            </Link>
+            <Link href="/locations/delhi-ncr" className="hover:text-[#e6c86b] transition-colors">
+              EPC Contractors Delhi NCR
+            </Link>
+            <Link href="/locations/haryana" className="hover:text-[#e6c86b] transition-colors">
+              Civil Contractors Haryana
+            </Link>
+            <Link href="/locations/gujarat" className="hover:text-[#e6c86b] transition-colors">
+              PEB Contractors Gujarat
+            </Link>
+            <Link href="/locations/rajasthan" className="hover:text-[#e6c86b] transition-colors">
+              Hotel Builders Rajasthan
+            </Link>
+            <Link href="/locations/faridabad" className="hover:text-[#e6c86b] transition-colors">
+              DI Pipeline Faridabad
+            </Link>
+            <Link href="/locations/ghaziabad" className="hover:text-[#e6c86b] transition-colors">
+              FM2 Flooring Ghaziabad
+            </Link>
+            <Link href="/locations/lucknow" className="hover:text-[#e6c86b] transition-colors">
+              School Builders Lucknow
+            </Link>
+            <Link href="/locations/bihar" className="hover:text-[#e6c86b] transition-colors">
+              Hospital Builders Bihar
+            </Link>
           </div>
         </div>
 

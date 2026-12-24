@@ -61,14 +61,26 @@ export function organizationJsonLd() {
     "@type": ["Organization", "GeneralContractor", "LocalBusiness"],
     "@id": `${SITE_URL}/#organization`,
     name: COMPANY.legalName,
-    alternateName: COMPANY.brandName,
+    alternateName: [COMPANY.brandName, COMPANY.shortName, "MR Infratech Projects"],
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-dark.png`,
     image: `${SITE_URL}/images/projects/grand-dreams-hero.jpg`,
     description: COMPANY.about.intro,
+    disambiguatingDescription:
+      "Aamira Infraventure Private Limited (CIN: U42909HR2026PTC140790), headquartered in Gurugram, Haryana, evolved from MR Infratech Projects (Est. 2018) and delivers turnkey civil construction, PEB warehouses, NABH-ready hospitals, hotels, and EPC infrastructure across Delhi NCR, Haryana, Gujarat, Rajasthan, and Pan-India.",
     telephone: COMPANY.phoneDisplay,
     email: COMPANY.emailPrimary,
     foundingDate: COMPANY.incorporationDate,
+    knowsAbout: [
+      "Turnkey Construction & Design-Build EPC",
+      "NABH-Ready Hospital Construction",
+      "Luxury Hotel & Banquet Construction",
+      "PEB Steel Structures & Industrial Warehousing",
+      "TR34 FM2 Superflat Concrete Flooring",
+      "Ductile Iron (DI) Water Supply Pipelines",
+      "Seismic Zone-IV RCC Engineering",
+      "Construction Project Management Consultancy (PMC)",
+    ],
     founder: {
       "@type": "Person",
       "@id": `${SITE_URL}/leadership#manish-rai`,
@@ -90,16 +102,24 @@ export function organizationJsonLd() {
     },
     areaServed: [
       { "@type": "Country", name: "India" },
+      { "@type": "City", name: "Gurugram" },
+      { "@type": "City", name: "Gurgaon" },
       { "@type": "City", name: "New Delhi" },
-      { "@type": "City", name: "Mumbai" },
-      { "@type": "City", name: "Bengaluru" },
-      { "@type": "City", name: "Hyderabad" },
-      { "@type": "City", name: "Pune" },
-      { "@type": "City", name: "Chennai" },
+      { "@type": "AdministrativeArea", name: "Delhi NCR" },
+      { "@type": "City", name: "Faridabad" },
+      { "@type": "City", name: "Ghaziabad" },
+      { "@type": "City", name: "Noida" },
       { "@type": "City", name: "Lucknow" },
-      { "@type": "City", name: "Patna" },
       { "@type": "City", name: "Ahmedabad" },
+      { "@type": "City", name: "Surat" },
+      { "@type": "City", name: "Vadodara" },
+      { "@type": "City", name: "Jaipur" },
+      { "@type": "City", name: "Neemrana" },
+      { "@type": "City", name: "Bhiwadi" },
+      { "@type": "City", name: "Patna" },
       { "@type": "State", name: "Haryana" },
+      { "@type": "State", name: "Gujarat" },
+      { "@type": "State", name: "Rajasthan" },
       { "@type": "State", name: "Uttar Pradesh" },
       { "@type": "State", name: "Bihar" },
       { "@type": "State", name: "Madhya Pradesh" },
@@ -118,6 +138,47 @@ export function organizationJsonLd() {
       COMPANY.social.youtube,
       COMPANY.social.facebook,
     ],
+  };
+}
+
+export function locationBusinessJsonLd(loc: {
+  slug: string;
+  name: string;
+  regionLabel: string;
+  description: string;
+  areaServed: string[];
+  services: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "@id": `${SITE_URL}/locations/${loc.slug}#service-area`,
+    name: `${COMPANY.brandName} — ${loc.name}`,
+    url: `${SITE_URL}/locations/${loc.slug}`,
+    description: loc.description,
+    telephone: COMPANY.phoneDisplay,
+    email: COMPANY.emailPrimary,
+    parentOrganization: { "@id": `${SITE_URL}/#organization` },
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: COMPANY.corporateOffice.street,
+      addressLocality: COMPANY.corporateOffice.city,
+      addressRegion: COMPANY.corporateOffice.state,
+      postalCode: COMPANY.corporateOffice.postalCode,
+      addressCountry: "IN",
+    },
+    areaServed: loc.areaServed.map((name) => ({
+      "@type": name === "India" ? "Country" : "Place",
+      name,
+    })),
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: `Construction & EPC Services in ${loc.regionLabel}`,
+      itemListElement: loc.services.map((s) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: s },
+      })),
+    },
   };
 }
 
@@ -177,7 +238,23 @@ export function serviceJsonLd(svc: {
     url: `${SITE_URL}${svc.path}`,
     image: svc.image ? `${SITE_URL}${svc.image}` : `${SITE_URL}/opengraph-image`,
     provider: { "@id": `${SITE_URL}/#organization` },
-    areaServed: ["India", "New Delhi", "Mumbai", "Bengaluru", "Hyderabad", "Pune", "Uttar Pradesh", "Bihar", "Haryana"],
+    areaServed: [
+      "India",
+      "Gurugram",
+      "Gurgaon",
+      "New Delhi",
+      "Delhi NCR",
+      "Haryana",
+      "Gujarat",
+      "Rajasthan",
+      "Uttar Pradesh",
+      "Bihar",
+      "Faridabad",
+      "Ghaziabad",
+      "Lucknow",
+      "Ahmedabad",
+      "Jaipur",
+    ],
   };
 }
 
