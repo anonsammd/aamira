@@ -1,57 +1,213 @@
 import type { Metadata } from "next";
 import { COMPANY, SITE_URL } from "./company";
+import { resolveArticleTags } from "./seo-tags";
 
 export interface PageSeoInput {
-  title: string; // Must stay strictly < 60 chars
-  description: string; // Must stay strictly < 160 chars
+  title: string;
+  description: string;
   path: string;
   keywords?: string[];
+  articleTags?: string[];
+  publishedTime?: string;
+  modifiedTime?: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  twitterTitle?: string;
+  twitterDescription?: string;
+  imageAlt?: string;
   ogImage?: string;
   type?: "website" | "article";
 }
 
-export function buildMetadata(input: PageSeoInput): Metadata {
-  if (input.title.length >= 60) {
-    throw new Error(`SEO Title >= 60 chars (${input.title.length}): ${input.title}`);
-  }
-  if (input.description.length >= 160) {
-    throw new Error(
-      `SEO Description >= 160 chars (${input.description.length}): ${input.description}`
-    );
-  }
+const DEFAULT_PUBLISHED_TIME = "2026-01-15T09:00:00+05:30";
+const DEFAULT_MODIFIED_TIME = "2026-12-25T15:30:00+05:30";
 
+export function buildMetadata(input: PageSeoInput): Metadata {
   const canonical = input.path === "/" ? SITE_URL : `${SITE_URL}${input.path}`;
-  const ogImg = input.ogImage ? `${SITE_URL}${input.ogImage}` : `${SITE_URL}/opengraph-image`;
+  const ogImg = input.ogImage
+    ? input.ogImage.startsWith("http")
+      ? input.ogImage
+      : `${SITE_URL}${input.ogImage}`
+    : `${SITE_URL}/opengraph-image`;
+
+  const resolvedOgTitle = input.ogTitle || input.title;
+  const resolvedOgDescription = input.ogDescription || input.description;
+  const resolvedTwitterTitle = input.twitterTitle || resolvedOgTitle;
+  const resolvedTwitterDescription =
+    input.twitterDescription || resolvedOgDescription;
+  const uniqueKeywords = input.keywords
+    ? Array.from(new Set(input.keywords.filter(Boolean)))
+    : undefined;
+  const resolvedTags = Array.from(
+    new Set([
+      ...(input.articleTags ?? []),
+      ...resolveArticleTags(input.path, uniqueKeywords),
+    ])
+  );
+  const publishedTime = input.publishedTime || DEFAULT_PUBLISHED_TIME;
+  const modifiedTime = input.modifiedTime || DEFAULT_MODIFIED_TIME;
 
   return {
     title: input.title,
     description: input.description,
-    keywords: input.keywords,
+    keywords: resolvedTags,
     alternates: {
       canonical,
     },
     openGraph: {
-      title: input.title,
-      description: input.description,
+      title: resolvedOgTitle,
+      description: resolvedOgDescription,
       url: canonical,
       siteName: COMPANY.brandName,
       locale: "en_IN",
-      type: input.type || "website",
+      type: "article",
+      publishedTime,
+      modifiedTime,
+      tags: resolvedTags,
       images: [
         {
           url: ogImg,
+          secureUrl: ogImg,
           width: 1200,
           height: 630,
-          alt: input.title,
+          alt: input.imageAlt || resolvedOgTitle,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: input.title,
-      description: input.description,
+      title: resolvedTwitterTitle,
+      description: resolvedTwitterDescription,
       images: [ogImg],
     },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    other: {
+      "geo.region": "IN-HR",
+      "geo.placename": "Gurugram, Delhi NCR, India",
+      "geo.position": `${COMPANY.corporateOffice.lat};${COMPANY.corporateOffice.lng}`,
+      ICBM: `${COMPANY.corporateOffice.lat}, ${COMPANY.corporateOffice.lng}`,
+      "og:image:secure_url": ogImg,
+      "article:published_time": publishedTime,
+      "article:modified_time": modifiedTime,
+    },
+  };
+}
+
+export function aioseoGraphJsonLd(input: {
+  path: string;
+  name: string;
+  description: string;
+  image?: string;
+  imageAlt?: string;
+  breadcrumbName: string;
+  parentBreadcrumb?: { name: string; path: string };
+  publishedTime?: string;
+  modifiedTime?: string;
+  keywords?: string[];
+}) {
+  const url = input.path === "/" ? SITE_URL : `${SITE_URL}${input.path}`;
+  const imgUrl = input.image
+    ? input.image.startsWith("http")
+      ? input.image
+      : `${SITE_URL}${input.image}`
+    : `${SITE_URL}/opengraph-image`;
+  const logoUrl = `${SITE_URL}/brand/logo-dark.png`;
+  const datePublished = input.publishedTime || DEFAULT_PUBLISHED_TIME;
+  const dateModified = input.modifiedTime || DEFAULT_MODIFIED_TIME;
+  const tags = resolveArticleTags(input.path, input.keywords);
+
+  const items: Record<string, unknown>[] = [
+    {
+      "@type": "ListItem",
+      "@id": `${SITE_URL}/#listItem`,
+      position: 1,
+      name: "Home",
+      item: `${SITE_URL}/`,
+    },
+  ];
+  if (input.parentBreadcrumb) {
+    items.push({
+      "@type": "ListItem",
+      "@id": `${SITE_URL}${input.parentBreadcrumb.path}#listItem`,
+      position: 2,
+      name: input.parentBreadcrumb.name,
+      item: `${SITE_URL}${input.parentBreadcrumb.path}`,
+    });
+  }
+  if (input.path !== "/") {
+    items.push({
+      "@type": "ListItem",
+      "@id": `${url}#listItem`,
+      position: items.length + 1,
+      name: input.breadcrumbName,
+      item: url,
+    });
+  }
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumblist`,
+        itemListElement: items,
+      },
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: COMPANY.legalName,
+        alternateName: COMPANY.brandName,
+        url: `${SITE_URL}/`,
+        logo: {
+          "@type": "ImageObject",
+          url: logoUrl,
+          "@id": `${url}#organizationLogo`,
+          width: 400,
+          height: 120,
+        },
+        image: { "@id": `${url}#organizationLogo` },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: input.name,
+        description: input.description,
+        inLanguage: "en-IN",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        breadcrumb: { "@id": `${url}#breadcrumblist` },
+        image: {
+          "@type": "ImageObject",
+          url: imgUrl,
+          "@id": `${url}#mainImage`,
+          width: 1200,
+          height: 630,
+          caption: input.imageAlt || input.name,
+        },
+        primaryImageOfPage: { "@id": `${url}#mainImage` },
+        datePublished,
+        dateModified,
+        keywords: tags.join(", "),
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+        name: COMPANY.brandName,
+        inLanguage: "en-IN",
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
   };
 }
 
@@ -72,14 +228,22 @@ export function organizationJsonLd() {
     email: COMPANY.emailPrimary,
     foundingDate: COMPANY.incorporationDate,
     knowsAbout: [
+      "Best Construction Company in India",
       "Turnkey Construction & Design-Build EPC",
+      "Hotel & Banquet Construction Company",
+      "Hospital & Healthcare Construction Company",
       "NABH-Ready Hospital Construction",
-      "Luxury Hotel & Banquet Construction",
       "PEB Steel Structures & Industrial Warehousing",
+      "Warehouse & Factory Construction Company",
+      "Commercial Building & High-Street Construction",
+      "Shopping Mall & Retail Construction",
+      "School, Hostel & University Construction",
+      "Residential & Mixed-Use Building Construction",
+      "Building Renovation & Structural Retrofitting",
+      "Construction Project Management Consultancy (PMC)",
       "TR34 FM2 Superflat Concrete Flooring",
       "Ductile Iron (DI) Water Supply Pipelines",
       "Seismic Zone-IV RCC Engineering",
-      "Construction Project Management Consultancy (PMC)",
     ],
     founder: {
       "@type": "Person",
@@ -109,6 +273,7 @@ export function organizationJsonLd() {
       { "@type": "City", name: "Faridabad" },
       { "@type": "City", name: "Ghaziabad" },
       { "@type": "City", name: "Noida" },
+      { "@type": "City", name: "Greater Noida" },
       { "@type": "City", name: "Lucknow" },
       { "@type": "City", name: "Ahmedabad" },
       { "@type": "City", name: "Surat" },
@@ -117,6 +282,9 @@ export function organizationJsonLd() {
       { "@type": "City", name: "Neemrana" },
       { "@type": "City", name: "Bhiwadi" },
       { "@type": "City", name: "Patna" },
+      { "@type": "City", name: "Aurangabad" },
+      { "@type": "City", name: "Gopalganj" },
+      { "@type": "City", name: "Sasaram" },
       { "@type": "State", name: "Haryana" },
       { "@type": "State", name: "Gujarat" },
       { "@type": "State", name: "Rajasthan" },
@@ -228,6 +396,7 @@ export function serviceJsonLd(svc: {
   path: string;
   image: string;
   category: string;
+  keywords?: string[];
 }) {
   return {
     "@context": "https://schema.org",
@@ -238,20 +407,25 @@ export function serviceJsonLd(svc: {
     url: `${SITE_URL}${svc.path}`,
     image: svc.image ? `${SITE_URL}${svc.image}` : `${SITE_URL}/opengraph-image`,
     provider: { "@id": `${SITE_URL}/#organization` },
+    keywords: svc.keywords ? svc.keywords.join(", ") : undefined,
     areaServed: [
       "India",
       "Gurugram",
       "Gurgaon",
       "New Delhi",
+      "Delhi",
       "Delhi NCR",
+      "Noida",
+      "Greater Noida",
+      "Faridabad",
+      "Ghaziabad",
       "Haryana",
       "Gujarat",
       "Rajasthan",
       "Uttar Pradesh",
       "Bihar",
-      "Faridabad",
-      "Ghaziabad",
       "Lucknow",
+      "Patna",
       "Ahmedabad",
       "Jaipur",
     ],

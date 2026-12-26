@@ -4,9 +4,9 @@ import { SERVICES } from "@/data/services";
 import { LOCATIONS } from "@/data/locations";
 import { getAllProjects, getAllInsights } from "@/lib/content";
 
-const CORE_UPDATED_AT = new Date("2026-12-15");
+const CORE_UPDATED_AT = new Date("2026-12-25");
 const LEGAL_UPDATED_AT = new Date("2026-12-15");
-const CORPORATE_UPDATED_AT = new Date("2026-11-20");
+const CORPORATE_UPDATED_AT = new Date("2026-12-25");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const projects = getAllProjects();
@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/projects/done`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/projects/running`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE_URL}/pan-india`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE_URL}/locations`, lastModified: new Date("2026-12-24"), changeFrequency: "weekly", priority: 0.95 },
+    { url: `${SITE_URL}/locations`, lastModified: new Date("2026-12-25"), changeFrequency: "weekly", priority: 0.95 },
     { url: `${SITE_URL}/turnkey-civil-infrastructure-india`, lastModified: CORE_UPDATED_AT, changeFrequency: "weekly", priority: 0.85 },
     { url: `${SITE_URL}/about-us`, lastModified: CORPORATE_UPDATED_AT, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/leadership`, lastModified: CORPORATE_UPDATED_AT, changeFrequency: "monthly", priority: 0.8 },

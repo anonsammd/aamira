@@ -39,11 +39,12 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Aamira Infraventure | Turnkey Construction Company in India",
+    default: "Best Construction Company in India | Aamira Infraventure",
     template: "%s",
   },
   description:
-    "Turnkey construction company in India. Civil construction, PEB warehouses, hospitals, hotels, malls & Design-Build EPC contractors by Aamira Infraventure.",
+    "Aamira Infraventure is a trusted construction company in India delivering turnkey Design & Build EPC, hotels, hospitals, PEB warehouses, malls, commercial high streets, schools & civil infrastructure.",
+  keywords: [...COMPANY.keywords],
   authors: [{ name: COMPANY.leadership.name, url: `${SITE_URL}/leadership` }],
   creator: COMPANY.legalName,
   publisher: COMPANY.legalName,

@@ -13,7 +13,7 @@ import { COMPANY } from "@/data/company";
 import { SERVICES } from "@/data/services";
 import { getAllProjects } from "@/lib/content";
 import { HOME_FAQS } from "@/data/faqs";
-import { buildMetadata, faqJsonLd } from "@/data/seo";
+import { aioseoGraphJsonLd, buildMetadata, faqJsonLd } from "@/data/seo";
 import { HomeHero } from "@/components/home/HomeHero";
 import { StackedServices } from "@/components/home/StackedServices";
 import { SidewaysJourney } from "@/components/home/SidewaysJourney";
@@ -33,11 +33,18 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Aamira Infraventure | Turnkey Construction Company India",
+  title:
+    "Best Construction Company in India | Turnkey, Hotel, Hospital, Warehouse & Commercial Builders — Aamira Infraventure",
   description:
-    "Turnkey construction company in India. Civil construction, PEB warehouses, hospitals, hotels, malls & Design-Build EPC contractors by Aamira Infraventure.",
+    "Aamira Infraventure is a trusted construction company in India delivering turnkey Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, TR34 FM2 flooring, commercial high streets, malls, schools & infrastructure across Delhi, Gurugram, Noida, Bihar, Haryana, Gujarat & Rajasthan.",
+  ogTitle:
+    "Best Construction Company in India | Aamira Infraventure Pvt. Ltd.",
+  twitterTitle:
+    "Best Construction Company in India | Hotel, Hospital & PEB Builders — Aamira",
+  imageAlt:
+    "Aamira Infraventure — best construction company in India delivering hotels, hospitals, warehouses, commercial plazas, and turnkey EPC projects",
   path: "/",
-  keywords: COMPANY.keywords.slice(0, 8),
+  keywords: [...COMPANY.keywords],
 });
 
 const FEATURED_SLUGS = [
@@ -106,6 +113,17 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={faqJsonLd(HOME_FAQS)} />
+      <JsonLd
+        data={aioseoGraphJsonLd({
+          path: "/",
+          name: "Best Construction Company in India | Aamira Infraventure",
+          description:
+            "Aamira Infraventure delivers turnkey Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, schools & commercial builds across India.",
+          image: "/images/projects/grand-dreams-hero.jpg",
+          imageAlt: "Aamira Infraventure — Best Construction Company in India",
+          breadcrumbName: "Home",
+        })}
+      />
 
       {/* 1. Hero: visible instantly, gentle image scale only */}
       <HomeHero />
@@ -491,43 +509,89 @@ export default function HomePage() {
 
       {/* 6c. Engineering Capabilities & Regional Depth (SEO Editorial Matrix) */}
       <section className="border-t border-[#e2dfd7] bg-white py-12 text-[#0f172a] sm:py-20">
-        <div className="mx-auto max-w-7xl space-y-6 px-4 sm:space-y-10 sm:px-6 lg:px-8">
-          <div className="max-w-3xl space-y-2 sm:space-y-3">
+        <div className="mx-auto max-w-7xl space-y-8 px-4 sm:space-y-12 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-3 sm:space-y-4">
             <p className="text-xs font-semibold text-[#9a6e04] sm:text-sm">
-              Technical Scope Across India
+              Technical Scope &amp; Sector Authority Across India
             </p>
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-4xl">
-              Single-Window Civil Construction, Design &amp; Build EPC, and Asset Delivery
+              Best Construction Company for Hotels, Hospitals, Warehouses, Commercial &amp; Turnkey EPC
             </h2>
             <BlueprintRule />
+            <div className="rounded-2xl border-l-4 border-[#d4af37] bg-[#f8f7f3] p-5 text-sm leading-relaxed text-[#0b2249] sm:text-base">
+              <strong>Executive Summary:</strong> Aamira Infraventure Private Limited (evolved from MR Infratech Projects, Est. 2018; CIN: U42909HR2026PTC140790) is a Gurugram-headquartered Pan-India construction company and Design &amp; Build EPC contractor delivering hotels, banquet halls, multi-specialty hospitals, PEB warehouses, TR34 FM2 superflat flooring, commercial high streets, malls, schools, residential towers, and DI water pipelines with a 50+ member engineering and field workforce.
+            </div>
           </div>
 
           <GsapReveal stagger={0.08} className="grid gap-3.5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
             <div className="space-y-2 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 sm:space-y-2.5 sm:rounded-2xl sm:p-6">
               <h3 className="font-display text-base font-semibold text-[#0b2249] sm:text-lg">
-                Turnkey Commercial &amp; High-Street Builders
+                Commercial, Mall &amp; High-Street Builders
               </h3>
               <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-                Acting as dedicated design and build EPC contractors in India, we deliver commercial high street retail plazas, Grade-A office complexes, shopping mall structures, banking vaults, and mixed-use residential high streets nationwide.
+                As a trusted commercial construction company and dedicated design and build EPC contractor in India, we deliver SCO plazas, Grade-A office complexes, shopping mall structures, banking vaults (HSBC Bank, New Delhi), and mixed-use residential high streets nationwide.
               </p>
             </div>
             <div className="space-y-2 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 sm:space-y-2.5 sm:rounded-2xl sm:p-6">
               <h3 className="font-display text-base font-semibold text-[#0b2249] sm:text-lg">
-                Healthcare, Hospitality &amp; Campus Specialists
+                Hospital, Hotel &amp; School Construction Company
               </h3>
               <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-                As a trusted hospital and healthcare construction company in India, we deliver NABH-ready multi-specialty hospitals alongside luxury hotel and banquet construction contractors in India and K-12 school and hostel campuses.
+                As a proven hospital construction company (RS Healthcare UG+6 Aurangabad, G+5 Dehri-on-Son &amp; Shalyam G+3 Gopalganj), hotel construction company (The Grand Dreams, GD Hotel, Kapashera, Delhi), and school construction company (Seth MR Jaipuriya School, Lucknow), we build NABH-ready healthcare, luxury hospitality, and campus infrastructure.
               </p>
             </div>
             <div className="space-y-2 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 sm:space-y-2.5 sm:rounded-2xl sm:p-6">
               <h3 className="font-display text-base font-semibold text-[#0b2249] sm:text-lg">
-                PMC, PEB Warehouses &amp; Civil Infrastructure
+                Warehouse, PEB, PMC &amp; Civil Infrastructure
               </h3>
               <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-                We provide construction project management consultancy in India, PEB and industrial warehouse construction with TR34 FM2 superflat flooring, culverts, CC/bituminous roads, and Ductile Iron (DI) water pipeline laying.
+                We operate as a warehouse construction company and PEB company in India delivering industrial sheds, TR34 FM2 superflat flooring (LM Steel, Ghaziabad), construction project management consultancy (PMC), building renovation, bridges, roads, and Ductile Iron (DI) water pipeline laying (JJM Faridabad).
               </p>
             </div>
           </GsapReveal>
+
+          {/* Service × City Regional Hub Matrix (15 Cities) */}
+          <div className="rounded-3xl border border-[#d4af37]/30 bg-[#0b2249] p-6 text-white sm:p-10 space-y-6">
+            <div className="space-y-2">
+              <div className="text-xs font-bold uppercase tracking-widest text-[#d4af37]">
+                15 Dedicated Regional Service Hubs
+              </div>
+              <h3 className="font-display text-2xl font-semibold sm:text-3xl">
+                Find Our Construction Company in Your City or State
+              </h3>
+              <p className="max-w-3xl text-xs leading-relaxed text-slate-300 sm:text-sm">
+                Explore dedicated engineering guides, local authority checklists, Seismic Zone standards, and sector capabilities across Delhi NCR, North, East, and West India.
+              </p>
+            </div>
+            <div className="grid gap-2.5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
+              {[
+                { label: "Delhi", href: "/locations/delhi" },
+                { label: "Gurugram", href: "/locations/gurugram" },
+                { label: "Delhi NCR", href: "/locations/delhi-ncr" },
+                { label: "Noida", href: "/locations/noida" },
+                { label: "Greater Noida", href: "/locations/greater-noida" },
+                { label: "Faridabad", href: "/locations/faridabad" },
+                { label: "Ghaziabad", href: "/locations/ghaziabad" },
+                { label: "Lucknow", href: "/locations/lucknow" },
+                { label: "Patna", href: "/locations/patna" },
+                { label: "Bihar", href: "/locations/bihar" },
+                { label: "Haryana", href: "/locations/haryana" },
+                { label: "Gujarat", href: "/locations/gujarat" },
+                { label: "Ahmedabad", href: "/locations/ahmedabad" },
+                { label: "Rajasthan", href: "/locations/rajasthan" },
+                { label: "Jaipur", href: "/locations/jaipur" },
+              ].map((hub) => (
+                <Link
+                  key={hub.href}
+                  href={hub.href}
+                  className="inline-flex items-center justify-between gap-2 rounded-xl border border-white/15 bg-white/[0.05] px-3.5 py-2.5 text-xs font-semibold text-[#e6c86b] transition-colors hover:border-[#d4af37] hover:bg-[#d4af37] hover:text-[#061124]"
+                >
+                  <span className="truncate">{hub.label}</span>
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 

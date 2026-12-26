@@ -267,7 +267,7 @@ export const SERVICES: ServiceItem[] = [
       "NABH compliant hospital construction contractors India",
       "multi-specialty hospital building construction India",
     ],
-    image: "/images/services/hospitals.jpg",
+    image: "/images/projects/rs-healthcare-aurangabad.jpg",
     heroSummary:
       "Clinical-grade civil engineering, NABH-ready zoning, and turnkey multi-specialty hospital construction across India.",
     geoAnswerBlock:

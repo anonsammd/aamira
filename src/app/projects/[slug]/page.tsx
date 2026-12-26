@@ -8,6 +8,7 @@ import {
   getRelatedProjects,
 } from "@/lib/content";
 import { SERVICES } from "@/data/services";
+import { PROJECT_ENRICHMENTS } from "@/data/projects-enrichment";
 import { SITE_URL } from "@/data/company";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import {
@@ -39,31 +40,38 @@ export async function generateMetadata({
   if (!proj) return {};
 
   const isGdHotel = proj.slug === "the-grand-dreams-hotel-kapashera-delhi";
+  const enrich = PROJECT_ENRICHMENTS[proj.slug];
 
   return buildMetadata({
-    title: proj.seoTitle,
-    description: proj.seoDescription,
+    title: enrich?.seoTitle ?? proj.seoTitle,
+    description: enrich?.seoDescription ?? proj.seoDescription,
+    ogTitle: enrich?.ogTitle,
+    twitterTitle: enrich?.twitterTitle,
+    imageAlt: enrich?.imageAlt,
     path: `/projects/${proj.slug}`,
-    keywords: isGdHotel
-      ? [
-          "GD Hotel Kapashera Delhi construction",
-          "The Grand Dreams hotel and banquet building",
-          "AroraCrest Holdings hotel project",
-          "luxury hotel and hospitality construction contractors in India",
-          "turnkey construction company in India",
-          "civil construction and infrastructure contractors in India",
-          "design and build EPC contractors in India",
-          "hotel and banquet building construction company India",
-          "commercial construction contractors India",
-          "hospitality infrastructure builders India",
-        ]
-      : [
-          proj.primaryKeyword,
-          proj.category,
-          proj.location,
-          "turnkey construction company in India",
-          "civil construction and infrastructure contractors in India",
-        ],
+    keywords: [
+      ...(enrich?.keywords ?? []),
+      ...(isGdHotel
+        ? [
+            "GD Hotel Kapashera Delhi construction",
+            "The Grand Dreams hotel and banquet building",
+            "AroraCrest Holdings hotel project",
+            "luxury hotel and hospitality construction contractors in India",
+            "turnkey construction company in India",
+            "civil construction and infrastructure contractors in India",
+            "design and build EPC contractors in India",
+            "hotel and banquet building construction company India",
+            "commercial construction contractors India",
+            "hospitality infrastructure builders India",
+          ]
+        : [
+            proj.primaryKeyword,
+            proj.category,
+            proj.location,
+            "turnkey construction company in India",
+            "civil construction and infrastructure contractors in India",
+          ]),
+    ],
     ogImage: proj.image || undefined,
   });
 }
@@ -84,16 +92,18 @@ export default async function ProjectDetailPage({
   const relatedInsights = getInsightsBySlugs(proj.relatedInsightSlugs);
 
   const isGdHotel = proj.slug === "the-grand-dreams-hotel-kapashera-delhi";
+  const enrich = PROJECT_ENRICHMENTS[proj.slug];
 
   const projectSchema = {
     "@context": "https://schema.org",
     "@type": "CreativeWork",
     name: proj.title,
-    description: proj.summary,
+    description: enrich?.geoAnswerBlock ?? proj.summary,
     url: `${SITE_URL}/projects/${proj.slug}`,
     image: proj.image ? `${SITE_URL}${proj.image}` : `${SITE_URL}/opengraph-image`,
     creator: { "@id": `${SITE_URL}/#organization` },
     locationCreated: proj.location,
+    keywords: enrich?.keywords.join(", "),
   };
 
   const schemas: Record<string, unknown>[] = [
@@ -120,6 +130,8 @@ export default async function ProjectDetailPage({
 
   if (isGdHotel) {
     schemas.push(faqJsonLd(GD_HOTEL_FAQS));
+  } else if (enrich && enrich.faqs.length > 0) {
+    schemas.push(faqJsonLd(enrich.faqs));
   }
 
   return (
@@ -161,7 +173,7 @@ export default async function ProjectDetailPage({
                 <ParallaxFrame className="relative h-56 w-full overflow-hidden rounded-2xl border border-[#d4af37]/30 shadow-2xl sm:h-80 sm:rounded-3xl">
                   <ArchitecturalFrame
                     src={proj.image}
-                    alt={`${proj.title} in ${proj.location}`}
+                    alt={enrich?.imageAlt ?? `${proj.title} in ${proj.location}`}
                     label={proj.shortTitle}
                     sublabel="Site Photography Slot Prepared"
                     priority
@@ -293,9 +305,48 @@ export default async function ProjectDetailPage({
                   </Link>
                 </>
               )}
+              {enrich && (
+                <>
+                  {" "}
+                  Explore our regional hub:{" "}
+                  <Link
+                    href={enrich.locationHref}
+                    className="font-semibold text-[#0b2249] underline decoration-[#d4af37]/70 underline-offset-4 hover:text-[#9a6e04]"
+                  >
+                    {enrich.locationLabel}
+                  </Link>
+                </>
+              )}
               .
             </p>
           </GsapReveal>
+
+          {enrich && (
+            <div className="rounded-3xl border-l-4 border-[#d4af37] bg-white p-6 shadow-sm sm:p-8 space-y-3">
+              <div className="text-xs font-bold uppercase tracking-widest text-[#9a6e04]">
+                Executive Project Summary (AEO / GEO)
+              </div>
+              <p className="text-sm font-medium leading-relaxed text-[#0b2249] sm:text-base">
+                {enrich.geoAnswerBlock}
+              </p>
+            </div>
+          )}
+
+          {!isGdHotel && enrich && enrich.faqs.length > 0 && (
+            <div className="rounded-3xl border border-[#e2dfd7] bg-white p-6 shadow-sm sm:p-8 space-y-4">
+              <h2 className="font-display text-2xl font-semibold text-[#0b2249]">
+                Project FAQs — {proj.shortTitle}
+              </h2>
+              <div className="divide-y divide-slate-100">
+                {enrich.faqs.map((f) => (
+                  <div key={f.question} className="py-4 first:pt-0 last:pb-0 space-y-1.5">
+                    <h3 className="text-sm font-bold text-[#0b2249] sm:text-base">{f.question}</h3>
+                    <p className="text-sm leading-relaxed text-slate-600">{f.answer}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
 
           <GoldSwooshDivider />
 

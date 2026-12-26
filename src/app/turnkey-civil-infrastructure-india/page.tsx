@@ -103,11 +103,20 @@ const STANDALONE_FAQS = [
 ];
 
 export const metadata = buildMetadata({
-  title: "Turnkey Civil & EPC Contractors India | Aamira Infra",
+  title:
+    "Best Turnkey Civil & EPC Construction Company in India | Hotel, Hospital, PEB & Warehouse — Aamira",
   description:
-    "Pan-India turnkey construction company, design & build EPC, PEB warehouses, FM2 flooring, NABH hospitals, hotels, bridges & DI pipeline contractors.",
+    "Pan-India best construction company, design & build EPC, PEB warehouses, TR34 FM2 flooring, NABH hospitals, luxury hotels, banquet halls, schools, bridges & DI pipeline contractors.",
   path: "/turnkey-civil-infrastructure-india",
   keywords: [
+    "best construction company",
+    "best construction company in India",
+    "construction company in India",
+    "hotel construction company",
+    "hospital construction company",
+    "warehouse construction company",
+    "PEB company in India",
+    "commercial construction company",
     "turnkey construction company in India",
     "design and build EPC contractors in India",
     "PEB and industrial warehouse construction company India",
@@ -308,6 +317,7 @@ export default function TurnkeyCivilInfrastructureIndiaPage() {
         title="Pan-India Turnkey & Civil Infrastructure FAQs"
         faqs={STANDALONE_FAQS}
       />
+
       <SharedCTA />
     </>
   );

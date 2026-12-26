@@ -12,11 +12,27 @@ import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Service Locations | Delhi NCR, Haryana, Gujarat | Aamira",
+  title:
+    "Service Locations | Best Construction Company in Delhi, Gurugram, Noida, Jaipur, Patna & Ahmedabad | Aamira",
   description:
-    "Explore Aamira Infraventure's construction hubs across Gurugram, Delhi, Delhi NCR, Haryana, Gujarat, Rajasthan, Faridabad, Ghaziabad, Lucknow & Bihar.",
+    "Explore Aamira Infraventure's 15 regional construction hubs across Gurugram, Delhi, Noida, Greater Noida, Delhi NCR, Faridabad, Ghaziabad, Lucknow, Patna, Bihar, Haryana, Gujarat, Ahmedabad, Rajasthan & Jaipur.",
   path: "/locations",
   keywords: [
+    "best construction company in delhi",
+    "best construction company in gurugram",
+    "best construction company in noida",
+    "best construction company in greater noida",
+    "best construction company in delhi ncr",
+    "best construction company in faridabad",
+    "best construction company in ghaziabad",
+    "best construction company in lucknow",
+    "best construction company in patna",
+    "best construction company in bihar",
+    "best construction company in haryana",
+    "best construction company in gujarat",
+    "best construction company in ahmedabad",
+    "best construction company in rajasthan",
+    "best construction company in jaipur",
     "turnkey construction company in Gurugram",
     "turnkey construction company in Delhi",
     "design and build EPC contractors Delhi NCR",
@@ -60,9 +76,9 @@ export default function LocationsHubPage() {
               <Compass className="h-4 w-4" /> Priority NCR Core
             </div>
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-4xl">
-              Gurugram, New Delhi &amp; Delhi NCR
+              Gurugram, New Delhi, Noida, Greater Noida &amp; Delhi NCR
             </h2>
-            <GsapReveal stagger={0.08} className="mt-7 grid gap-6 md:grid-cols-3">
+            <GsapReveal stagger={0.08} className="mt-7 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {NCR_LOCATIONS.map((loc) => (
                 <Link
                   key={loc.slug}
@@ -136,9 +152,9 @@ export default function LocationsHubPage() {
               <Building2 className="h-4 w-4" /> Strategic State Corridors
             </div>
             <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-4xl">
-              Haryana, Gujarat &amp; Rajasthan
+              Haryana, Gujarat, Ahmedabad, Rajasthan &amp; Jaipur
             </h2>
-            <GsapReveal stagger={0.08} className="mt-7 grid gap-6 md:grid-cols-3">
+            <GsapReveal stagger={0.08} className="mt-7 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {EXPANSION_LOCATIONS.map((loc) => (
                 <Link
                   key={loc.slug}

@@ -13,11 +13,24 @@ import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
-  title: "Turnkey Construction Services in India | Aamira Infra",
+  title:
+    "Construction Services in India | Hotel, Hospital, Warehouse, PEB & Commercial Builders — Aamira",
   description:
-    "Pan-India construction verticals: Design & Build EPC, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, High Streets & Campuses by Aamira Infraventure.",
+    "Explore all 10 Pan-India construction verticals: Design & Build EPC, PMC Consultancy, Renovation, Hospitals, Hotels, Malls, Commercial High Streets, Residential, Schools & Industrial Warehouses.",
   path: "/our-services",
   keywords: [
+    "best construction company",
+    "construction company in India",
+    "hotel construction company",
+    "hospital construction company",
+    "warehouse construction company",
+    "PEB company in India",
+    "commercial construction company",
+    "mall construction company",
+    "school construction company",
+    "residential construction company",
+    "building renovation company",
+    "construction consultancy",
     "turnkey construction company in India",
     "civil construction and infrastructure contractors in India",
     "design and build EPC contractors in India",

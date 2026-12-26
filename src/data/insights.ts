@@ -1,3 +1,5 @@
+import { NEW_INSIGHTS } from "./insights-new";
+
 export interface InsightArticle {
   slug: string;
   title: string;
@@ -13,7 +15,7 @@ export interface InsightArticle {
   relatedProjectSlugs: string[];
 }
 
-export const INSIGHTS: InsightArticle[] = [
+const EXISTING_INSIGHTS: InsightArticle[] = [
   {
     slug: "turnkey-construction-guide-india",
     title: "Turnkey Design & Build Construction Guide for Commercial & Institutional India",
@@ -114,6 +116,8 @@ export const INSIGHTS: InsightArticle[] = [
     relatedProjectSlugs: ["rs-healthcare-hospital-aurangabad", "shalyam-hospital", "rs-healthcare-hospital-dehri-on-son-sasaram"],
   },
 ];
+
+export const INSIGHTS: InsightArticle[] = [...EXISTING_INSIGHTS, ...NEW_INSIGHTS];
 
 export function getInsightBySlug(slug: string): InsightArticle | undefined {
   return INSIGHTS.find((i) => i.slug === slug);

@@ -39,6 +39,16 @@ export const HOME_FAQS: FaqEntry[] = [
     answer:
       "Every project follows critical-path schedule tracking, value-engineered RCC and PEB design, certified concrete and steel mill testing, and strict EHS safety compliance—minimizing Total Cost of Ownership (TCO) while conserving energy and capital.",
   },
+  {
+    question: "Why is Aamira Infraventure considered among the best construction companies in Delhi NCR and India?",
+    answer:
+      "Evolved from MR Infratech Projects (Est. 2018) with 14+ years of founder leadership, a 50+ member permanent engineering team, Seismic Zone-IV ductile RCC compliance, locked BOQs, and real delivered projects across Delhi, Faridabad, Ghaziabad, Lucknow, and Bihar, Aamira delivers single-window Design & Build EPC with zero shortcuts.",
+  },
+  {
+    question: "Which sectors does Aamira Infraventure build as a general and turnkey construction company?",
+    answer:
+      "We operate across hotels and banquet halls, multi-specialty hospitals, Grade-A PEB warehouses and TR34 FM2 flooring, commercial high streets and SCO plazas, shopping malls, schools and universities, residential mixed-use towers, building renovations, PMC consultancy, and DI water supply pipelines.",
+  },
 ];
 
 export const ABOUT_FAQS: FaqEntry[] = [

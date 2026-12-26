@@ -1,3 +1,5 @@
+import { NEW_LOCATIONS } from "./locations-new";
+
 export type LocationGroup = "ncr-core" | "project-cities" | "expansion-states";
 export type LocationLayoutVariant =
   | "hq-flagship"
@@ -73,7 +75,7 @@ export interface LocationData {
   updatedAt: string;
 }
 
-export const LOCATIONS: LocationData[] = [
+const EXISTING_LOCATIONS: LocationData[] = [
   // ===========================
   // GROUP 1: NCR CORE (PHASE 1)
   // ===========================
@@ -1697,6 +1699,8 @@ export const LOCATIONS: LocationData[] = [
     updatedAt: "2026-12-24",
   },
 ];
+
+export const LOCATIONS: LocationData[] = [...EXISTING_LOCATIONS, ...NEW_LOCATIONS];
 
 export const NCR_LOCATIONS = LOCATIONS.filter((l) => l.group === "ncr-core");
 export const PROJECT_CITY_LOCATIONS = LOCATIONS.filter(

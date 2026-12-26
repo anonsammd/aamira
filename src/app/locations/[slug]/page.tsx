@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { LOCATIONS, getLocationBySlug } from "@/data/locations";
+import { LOCATION_ENRICHMENTS } from "@/data/locations-enrichment";
 import { SERVICES } from "@/data/services";
 import { getProjectsBySlugs } from "@/lib/content";
 import {
@@ -27,8 +28,12 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
+const STANDALONE_LOCATION_SLUGS = new Set(["gurugram", "delhi", "delhi-ncr", "haryana"]);
+
 export function generateStaticParams() {
-  return LOCATIONS.map((loc) => ({ slug: loc.slug }));
+  return LOCATIONS.filter((loc) => !STANDALONE_LOCATION_SLUGS.has(loc.slug)).map((loc) => ({
+    slug: loc.slug,
+  }));
 }
 
 export async function generateMetadata({
@@ -39,12 +44,20 @@ export async function generateMetadata({
   const { slug } = await params;
   const loc = getLocationBySlug(slug);
   if (!loc) return {};
+  const enrich = LOCATION_ENRICHMENTS[loc.slug];
 
   return buildMetadata({
-    title: loc.seoTitle,
-    description: loc.seoDescription,
+    title: enrich?.seoTitle ?? loc.seoTitle,
+    description: enrich?.seoDescription ?? loc.seoDescription,
+    ogTitle: enrich?.ogTitle,
+    twitterTitle: enrich?.twitterTitle,
+    imageAlt: loc.heroImageAlt,
     path: `/locations/${loc.slug}`,
-    keywords: [loc.primaryKeyword, ...loc.secondaryKeywords],
+    keywords: [
+      loc.primaryKeyword,
+      ...loc.secondaryKeywords,
+      ...(enrich?.genericKeywords ?? []),
+    ],
     ogImage: loc.heroImage || undefined,
   });
 }
@@ -58,11 +71,14 @@ export default async function LocationDetailPage({
   const loc = getLocationBySlug(slug);
   if (!loc) notFound();
 
+  const enrich = LOCATION_ENRICHMENTS[loc.slug];
+  const allFaqs = [...loc.faqs, ...(enrich?.extraFaqs ?? [])];
+  const fullDeepGuide = loc.deepGuide ?? enrich?.extraDeepGuide ?? [];
   const featuredProjects = getProjectsBySlugs(loc.featuredProjectSlugs);
   const recommendedServices = SERVICES.filter((s) =>
     loc.recommendedServiceSlugs.includes(s.slug)
   );
-  const siblingLocations = LOCATIONS.filter((l) => l.slug !== loc.slug).slice(0, 6);
+  const siblingLocations = LOCATIONS.filter((l) => l.slug !== loc.slug).slice(0, 8);
 
   return (
     <>
@@ -81,7 +97,7 @@ export default async function LocationDetailPage({
             areaServed: loc.areaServed,
             services: recommendedServices.map((s) => s.title),
           }),
-          faqJsonLd(loc.faqs),
+          faqJsonLd(allFaqs),
         ]}
       />
 
@@ -308,7 +324,7 @@ export default async function LocationDetailPage({
 
             <div className="rounded-3xl border border-[#d4af37]/30 bg-[#0b2249] p-6 text-white">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#d4af37]">
-                <Building2 className="h-4 w-4" /> Key Services in {loc.name}
+                <Building2 className="h-4 w-4" /> Construction Services in {loc.name}
               </div>
               <div className="mt-4 grid gap-2.5">
                 {recommendedServices.map((svc) => (
@@ -317,7 +333,9 @@ export default async function LocationDetailPage({
                     href={`/our-services/${svc.slug}`}
                     className="flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-xs font-semibold text-white transition-colors hover:border-[#d4af37] hover:text-[#e6c86b]"
                   >
-                    <span>{svc.title}</span>
+                    <span>
+                      {svc.shortTitle} Construction in {loc.name}
+                    </span>
                     <ArrowRight className="h-3.5 w-3.5 text-[#d4af37]" />
                   </Link>
                 ))}
@@ -471,9 +489,9 @@ export default async function LocationDetailPage({
       </section>
 
       {/* ============================
-          LOCAL FAQs
+          LOCAL DEEP GUIDE + FAQs
           ============================ */}
-      {loc.deepGuide && loc.deepGuide.length > 0 && (
+      {fullDeepGuide.length > 0 && (
         <section className="border-t border-[#e2dfd7] bg-[#f8f7f3] py-12 text-[#0f172a] sm:py-20">
           <div className="mx-auto max-w-6xl space-y-8 px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl space-y-2">
@@ -485,7 +503,7 @@ export default async function LocationDetailPage({
               </h2>
             </div>
             <div className="grid gap-6">
-              {loc.deepGuide.map((sec) => (
+              {fullDeepGuide.map((sec) => (
                 <article
                   key={sec.heading}
                   className="space-y-4 rounded-3xl border border-[#e2dfd7] bg-white p-6 shadow-sm sm:p-8"
@@ -524,7 +542,7 @@ export default async function LocationDetailPage({
       <FaqSection
         title={`${loc.name} Construction & EPC FAQs`}
         subtitle={`Direct answers for commercial, hospital, hotel, and industrial promoters in ${loc.regionLabel}.`}
-        faqs={loc.faqs}
+        faqs={allFaqs}
         theme="light"
       />
 
