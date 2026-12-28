@@ -15,7 +15,7 @@ export const LOCATION_ENRICHMENTS: Record<string, LocationEnrichment> = {
     seoTitle:
       "Best Construction Company in Gurugram | Turnkey, Hotel & PEB Builders",
     seoDescription:
-      "Best construction company in Gurugram (HQ: Palm Court, Mehrauli Rd). Turnkey commercial, hotel, hospital, school, PEB warehouse & FM2 flooring contractors.",
+      "Best construction company in Gurugram (HQ: SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, 122017). Turnkey commercial, hotel, hospital, school, PEB warehouse & FM2 flooring contractors.",
     ogTitle:
       "Best Construction Company in Gurugram (Gurgaon) | Aamira Infraventure HQ",
     twitterTitle: "Best Construction Company in Gurugram | Aamira Infra",
@@ -40,7 +40,7 @@ export const LOCATION_ENRICHMENTS: Record<string, LocationEnrichment> = {
       {
         question: "Why is Aamira Infraventure considered among the best construction companies in Gurugram?",
         answer:
-          "Headquartered at Palm Court on Mehrauli Road, Gurugram, we combine 14+ years of founder civil and PEB leadership, a 50+ member permanent engineering team, Seismic Zone-IV ductile detailing, transparent locked BOQs, and proven multi-sector delivery across Delhi NCR.",
+          "Headquartered at Ansal's Corporate Plaza in Palam Vihar, Gurugram, we combine 14+ years of founder civil and PEB leadership, a 50+ member permanent engineering team, Seismic Zone-IV ductile detailing, transparent locked BOQs, and proven multi-sector delivery across Delhi NCR.",
       },
       {
         question: "Do you build luxury hotels, banquet halls, and hospitals in Gurugram?",

@@ -63,7 +63,7 @@ const CITY_PINS = [
     tag: "Corporate HQ",
     authority: "GMDA / DTCP / HSPCB",
     proof:
-      "Palm Court headquarters anchors the best construction company in Delhi NCR and directs steel procurement for the best PEB construction company in Delhi NCR.",
+      "Ansal's Corporate Plaza, Palam Vihar headquarters anchors the best construction company in Delhi NCR and directs steel procurement for the best PEB construction company in Delhi NCR.",
   },
   {
     code: "PIN 02",
@@ -168,7 +168,7 @@ const JURISDICTION_NOTES = [
   {
     region: "Haryana Corridor — GMDA & DTCP (Gurugram)",
     summary:
-      "Palm Court headquarters gives the best construction company in Delhi NCR immediate access to GMDA, DTCP, and HSPCB submission windows.",
+      "Ansal's Corporate Plaza, Palam Vihar headquarters gives the best construction company in Delhi NCR immediate access to GMDA, DTCP, and HSPCB submission windows.",
     bullets: [
       "Unified IS 1893 audits handled by the best multi-city turnkey commercial and hospital contractors Delhi NCR.",
       "Pre-monsoon dewatering schedules led by the best EPC contractor in Delhi NCR.",
@@ -215,7 +215,7 @@ const CITY_DOSSIERS = [
   {
     city: "Gurugram, Haryana",
     status: "HQ & Dispatch Hub",
-    projectTitle: "Corporate Engineering Office — Palm Court, Mehrauli Road",
+    projectTitle: "Corporate Engineering Office — Ansal's Corporate Plaza, Palam Vihar",
     clientLine: "Aamira Infraventure Private Limited (CIN: U42909HR2026PTC140790)",
     body:
       "Led by Mr. Manish Kumar Rai with 14+ years of hands-on experience, our Gurugram command desk anchors the best construction company in Delhi NCR. Centralized estimation and quantity surveying empower the best EPC contractor in Delhi NCR to dispatch steel, formwork, and site supervisors across borders.",
@@ -806,7 +806,7 @@ const FAQS = [
   {
     question: "Why hire Aamira as the best construction company in Delhi NCR?",
     answer:
-      "Palm Court HQ unites New Delhi, Faridabad, and Ghaziabad under one 50+ team. Accountability defines the best construction company in Delhi NCR alongside the best EPC contractor in Delhi NCR.",
+      "Ansal's Corporate Plaza, Palam Vihar HQ unites New Delhi, Faridabad, and Ghaziabad under one 50+ team. Accountability defines the best construction company in Delhi NCR alongside the best EPC contractor in Delhi NCR.",
   },
   {
     question: "How does the best EPC contractor in Delhi NCR handle multi-state bylaws?",

@@ -620,7 +620,7 @@ const FAQS = [
     question:
       "How do trusts and institutional promoters request a technical proposal or BOQ review from Aamira Infraventure?",
     answer:
-      "Promoters can submit plot location, affiliation board, block count, and opening target through the quote desk below or call Palm Court, Mehrauli Road, Gurugram. Mr. Manish Kumar Rai and our team respond as turnkey K-12 school and institutional building contractors India, school construction company India, university campus builders, hostel construction contractor, and academic calendar locked school civil and plumbing contractors.",
+      "Promoters can submit plot location, affiliation board, block count, and opening target through the quote desk below or call SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram. Mr. Manish Kumar Rai and our team respond as turnkey K-12 school and institutional building contractors India, school construction company India, university campus builders, hostel construction contractor, and academic calendar locked school civil and plumbing contractors.",
   },
 ];
 
@@ -913,7 +913,7 @@ export default function SchoolsUniversitiesConstructionPage() {
                 </p>
                 <p>
                   Evolved from MR Infratech Projects (established in 2018) and
-                  headquartered at Palm Court on Mehrauli Road in Gurugram,
+                  headquartered at Ansal's Corporate Plaza in Palam Vihar in Gurugram,
                   Haryana, Aamira Infraventure operates under CIN{" "}
                   <span className="font-mono text-xs text-[#0b2249]">
                     U42909HR2026PTC140790
@@ -998,8 +998,7 @@ export default function SchoolsUniversitiesConstructionPage() {
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                     <span>
-                      Corporate HQ: Palm Court, Mehrauli Road, Gurugram,
-                      Haryana – 122007.
+                      Corporate HQ: SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017.
                     </span>
                   </li>
                 </ul>

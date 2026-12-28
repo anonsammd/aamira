@@ -167,7 +167,7 @@ export const PAGE_ARTICLE_TAGS: Record<string, string[]> = {
     "sco construction cost in gurgaon",
     "peb warehouse cost per sq ft imt manesar",
     "what is included in turnkey construction boq gurugram",
-    "palm court mehrauli road construction company",
+    "ansals corporate plaza palam vihar construction company",
     "best epc contractor in gurugram",
     "civil construction company in gurgaon",
     "pmc project management consultant gurugram",

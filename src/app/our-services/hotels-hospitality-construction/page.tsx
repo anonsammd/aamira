@@ -403,7 +403,7 @@ const FAQS = [
     question:
       "Can Aamira deliver destination wedding resorts outside major metro cities?",
     answer:
-      "Yes. From Palm Court, Gurugram, our 50+ team mobilizes across NCR, Haryana, Rajasthan, UP, Bihar, MP, Gujarat, and Pan-India. As turnkey luxury hotel and resort construction contractors India and a trusted banquet hall construction company, we design grading, monsoon drains, marquee pedestals, STP reuse, DG backup, and acoustic buffers separating lawns from guest villas.",
+      "Yes. From Ansal's Corporate Plaza, Palam Vihar, Gurugram, our 50+ team mobilizes across NCR, Haryana, Rajasthan, UP, Bihar, MP, Gujarat, and Pan-India. As turnkey luxury hotel and resort construction contractors India and a trusted banquet hall construction company, we design grading, monsoon drains, marquee pedestals, STP reuse, DG backup, and acoustic buffers separating lawns from guest villas.",
   },
   {
     question:
@@ -647,7 +647,7 @@ export default function HotelsHospitalityConstructionPage() {
                     Corporate HQ
                   </span>
                   <span className="font-semibold text-white">
-                    Palm Court, Gurugram
+                    Ansal's Corporate Plaza, Palam Vihar, Gurugram
                   </span>
                 </div>
                 <div>

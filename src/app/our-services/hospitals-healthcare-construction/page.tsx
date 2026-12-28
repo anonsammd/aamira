@@ -509,7 +509,7 @@ const REGIONAL_CORRIDORS = [
   {
     region: "North India & Delhi NCR",
     cities: "Gurugram • New Delhi • Faridabad • Ghaziabad • Noida • Lucknow • Haryana",
-    copy: "Headquartered at Palm Court, Mehrauli Road, Gurugram, Aamira Infraventure leads acute-care hospital construction, phased expansions, and retrofits across Zone IV districts. Acting as NABH compliant multi-specialty hospital construction contractors, our permanent 50+ team handles urban barricading, night pours, NBC Fire Part 4 checks, and precision modular OT cleanroom and medical gas civil work India inside dense plots alongside trusted hospital construction company India supervision.",
+    copy: "Headquartered at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Aamira Infraventure leads acute-care hospital construction, phased expansions, and retrofits across Zone IV districts. Acting as NABH compliant multi-specialty hospital construction contractors, our permanent 50+ team handles urban barricading, night pours, NBC Fire Part 4 checks, and precision modular OT cleanroom and medical gas civil work India inside dense plots alongside trusted hospital construction company India supervision.",
   },
   {
     region: "West & Central India",
@@ -627,7 +627,7 @@ const FAQ_CATEGORIES = [
         question:
           "Does Aamira Infraventure build both regional multi-specialty hospitals and expansion wings?",
         answer:
-          "Yes. From our Gurugram HQ (Palm Court, Mehrauli Road), Aamira Infraventure Private Limited (CIN U42909HR2026PTC140790; evolved from MR Infratech Projects, Est. 2018) builds new multi-storey hospitals and phased clinical expansions across India—backed by completed UG+6 Aurangabad and G+3 Gopalganj hospitals plus ongoing G+5 Dehri-on-Son execution in Bihar.",
+          "Yes. From our Gurugram HQ (Ansal's Corporate Plaza, Palam Vihar), Aamira Infraventure Private Limited (CIN U42909HR2026PTC140790; evolved from MR Infratech Projects, Est. 2018) builds new multi-storey hospitals and phased clinical expansions across India—backed by completed UG+6 Aurangabad and G+3 Gopalganj hospitals plus ongoing G+5 Dehri-on-Son execution in Bihar.",
       },
       {
         question:
@@ -819,7 +819,7 @@ export default function HospitalsHealthcareConstructionPage() {
                     U42909HR2026PTC140790) and led by Founder Mr. Manish Kumar Rai (14+ years civil
                     and PEB experience), our 50+ member permanent workforce has delivered completed
                     UG+6 and G+3 hospitals in Bihar alongside an ongoing G+5 repeat healthcare
-                    mandate—mobilized directly from Palm Court, Mehrauli Road, Gurugram.
+                    mandate—mobilized directly from SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram.
                   </p>
 
                   <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -1632,7 +1632,7 @@ export default function HospitalsHealthcareConstructionPage() {
               <div>
                 <div className="text-sm font-semibold text-white">Pan-India Reach</div>
                 <p className="mt-1 text-xs text-slate-300">
-                  HQ Palm Court, Mehrauli Road, Gurugram (CIN U42909HR2026PTC140790) mobilizing
+                  HQ SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram (CIN U42909HR2026PTC140790) mobilizing
                   across Delhi NCR, Bihar, UP, Haryana, Rajasthan, and pan-India corridors.
                 </p>
               </div>
@@ -1709,7 +1709,7 @@ export default function HospitalsHealthcareConstructionPage() {
                   Evolved from MR Infratech Projects (Est. 2018) • CIN U42909HR2026PTC140790
                 </p>
                 <p className="mt-1">
-                  7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007
+                  SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017
                 </p>
                 <p className="mt-2 font-semibold text-[#0b2249]">
                   {COMPANY.phoneDisplay} • {COMPANY.emailPrimary}

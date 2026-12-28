@@ -56,7 +56,7 @@ export const metadata = buildMetadata({
     "best PEB warehouse and FM2 flooring builders in IMT Manesar",
     "GMDA DTCP HSVP MCG approved construction contractor Gurugram",
     "Seismic Zone IV RCC building contractor Haryana",
-    "Aamira Infraventure Palm Court Gurugram",
+    "Aamira Infraventure Ansal's Corporate Plaza, Palam Vihar Gurugram",
   ],
 });
 
@@ -65,7 +65,7 @@ const DISPATCH_METRICS = [
     value: 14,
     suffix: "+",
     label: "Years Leadership Experience",
-    detail: "Led by Mr. Manish Kumar Rai from Palm Court HQ",
+    detail: "Led by Mr. Manish Kumar Rai from Ansal's Corporate Plaza, Palam Vihar HQ",
   },
   {
     value: 10,
@@ -83,7 +83,7 @@ const DISPATCH_METRICS = [
     value: 100,
     suffix: "%",
     label: "Pan-India Dispatch Ready",
-    detail: "Headquartered in Gurugram, Haryana – 122007",
+    detail: "Headquartered in Gurugram, Haryana – 122017",
   },
 ];
 
@@ -525,8 +525,8 @@ const GURUGRAM_ENGINEERING_LEDGER = [
     "SCO corners choose the best turnkey SCO and corporate office EPC contractors in Gurugram.",
     "Service decks adapt the best PEB warehouse and FM2 flooring builders in IMT Manesar.",
   ]},
-  { tag: "Palm Court HQ", lines: [
-    "Mehrauli Road hosts the best construction company in Gurugram.",
+  { tag: "Ansal's Corporate Plaza, Palam Vihar HQ", lines: [
+    "Ansal's Corporate Plaza, Palam Vihar hosts the best construction company in Gurugram.",
     "Local leads direct the best commercial contractor in Gurgaon.",
     "50+ workers power the best warehouse builders in Gurugram.",
     "Single managers guide the best turnkey SCO and corporate office EPC contractors in Gurugram.",
@@ -694,7 +694,7 @@ const GURUGRAM_ENGINEERING_LEDGER = [
     "Flat aisles verify the best PEB warehouse and FM2 flooring builders in IMT Manesar.",
   ]},
   { tag: "Direct Desk", lines: [
-    "Call Palm Court for the best construction company in Gurugram.",
+    "Call Ansal's Corporate Plaza, Palam Vihar for the best construction company in Gurugram.",
     "Brief engineers at the best commercial contractor in Gurgaon.",
     "Scope logistics with the best warehouse builders in Gurugram.",
     "Plan SCO plots with the best turnkey SCO and corporate office EPC contractors in Gurugram.",
@@ -739,7 +739,7 @@ const GURUGRAM_FAQS = [
   {
     question: "Why is Aamira Infraventure the best construction company in Gurugram?",
     answer:
-      "Headquartered at 7th Floor, 703, Palm Court, Mehrauli Road, Gurugram – 122007 (CIN: U42909HR2026PTC140790), we combine 14+ years of leadership experience, a 50+ member workforce, Seismic Zone IV engineering, and single-point EPC delivery.",
+      "Headquartered at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017 (CIN: U42909HR2026PTC140790), we combine 14+ years of leadership experience, a 50+ member workforce, Seismic Zone IV engineering, and single-point EPC delivery.",
   },
   {
     question: "How do I evaluate the best commercial contractor in Gurgaon?",
@@ -779,7 +779,7 @@ const GURUGRAM_FAQS = [
   {
     question: "Where is your Gurugram office located?",
     answer:
-      "Corporate HQ: 7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007. Hours: Mon - Sat: 11:00 AM - 8:00 PM. Call +91 98525-90489.",
+      "Corporate HQ: SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017. Hours: Mon - Sat: 11:00 AM - 8:00 PM. Call +91 98525-90489.",
   },
   {
     question: "Do you offer PMC consultancy and landowner partnerships?",
@@ -882,7 +882,7 @@ export default function GurugramLocationPage() {
               <div className="flex flex-wrap items-center gap-2.5">
                 <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/45 bg-[#d4af37]/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-[#e6c86b]">
                   <span className="h-2 w-2 rounded-full bg-[#d4af37]" />
-                  Corporate HQ · Palm Court, Mehrauli Road
+                  Corporate HQ · Ansal's Corporate Plaza, Palam Vihar
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-200">
                   Seismic Zone IV · IS 1893 &amp; IS 13920
@@ -935,7 +935,7 @@ export default function GurugramLocationPage() {
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                   <span>
                     <strong className="block text-white">HQ Address</strong>
-                    Palm Court, Mehrauli Road, Gurugram – 122007
+                    SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017
                   </span>
                 </div>
                 <div className="flex items-start gap-2">
@@ -1033,7 +1033,7 @@ export default function GurugramLocationPage() {
             <div className="space-y-5 lg:col-span-5">
               <span className="inline-flex items-center gap-2 rounded-full border border-[#d4af37]/50 bg-[#d4af37]/10 px-3.5 py-1 text-[11px] font-bold uppercase tracking-widest text-[#9a6e04]">
                 <Compass className="h-3.5 w-3.5" />
-                Palm Court Dispatch Architecture
+                Ansal's Corporate Plaza, Palam Vihar Dispatch Architecture
               </span>
               <h2 className="font-display text-3xl font-semibold leading-tight text-[#0b2249] sm:text-4xl">
                 Built on Local Accountability, Engineering Rigor &amp; Single-Point
@@ -1072,7 +1072,7 @@ export default function GurugramLocationPage() {
                   <div className="flex justify-between gap-4 border-b border-[#e2dfd7] pb-2">
                     <dt className="font-medium text-slate-600">Corporate Office</dt>
                     <dd className="text-right text-xs font-semibold text-[#0b2249]">
-                      Palm Court, Mehrauli Road, 122007
+                      Ansal's Corporate Plaza, Palam Vihar, 122017
                     </dd>
                   </div>
                   <div className="flex justify-between gap-4">
@@ -1087,7 +1087,7 @@ export default function GurugramLocationPage() {
 
             <div className="space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base lg:col-span-7">
               <p>
-                Aamira Infraventure operates from Palm Court as the{" "}
+                Aamira Infraventure operates from Ansal's Corporate Plaza, Palam Vihar as the{" "}
                 best construction company in Gurugram, uniting
                 structural supervision, quantity surveying, and EHS governance.
                 We combine capability as the{" "}
@@ -1224,7 +1224,7 @@ export default function GurugramLocationPage() {
               Cross-Corridor Dispatch Across Haryana
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-slate-200">
-              Our Palm Court HQ links NH-48, MG Road, Golf Course Extension, and
+              Our Ansal's Corporate Plaza, Palam Vihar HQ links NH-48, MG Road, Golf Course Extension, and
               Pataudi Road—serving clients as the{" "}
               best warehouse builders in Gurugram, the{" "}
               
@@ -1872,7 +1872,7 @@ export default function GurugramLocationPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════════════
-          10. EMBEDDED QUOTE FORM & PALM COURT HQ DISPATCH DESK
+          10. EMBEDDED QUOTE FORM & ANSAL'S CORPORATE PLAZA HQ DISPATCH DESK
          ═══════════════════════════════════════════════════════════════════════ */}
       <section
         id="gurugram-quote-desk"
@@ -1903,7 +1903,7 @@ export default function GurugramLocationPage() {
                 
                   best PEB warehouse and FM2 flooring builders in IMT Manesar
                 
-                , our Palm Court desk responds within one business day.
+                , our Ansal's Corporate Plaza, Palam Vihar desk responds within one business day.
               </p>
 
               <div className="space-y-4 rounded-3xl border border-[#e2dfd7] bg-white p-6 shadow-sm">
@@ -2030,7 +2030,7 @@ export default function GurugramLocationPage() {
       <SharedCTA
         eyebrow="HEADQUARTERED IN GURUGRAM · BUILDING PAN-INDIA"
         heading="Partner With Aamira Infraventure in Gurugram & IMT Manesar"
-        description="Speak directly with our Palm Court, Mehrauli Road engineering desk for commercial contracting, turnkey SCO & corporate office EPC, PEB warehouses, and TR34 FM2 industrial flooring."
+        description="Speak directly with our Ansal's Corporate Plaza, Palam Vihar engineering desk for commercial contracting, turnkey SCO & corporate office EPC, PEB warehouses, and TR34 FM2 industrial flooring."
         primaryLabel="Request Project Quote"
         primaryHref="#gurugram-quote-desk"
         secondaryLabel="Explore Partnerships"

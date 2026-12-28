@@ -821,7 +821,7 @@ const FAQS = [
     question:
       "Can an owner engage Aamira Infraventure across multiple states in India?",
     answer:
-      "Yes. From Palm Court, Mehrauli Road, Gurugram, our 50+ staff delivers Pan-India projects as single window design and build EPC contractors India and a fixed price turnkey civil and MEP contractor India across NCR, UP, Bihar, Rajasthan, and Gujarat.",
+      "Yes. From SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, our 50+ staff delivers Pan-India projects as single window design and build EPC contractors India and a fixed price turnkey civil and MEP contractor India across NCR, UP, Bihar, Rajasthan, and Gujarat.",
   },
   {
     question:
@@ -1013,7 +1013,7 @@ export default function DesignAndBuildPage() {
                     One Deed. One Schedule. Zero Interface Gaps.
                   </p>
                   <p className="text-xs text-slate-200">
-                    HQ: Palm Court, Mehrauli Road, Gurugram · CIN{" "}
+                    HQ: SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram · CIN{" "}
                     {COMPANY.cin}
                   </p>
                 </div>

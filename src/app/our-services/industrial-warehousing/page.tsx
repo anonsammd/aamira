@@ -783,7 +783,7 @@ const FAQS = [
     question:
       "How can industrial promoters request an engineering proposal from Aamira Infraventure?",
     answer:
-      "Share plot city, clear-span height, crane tonnage, racking load, dock count, and slab schedule via the RFQ desk below or call Palm Court, Mehrauli Road, Gurugram. Mr. Manish Kumar Rai and our team respond as your warehouse construction company India, PEB company in India, factory construction contractor, turnkey PEB warehouse and logistics park EPC contractors India, and TR34 FM2 laser screed superflat industrial flooring contractor.",
+      "Share plot city, clear-span height, crane tonnage, racking load, dock count, and slab schedule via the RFQ desk below or call SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram. Mr. Manish Kumar Rai and our team respond as your warehouse construction company India, PEB company in India, factory construction contractor, turnkey PEB warehouse and logistics park EPC contractors India, and TR34 FM2 laser screed superflat industrial flooring contractor.",
   },
 ];
 
@@ -1056,8 +1056,7 @@ export default function IndustrialWarehousingPage() {
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                     <span>
-                      CIN: U42909HR2026PTC140790 • Palm Court, Mehrauli Road,
-                      Gurugram.
+                      CIN: U42909HR2026PTC140790 • SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">

@@ -375,7 +375,7 @@ const DELHI_CORRIDORS = [
     authorities: "MCD · DFS · AAI · CAQM",
     landmark: "The Grand Dreams (GD Hotel, Kapashera — Ongoing)",
     description:
-      "Delhi's hospitality gateway linking IGI Airport and Gurugram runs on aviation-aware cranes, deep basements, and acoustic ballrooms. Located minutes away on Mehrauli Road, the best hotel construction company in Delhi delivers active Kapashera framing for AroraCrest Holdings. Promoters needing the best turnkey hotel and banquet construction contractors in Delhi rely on this corridor proof.",
+      "Delhi's hospitality gateway linking IGI Airport and Gurugram runs on aviation-aware cranes, deep basements, and acoustic ballrooms. Located minutes away in Palam Vihar, the best hotel construction company in Delhi delivers active Kapashera framing for AroraCrest Holdings. Promoters needing the best turnkey hotel and banquet construction contractors in Delhi rely on this corridor proof.",
     idealFor:
       "Luxury hotels and grand banquets built by the best turnkey hotel and banquet construction contractors in Delhi.",
   },
@@ -503,7 +503,7 @@ const DELHI_FAQS = [
     question:
       "Why does Gurugram headquarters proximity help the best civil contractor in New Delhi?",
     answer:
-      "Located on Mehrauli Road in Gurugram near NH-48, the best civil contractor in New Delhi reaches Kapashera and South Delhi sites rapidly for structural sign-offs and client walkthroughs.",
+      "Located in Palam Vihar in Gurugram near NH-48, the best civil contractor in New Delhi reaches Kapashera and South Delhi sites rapidly for structural sign-offs and client walkthroughs.",
   },
   {
     question:
@@ -1039,7 +1039,7 @@ export default function DelhiLocationPage() {
               </p>
 
               <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">
-                Headquartered on Mehrauli Road in Gurugram near NH-48, we pair
+                Headquartered in Palam Vihar in Gurugram near NH-48, we pair
                 the{" "}
                 <span className="font-medium text-[#0b2249]">
                   best civil contractor in New Delhi

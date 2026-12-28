@@ -958,8 +958,7 @@ export default function ResidentialHighStreetsPage() {
             At Aamira Infraventure Private Limited (evolved from MR Infratech
             Projects, est. 2018; CIN {COMPANY.cin}), our permanent engineers treat
             vertical zoning as a coordinated civil, acoustic, and MEP discipline.
-            Operating from our Gurugram corporate office at Palm Court, Mehrauli
-            Road, our apartment construction contractor division integrates
+            Operating from our Gurugram corporate office at SF-328, Tower A, Ansal&apos;s Corporate Plaza, Palam Vihar, Gurugram – 122017, our apartment construction contractor division integrates
             seismic Zone-IV frame design, verified waterproofing ponding
             registers, and RERA-aligned milestone tracking. Both residential high
             street and mixed-use tower builders India engagements and boutique

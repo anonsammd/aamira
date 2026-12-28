@@ -497,7 +497,7 @@ export default function MallsRetailConstructionPage() {
               </p>
 
               <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
-                Headquartered at Palm Court, Gurugram under Founder &amp;
+                Headquartered at Ansal's Corporate Plaza, Palam Vihar, Gurugram under Founder &amp;
                 Director {COMPANY.leadership.name} (
                 {COMPANY.leadership.experience} experience), our 50+ member
                 workforce delivers as{" "}

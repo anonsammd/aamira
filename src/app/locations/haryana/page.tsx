@@ -131,7 +131,7 @@ const CORRIDOR_DEEP_CARDS = [
     title: "NH-48 Expressway Belt: Gurugram, IMT Manesar, Dharuhera & Bawal",
     subtitle: "HQ Corporate, Auto & Logistics Spine",
     paragraphs: [
-      `Operating from Palm Court in Gurugram keeps Aamira Infraventure positioned along Haryana's flagship expressway. Promoters planning plots from IMT Manesar to Bawal evaluate the ${K1} on supervision rigor and single-point coordination. Rapid civil work preserves tight investment timelines.`,
+      `Operating from Ansal's Corporate Plaza, Palam Vihar in Gurugram keeps Aamira Infraventure positioned along Haryana's flagship expressway. Promoters planning plots from IMT Manesar to Bawal evaluate the ${K1} on supervision rigor and single-point coordination. Rapid civil work preserves tight investment timelines.`,
       `Automotive OEMs and logistics parks engage the ${K2} for clear-span halls paired with recessed docks. High-bay racking makes the ${K3} essential for crane girders, bracing, and leak-proof standing-seam roofing.`,
       `HSIIDC plots require aligned setbacks, fire tanks, and drainage profiles. Appointing the ${K4} eliminates delays between footings and steel erection. Urban parcels also demand the ${K5} for deep basements, clinics, and utility mains under live traffic.`,
       `Whether building an engineering plant in Dharuhera or a multi-level office near Gurugram, owners compare the ${K1} against the ${K2} and the ${K3} on transparent BOQs, mill test certificates, and daily safety logs.`,
@@ -515,7 +515,7 @@ const PIPELINE_QA_NOTES = [
 const FAQS = [
   {
     question: `Why choose Aamira Infraventure as the ${K1}?`,
-    answer: `Headquartered in Gurugram (Palm Court, Mehrauli Road) with a 50+ member workforce led by Founder & Director Mr. Manish Kumar Rai (14+ years experience), Aamira evolved from MR Infratech Projects (Est. 2018) to deliver RCC, PEB, FM2 slabs, pipelines, hospitals, and hotels with transparent QA/EHS discipline expected from the ${K1}.`,
+    answer: `Headquartered in Gurugram (Ansal's Corporate Plaza, Palam Vihar) with a 50+ member workforce led by Founder & Director Mr. Manish Kumar Rai (14+ years experience), Aamira evolved from MR Infratech Projects (Est. 2018) to deliver RCC, PEB, FM2 slabs, pipelines, hospitals, and hotels with transparent QA/EHS discipline expected from the ${K1}.`,
   },
   {
     question: `Which Haryana corridors do the ${K2} cover from Gurugram HQ?`,
@@ -575,7 +575,7 @@ const FAQS = [
   },
   {
     question: `How can I contact the ${K1} Gurugram HQ for a quote?`,
-    answer: `Visit 7th Floor, 703, Palm Court, Mehrauli Road, Gurugram – 122007 (Mon–Sat, 11:00 AM–8:00 PM), call ${COMPANY.phoneDisplay}, or email ${COMPANY.emailPrimary} to brief the ${K1} engineering desk directly.`,
+    answer: `Visit SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017 (Mon–Sat, 11:00 AM–8:00 PM), call ${COMPANY.phoneDisplay}, or email ${COMPANY.emailPrimary} to brief the ${K1} engineering desk directly.`,
   },
   {
     question: `Do the ${K2} build internal concrete roads and fire-tender aprons?`,
@@ -1052,7 +1052,7 @@ export default function HaryanaLocationPage() {
                   Hub 01 • Corporate HQ
                 </span>
                 <span className="text-[11px] font-semibold uppercase tracking-wider text-[#e6c86b]">
-                  Palm Court, Gurugram
+                  Ansal's Corporate Plaza, Palam Vihar, Gurugram
                 </span>
               </div>
               <h3 className="mt-4 font-display text-2xl font-semibold text-white">

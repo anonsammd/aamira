@@ -518,7 +518,7 @@ const RETROFIT_CORRIDORS = [
   {
     region: "Delhi NCR & Gurugram Core",
     cities: "Gurugram • New Delhi • Noida • Greater Noida",
-    text: "Headquartered at Palm Court, Mehrauli Road, Gurugram, our building renovation company deploys NDT crews and night-shift teams across Zone IV commercial towers. Backed by completed HSBC Bank vault execution at Lajpat Nagar, we act as a trusted structural retrofitting contractor and commercial renovation contractor for live-site commercial building renovation and expansion India—and mobilize industrial warehouse FM2 flooring rehabilitation and polish across NCR hubs.",
+    text: "Headquartered at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, our building renovation company deploys NDT crews and night-shift teams across Zone IV commercial towers. Backed by completed HSBC Bank vault execution at Lajpat Nagar, we act as a trusted structural retrofitting contractor and commercial renovation contractor for live-site commercial building renovation and expansion India—and mobilize industrial warehouse FM2 flooring rehabilitation and polish across NCR hubs.",
   },
   {
     region: "UP & Haryana Logistics Belt",
@@ -678,7 +678,7 @@ const FAQS = [
     question:
       "How early should we engage Aamira Infraventure for Pan-India renovation or expansion planning?",
     answer:
-      "Engaging our HQ team at Palm Court, Mehrauli Road, Gurugram during early feasibility saves significant rework. Early diagnostic walks allow our commercial renovation contractor and structural retrofitting contractor engineers to run NDT baselines, map hidden utilities, verify access constraints, and phase live-site commercial building renovation and expansion India around seasonal sales peaks, academic calendars, or dispatch schedules.",
+      "Engaging our HQ team at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram during early feasibility saves significant rework. Early diagnostic walks allow our commercial renovation contractor and structural retrofitting contractor engineers to run NDT baselines, map hidden utilities, verify access constraints, and phase live-site commercial building renovation and expansion India around seasonal sales peaks, academic calendars, or dispatch schedules.",
   },
   {
     question:
@@ -780,7 +780,7 @@ export default function RenovationAndExpansionPage() {
                 U42909HR2026PTC140790) and led by Founder Mr. Manish Kumar Rai with 14+ years of
                 hands-on civil and PEB execution, we serve commercial landlords, logistics operators,
                 banks, and institutions as an accountable commercial renovation contractor operating
-                from Palm Court, Mehrauli Road, Gurugram across India.
+                from SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram across India.
               </p>
 
               <div className="flex flex-wrap gap-2 pt-1">
@@ -966,7 +966,7 @@ export default function RenovationAndExpansionPage() {
                 <div className="flex justify-between gap-3">
                   <dt className="text-slate-500">Corporate HQ</dt>
                   <dd className="text-right font-medium text-slate-700">
-                    Palm Court, Mehrauli Road, Gurugram
+                    SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram
                   </dd>
                 </div>
               </dl>
@@ -1870,7 +1870,7 @@ export default function RenovationAndExpansionPage() {
               <div className="mt-5 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 text-xs text-slate-700">
                 <div className="font-semibold text-[#0b2249]">Direct Engineering Desk</div>
                 <p className="mt-1">
-                  7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007
+                  SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017
                 </p>
                 <p className="mt-1 font-medium text-[#0b2249]">
                   {COMPANY.phoneDisplay} • {COMPANY.emailPrimary}

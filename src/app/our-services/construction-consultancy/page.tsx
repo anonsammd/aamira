@@ -705,7 +705,7 @@ const ADVISORY_FAQS = [
     question:
       "Can we appoint independent civil engineering PMC services India across Tier-2 and Tier-3 cities?",
     answer:
-      "Yes. From Palm Court, Mehrauli Road, Gurugram, our independent civil engineering PMC services India and project management consultant desk serves NCR, Haryana, UP, Bihar, Rajasthan, Gujarat, and adjoining belts.",
+      "Yes. From SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, our independent civil engineering PMC services India and project management consultant desk serves NCR, Haryana, UP, Bihar, Rajasthan, Gujarat, and adjoining belts.",
   },
   {
     question:
@@ -1146,7 +1146,7 @@ export default function ConstructionConsultancyPage() {
                   Corporate Office
                 </p>
                 <p className="mt-1 leading-relaxed">
-                  Palm Court, Mehrauli Road, Gurugram, Haryana – 122007
+                  SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017
                 </p>
                 <p className="mt-2 font-mono text-[10px] text-slate-300">
                   CIN: {COMPANY.cin}
@@ -2088,7 +2088,7 @@ export default function ConstructionConsultancyPage() {
               <div className="rounded-2xl border border-[#d4af37]/40 bg-[#f8f7f3] p-5 text-xs leading-relaxed text-slate-700 sm:text-sm">
                 <p>
                   Every advisory mandate is supervised personally from our
-                  Gurugram headquarters at Palm Court, Mehrauli Road by{" "}
+                  Gurugram headquarters at Ansal's Corporate Plaza, Palam Vihar by{" "}
                   <strong className="text-[#0b2249]">
                     {COMPANY.leadership.name}
                   </strong>{" "}

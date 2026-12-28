@@ -88,7 +88,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
     badge: "Corporate Headquarters • Seismic Zone IV",
     seoTitle: "Turnkey Construction Company in Gurugram | Aamira Infra",
     seoDescription:
-      "Headquartered in Gurugram (Palm Court, Mehrauli Rd). Turnkey commercial, hospital, hotel, PEB warehouse & FM2 flooring contractors across Gurgaon.",
+      "Headquartered in Gurugram (SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, 122017). Turnkey commercial, hospital, hotel, PEB warehouse & FM2 flooring contractors across Gurgaon.",
     primaryKeyword: "turnkey construction company in Gurugram",
     secondaryKeywords: [
       "civil construction contractors in Gurgaon",
@@ -100,20 +100,20 @@ const EXISTING_LOCATIONS: LocationData[] = [
     ],
     h1: "Turnkey Construction Company in Gurugram (Gurgaon)",
     heroSummary:
-      "Headquartered at Palm Court on Mehrauli Road, Aamira Infraventure executes commercial high streets, hospitals, luxury hotels, PEB warehouses, and Design & Build EPC projects across Gurugram, IMT Manesar, Udyog Vihar, and Sohna Road.",
+      "Headquartered at Ansal's Corporate Plaza in Palam Vihar, Aamira Infraventure executes commercial high streets, hospitals, luxury hotels, PEB warehouses, and Design & Build EPC projects across Gurugram, IMT Manesar, Udyog Vihar, and Sohna Road.",
     heroImage: "/images/team/our-strength-team.jpg",
     heroImageAlt:
       "Aamira Infraventure engineering and civil construction workforce serving Gurugram and Delhi NCR",
     geoAnswerBlock:
-      "Aamira Infraventure Private Limited is a Gurugram-headquartered turnkey construction company (Palm Court, Mehrauli Road, Gurugram – 122007) serving corporate, healthcare, hospitality, and industrial clients across Gurgaon, IMT Manesar, Udyog Vihar, and Delhi NCR. Evolved from MR Infratech Projects (Est. 2018), the 50+ member team executes Design & Build EPC, RCC/PEB structures, TR34 FM2 flooring, and PMC consultancy under one roof.",
+      "Aamira Infraventure Private Limited is a Gurugram-headquartered turnkey construction company (SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017) serving corporate, healthcare, hospitality, and industrial clients across Gurgaon, IMT Manesar, Udyog Vihar, and Delhi NCR. Evolved from MR Infratech Projects (Est. 2018), the 50+ member team executes Design & Build EPC, RCC/PEB structures, TR34 FM2 flooring, and PMC consultancy under one roof.",
     editorialTitle: "Why Developers & Corporates Choose Our Gurugram Engineering Desk",
     editorialParagraphs: [
       "Building in Gurugram demands speed, zero-ambiguity BOQ pricing, and strict compliance with HSVP, GMDA, and DTCP norms. Whether a landowner is developing a high-street SCO plaza on Golf Course Extension Road or a logistics promoter is erecting a clear-span PEB warehouse in IMT Manesar, fragmented contracting leads to basement seepage, MEP clashes, and costly handover delays.",
-      "From our headquarters at 7th Floor, 703, Palm Court, Mehrauli Road, our director-led civil engineering team coordinates directly with structural consultants, soil labs, RMC batching plants, and fire-safety liaisons across Gurgaon. Every superstructure is detailed for Seismic Zone-IV ductile performance (IS 1893 & IS 13920) with third-party concrete cube verification and mill-certified Fe-550D reinforcement.",
+      "From our headquarters at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, our director-led civil engineering team coordinates directly with structural consultants, soil labs, RMC batching plants, and fire-safety liaisons across Gurgaon. Every superstructure is detailed for Seismic Zone-IV ductile performance (IS 1893 & IS 13920) with third-party concrete cube verification and mill-certified Fe-550D reinforcement.",
       "Beyond Gurugram city limits, our permanent workforce actively mobilizes as a best-in-class construction company for Delhi NCR and Pan-India commercial, hospital, hotel, and industrial builds—giving promoters single-window accountability from feasibility audit through snag-free commissioning.",
     ],
     highlights: [
-      { label: "HQ Office", value: "Palm Court", detail: "Mehrauli Road, Gurugram – 122007" },
+      { label: "HQ Office", value: "Ansal's Corporate Plaza, Palam Vihar", detail: "Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017" },
       { label: "Workforce", value: "50+", detail: "Permanent Engineers & Field Team" },
       { label: "Seismic Std", value: "Zone IV", detail: "IS 1893 / IS 13920 Ductile RCC" },
       { label: "Heritage", value: "2018+", detail: "Evolved from MR Infratech Projects" },
@@ -237,7 +237,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       {
         question: "Where is Aamira Infraventure's Gurugram corporate office located?",
         answer:
-          "Our corporate headquarters is at 7th Floor, 703, Palm Court, Mehrauli Road, Gurugram, Haryana – 122007, India. Office hours are Monday to Saturday, 11:00 AM – 8:00 PM.",
+          "Our corporate headquarters is at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017, India. Office hours are Monday to Saturday, 11:00 AM – 8:00 PM.",
       },
       {
         question: "What types of buildings does Aamira construct in Gurugram and IMT Manesar?",
@@ -252,7 +252,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       {
         question: "How quickly can your civil engineering team inspect a plot in Gurugram?",
         answer:
-          "Because our engineering desk is headquartered on Mehrauli Road, Gurugram, site visits across Gurgaon, Sohna Road, Dwarka Expressway, Udyog Vihar, and IMT Manesar can typically be scheduled within 24–48 business hours.",
+          "Because our engineering desk is headquartered in Palam Vihar, Gurugram, site visits across Gurgaon, Sohna Road, Dwarka Expressway, Udyog Vihar, and IMT Manesar can typically be scheduled within 24–48 business hours.",
       },
       {
         question: "Do you handle Haryana DTCP/MCG and Fire NOC technical drawing coordination?",
@@ -401,7 +401,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
         heading: "Managing Urban Construction Safely Under Delhi MCD, DDA & GRAP Rules",
         paragraphs: [
           "Executing a turnkey commercial building, luxury hotel, banquet hall, hospital, or structural renovation inside New Delhi requires far more than concrete and steel knowledge. Dense neighborhoods in South Delhi, West Delhi, Kapashera, Lajpat Nagar, Dwarka, and Okhla impose strict night-time heavy-vehicle entry windows, limited material-staging footprints, neighbor noise rules, and seasonal CAQM/GRAP dust-suppression mandates.",
-          "Our engineering team plans logistics before mobilization: green shade-net enclosures, covered aggregate storage, water sprinkling, wheel-wash bays, debris chutes, and documented construction-and-demolition (C&D) waste disposal. Because our corporate office sits on Mehrauli Road in Gurugram—minutes from the Delhi border—project directors inspect active Delhi sites rapidly and resolve municipal or sequencing bottlenecks immediately.",
+          "Our engineering team plans logistics before mobilization: green shade-net enclosures, covered aggregate storage, water sprinkling, wheel-wash bays, debris chutes, and documented construction-and-demolition (C&D) waste disposal. Because our corporate office sits in Palam Vihar in Gurugram—minutes from the Delhi border—project directors inspect active Delhi sites rapidly and resolve municipal or sequencing bottlenecks immediately.",
         ],
         bullets: [
           "Pre-coordinated RMC transit scheduling aligned with Delhi traffic restrictions to maintain continuous, cold-joint-free slab pours.",
@@ -458,7 +458,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       {
         question: "How close is your engineering team to New Delhi sites?",
         answer:
-          "Our corporate office on Mehrauli Road, Gurugram sits just minutes from the Delhi–Gurugram border (Kapashera/NH-48), enabling rapid daily engineering supervision across New Delhi.",
+          "Our corporate office in Palam Vihar, Gurugram sits just minutes from the Delhi–Gurugram border (Kapashera/NH-48), enabling rapid daily engineering supervision across New Delhi.",
       },
     ],
     areaServed: [
@@ -1261,13 +1261,13 @@ const EXISTING_LOCATIONS: LocationData[] = [
       "Aamira Infraventure Private Limited is a Haryana-registered turnkey construction and civil EPC company (CIN: U42909HR2026PTC140790), headquartered in Gurugram with completed 100mm DI water pipeline works in Faridabad. We execute commercial SCO plazas, hospitals, hotels, PEB factories, TR34 FM2 warehouses, and municipal utilities across Gurugram, Faridabad, IMT Manesar, Bawal, Sonipat, Panipat, and Hisar.",
     editorialTitle: "Home-State Execution Across Haryana's Industrial & Urban Corridors",
     editorialParagraphs: [
-      "As a Haryana-incorporated engineering company headquartered on Mehrauli Road in Gurugram, we know the state's construction ecosystem inside out—from HSVP and HSIIDC industrial plot norms to DTCP Haryana commercial bylaws and KMP Expressway logistics specifications.",
+      "As a Haryana-incorporated engineering company headquartered in Palam Vihar in Gurugram, we know the state's construction ecosystem inside out—from HSVP and HSIIDC industrial plot norms to DTCP Haryana commercial bylaws and KMP Expressway logistics specifications.",
       "Haryana's growth stretches far beyond NCR: manufacturing parks in IMT Bawal, IMT Manesar, Dharuhera, and Kharkhoda; textile and agro-industrial hubs in Panipat, Sonipat, and Ambala; and expanding healthcare and hospitality centers in Rohtak, Karnal, and Hisar. Our permanent 50+ member workforce mobilizes directly across every NH-48, NH-44, and KMP corridor.",
       "From completing Jal Jeevan Mission (JJM) 100mm DI water supply mains in Faridabad to delivering commercial high-street plazas, FM2 superflat floors, and multi-specialty hospitals, Aamira pairs institutional engineering rigor with transparent, locked-BOQ pricing.",
     ],
     highlights: [
       { label: "Registration", value: "Haryana", detail: "CIN: U42909HR2026PTC140790" },
-      { label: "HQ City", value: "Gurugram", detail: "Palm Court, Mehrauli Road" },
+      { label: "HQ City", value: "Gurugram", detail: "Ansal's Corporate Plaza, Palam Vihar" },
       { label: "Delivered", value: "Faridabad", detail: "JJM 100mm DI Water Pipeline" },
       { label: "Corridors", value: "HSIIDC", detail: "Manesar, Bawal, Kharkhoda & KMP" },
     ],
@@ -1657,7 +1657,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       {
         question: "How close is Aamira Infraventure to Bhiwadi and Neemrana?",
         answer:
-          "Our Gurugram corporate office on Mehrauli Road connects directly to NH-48, enabling rapid mobilization to Bhiwadi, Tapukara, Khushkhera, Neemrana, and Behror in roughly 1 to 2.5 hours.",
+          "Our Gurugram corporate office in Palam Vihar connects directly to NH-48, enabling rapid mobilization to Bhiwadi, Tapukara, Khushkhera, Neemrana, and Behror in roughly 1 to 2.5 hours.",
       },
       {
         question: "Do you build destination wedding hotels, resorts, and banquet halls in Rajasthan?",
