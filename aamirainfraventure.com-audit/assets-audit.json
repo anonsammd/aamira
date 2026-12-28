@@ -1,0 +1,155 @@
+{
+  "total_files": 53,
+  "raster_count": 51,
+  "total_raster_mb": 7.53,
+  "by_ext_mb": {
+    ".jpg": 6.71,
+    ".mp4": 1.81,
+    ".pdf": 3.65,
+    ".png": 0.82
+  },
+  "webp_or_avif_count": 0,
+  "corrupt_or_unidentified": [
+    {
+      "path": "images/services/construction-consultancy.jpg",
+      "kb": 3.4,
+      "ext": ".jpg",
+      "error": "cannot identify image file 'd:/aamirainfraventure/public\\\\images\\\\services\\\\construction-consultancy.jpg'",
+      "magic_hex": "3c21444f43545950452068746d6c3e0a"
+    }
+  ],
+  "extension_format_mismatches": [
+    {
+      "path": "images/services/design-and-build.jpg",
+      "ext": ".jpg",
+      "fmt": "AVIF",
+      "kb": 139.1,
+      "w": 1200,
+      "h": 1500
+    },
+    {
+      "path": "images/leadership/manish-rai.jpg",
+      "ext": ".jpg",
+      "fmt": "WEBP",
+      "kb": 51.8,
+      "w": 1086,
+      "h": 922
+    }
+  ],
+  "oversized_gt_300kb": [
+    {
+      "path": "images/services/malls.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 416.0,
+      "w": 1280,
+      "h": 1707
+    },
+    {
+      "path": "media/gd-hotel/gd-hotel-construction-03.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 323.7,
+      "w": 1599,
+      "h": 1134
+    },
+    {
+      "path": "images/projects/grand-dreams-site.png",
+      "ext": ".png",
+      "fmt": "PNG",
+      "kb": 319.5,
+      "w": 1082,
+      "h": 509
+    },
+    {
+      "path": "images/services/renovation-and-expansion.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 302.7,
+      "w": 1280,
+      "h": 960
+    }
+  ],
+  "top_10_largest": [
+    {
+      "path": "Aamira-Infraventure-Company-Profile.pdf",
+      "ext": ".pdf",
+      "fmt": null,
+      "kb": 3737.6,
+      "w": null,
+      "h": null
+    },
+    {
+      "path": "media/gd-hotel/gd-hotel-construction-progress.mp4",
+      "ext": ".mp4",
+      "fmt": null,
+      "kb": 1857.2,
+      "w": null,
+      "h": null
+    },
+    {
+      "path": "images/services/malls.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 416.0,
+      "w": 1280,
+      "h": 1707
+    },
+    {
+      "path": "media/gd-hotel/gd-hotel-construction-03.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 323.7,
+      "w": 1599,
+      "h": 1134
+    },
+    {
+      "path": "images/projects/grand-dreams-site.png",
+      "ext": ".png",
+      "fmt": "PNG",
+      "kb": 319.5,
+      "w": 1082,
+      "h": 509
+    },
+    {
+      "path": "images/services/renovation-and-expansion.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 302.7,
+      "w": 1280,
+      "h": 960
+    },
+    {
+      "path": "images/projects/shalyam-hospital.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 276.4,
+      "w": 1440,
+      "h": 1440
+    },
+    {
+      "path": "media/gd-hotel/gd-hotel-construction-04.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 264.6,
+      "w": 1599,
+      "h": 1134
+    },
+    {
+      "path": "media/gd-hotel/gd-hotel-construction-06.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 251.3,
+      "w": 1599,
+      "h": 1134
+    },
+    {
+      "path": "images/projects/di-pipeline.jpg",
+      "ext": ".jpg",
+      "fmt": "JPEG",
+      "kb": 236.6,
+      "w": 960,
+      "h": 1280
+    }
+  ]
+}

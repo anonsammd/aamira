@@ -1,0 +1,283 @@
+{
+  "summary": {
+    "health_score": 71,
+    "audit_mode": "Live Python Audit (claude-seo scripts + full 56-URL crawl + Pillow asset audit + Playwright screenshots)",
+    "audit_date": "2026-12-26",
+    "business_type": "Pan-India B2B Construction, Turnkey Design & Build EPC & Civil Infrastructure Contractor (HQ: Gurugram, Haryana)",
+    "total_urls_audited": 56,
+    "top_findings": [
+      "[Critical] public/images/services/construction-consultancy.jpg is a 3.4 KB HTML document (<!DOCTYPE html>), not a valid JPEG image.",
+      "[High] http://aamirainfraventure.com/ returns HTTP 200 OK instead of 301 redirecting to https://, breaking HSTS preload eligibility.",
+      "[High] 56/56 live pages hardcode og:type=\"article\" and stuff up to 108 <meta keywords> & 108 article:tag tags (avg 29.0/page), causing <head> > 60 children on every page (168 on /).",
+      "[High] 28/56 pages have <title> > 60 chars (up to 116 on /) and 26/56 have <meta description> > 160 chars (up to 298 on /).",
+      "[High] Heavy HTML payloads (up to 508.6 KB) and slow edge responses (avg 1,165 ms, max 6,208 ms on /our-services/renovation-and-expansion); preload_check scored 50/100."
+    ],
+    "quick_wins": [
+      "Replace corrupt public/images/services/construction-consultancy.jpg with a real compressed WebP/JPEG photo and fix .jpg extension mismatches on design-and-build.jpg (AVIF) and manish-rai.jpg (WEBP).",
+      "Enable Cloudflare 'Always Use HTTPS' (301 http:// -> https://) and add a DNS record + redirect for www.aamirainfraventure.com.",
+      "Fix openGraph.type to default to 'website' and trim <meta keywords> / article:tag stuffing so <head> stays lean (< 60 children).",
+      "Add fetchpriority=\"high\" on the LCP hero image and consider <script type=\"speculationrules\"> for prefetch/prerender on top routes.",
+      "Trim titles to <= 60 chars and descriptions to <= 158 chars on /, /locations, /our-services, /turnkey-civil-infrastructure-india, and location/project pages."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 70,
+      "weight": 0.22,
+      "what_works": [
+        "56/56 sitemap URLs return HTTP 200 OK with zero canonical mismatches.",
+        "TLS 1.3 (TLS_AES_256_GCM_SHA384, Google Trust Services WE1) verified with 51 days until expiry (2027-02-16).",
+        "Valid robots.txt (200 OK) declares https://aamirainfraventure.com/sitemap.xml (200 OK, valid urlset).",
+        "Real HTTP 404 Not Found returned for unknown URLs (no soft-404 catch-all).",
+        "Strong security headers live: HSTS (max-age=63072000; includeSubDomains; preload), X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN, Referrer-Policy, Permissions-Policy."
+      ],
+      "findings": [
+        {
+          "title": "HTTP does not redirect to HTTPS (breaks HSTS preload)",
+          "severity": "High",
+          "description": "Verified via transport_check.py and curl: http://aamirainfraventure.com/ returns HTTP/1.1 200 OK instead of 301 redirecting to https://aamirainfraventure.com/. This also fails HSTS preload requirements.",
+          "recommendation": "Enable 'Always Use HTTPS' in Cloudflare SSL/TLS Edge Certificates settings so every HTTP request gets a single-hop 301 to HTTPS."
+        },
+        {
+          "title": "www.aamirainfraventure.com does not resolve",
+          "severity": "Info",
+          "description": "DNS resolution failed for www.aamirainfraventure.com ([Errno 11001] getaddrinfo failed).",
+          "recommendation": "Add a proxied A/CNAME record for www pointing to the apex domain and add a Cloudflare Redirect Rule (301) from www to https://aamirainfraventure.com."
+        },
+        {
+          "title": "Missing Content-Security-Policy (CSP) header",
+          "severity": "Low",
+          "description": "transport_check.py confirmed no Content-Security-Policy header is sent on live responses.",
+          "recommendation": "Add a Report-Only CSP first in next.config.ts, verify no blocked scripts/fonts/analytics, then enforce."
+        },
+        {
+          "title": "x-powered-by: Next.js exposed on 404 responses",
+          "severity": "Low",
+          "description": "Live 404 probe revealed x-powered-by: Next.js header.",
+          "recommendation": "Set poweredByHeader: false in next.config.ts."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 82,
+      "weight": 0.23,
+      "what_works": [
+        "content_quality.py scored 90/100 overall (filler_score: 0, ai_pattern_score: 0, information_density: 1.0).",
+        "Average 2,656 words per page across all 56 live URLs; zero thin pages except /terms-of-service (353 words).",
+        "Strong E-E-A-T: registered legal entity (CIN U42909HR2026PTC140790), named Founder & Director, physical Gurugram offices, real site photography, named case studies."
+      ],
+      "findings": [
+        {
+          "title": "Repetition flag from content_quality.py (score 65)",
+          "severity": "Medium",
+          "description": "Homepage triggered the 'repetitive' flag (45,478 tokens, 1,681 unique tokens) driven by repeated service/city keywords and duplicated header/dropdown/carousel labels.",
+          "recommendation": "Trim repetitive keyword phrases in meta tags/copy and reduce redundant DOM label duplication."
+        },
+        {
+          "title": "Entity naming inconsistency (RS Healthcare vs Million Hope Hospital)",
+          "severity": "Low",
+          "description": "Hero slide 2 labels rs-healthcare-aurangabad.jpg as 'Million Hope Hospital', while sitemap, projects, and llms.txt call it 'RS Healthcare UG+6 Hospital, Aurangabad'.",
+          "recommendation": "Standardize the project name across hero, projects, and llms.txt (or add a one-line parenthetical if renamed)."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 62,
+      "weight": 0.2,
+      "what_works": [
+        "56/56 live pages have exactly 1 <h1> in SSR HTML, 0 heading level skips, and 0 missing or empty alt attributes.",
+        "100% self-referencing canonicals across all 56 live sitemap URLs.",
+        "Homepage has 123 links with 0 links missing text and 0 generic anchor labels."
+      ],
+      "findings": [
+        {
+          "title": "og:type='article' hardcoded on all 56/56 pages",
+          "severity": "High",
+          "description": "Every single live URL emits og:type='article' with article:* metadata instead of 'website' on non-article pages.",
+          "recommendation": "In src/data/seo.ts, set openGraph.type = input.type ?? 'website' and emit article:* tags only on /insights/[slug]."
+        },
+        {
+          "title": "Aggressive <meta keywords> and article:tag stuffing (up to 108 per page)",
+          "severity": "High",
+          "description": "Live crawl measured avg 29.2 <meta keywords> and 29.0 article:tag tags per page (max 108 on /, 80 on Gurugram & Delhi, 73 on Haryana). Every single page (56/56) exceeded the 60-child <head> threshold (168 direct children in <head> on /).",
+          "recommendation": "Remove bulk keyword arrays from <meta keywords> and article:tag in src/data/seo-tags.ts and src/data/seo.ts."
+        },
+        {
+          "title": "Overlong <title> on 28/56 pages and <meta description> on 26/56 pages",
+          "severity": "High",
+          "description": "Homepage title is 116 chars / desc 298 chars; /locations is 107 / 210; /turnkey-civil-infrastructure-india is 98 / 181; /our-services is 95 / 194.",
+          "recommendation": "Rewrite titles to 50-60 chars and meta descriptions to 140-158 chars across all 28 flagged pages."
+        },
+        {
+          "title": "Unstable <h1> inside homepage hero carousel",
+          "severity": "Medium",
+          "description": "HomeHero.tsx swaps <h1> text across slides and omits <h1> on the plain slide.",
+          "recommendation": "Keep one static <h1> outside the slide switcher and use <p>/<h2> for slide-specific headlines."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 76,
+      "weight": 0.1,
+      "what_works": [
+        "0 JSON-LD parse errors across all 56 live URLs.",
+        "4 valid JSON-LD blocks on homepage (11,315 bytes total): Organization/GeneralContractor/LocalBusiness, WebSite, FAQPage, BreadcrumbList/WebPage/ImageObject."
+      ],
+      "findings": [
+        {
+          "title": "Duplicate Organization and WebSite blocks on homepage",
+          "severity": "Medium",
+          "description": "render_page.py confirmed homepage emits Organization and WebSite in both global layout blocks and the aioseoGraphJsonLd block.",
+          "recommendation": "Reference existing @id nodes in WebPage instead of re-declaring Organization and WebSite."
+        },
+        {
+          "title": "Keyword-stuffed WebPage.keywords in JSON-LD",
+          "severity": "Medium",
+          "description": "Homepage JSON-LD WebPage.keywords lists 40+ comma-separated exact-match phrases.",
+          "recommendation": "Trim to 5-8 concise topical phrases or remove the keywords property."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 56,
+      "weight": 0.1,
+      "what_works": [
+        "x-opennext-cache: HIT served cleanly on Cloudflare Workers; gzip compression active; bfcache-compatible (no unload listeners, no no-store on pages).",
+        "Playwright desktop (1440x900) and mobile screenshots show clean, high-contrast above-the-fold hero layout with no overlap."
+      ],
+      "findings": [
+        {
+          "title": "preload_check.py score 50/100 (missing fetchpriority='high' & speculationrules)",
+          "severity": "High",
+          "description": "LCP candidate hero image lacks fetchpriority='high' and no <script type='speculationrules'> is present for instant prefetch/prerender.",
+          "recommendation": "Add fetchPriority='high' on the first hero <Image> and add speculationrules for top navigation routes."
+        },
+        {
+          "title": "Heavy HTML payloads (avg 216.8 KB, max 508.6 KB) and slow responses (avg 1,165 ms, max 6,208 ms)",
+          "severity": "High",
+          "description": "Service pages are especially heavy: /our-services/renovation-and-expansion (508.6 KB, 6,208 ms), /our-services/hospitals-healthcare-construction (474.0 KB, 2,812 ms), /our-services/residential-high-streets (388.0 KB, 3,385 ms).",
+          "recommendation": "Trim <head> meta bloat, RSC payload size, and unused JSON-LD duplication; investigate Cloudflare Worker TTFB spikes."
+        },
+        {
+          "title": "images: { unoptimized: true } and 21/23 homepage images missing width/height",
+          "severity": "Medium",
+          "description": "page_checks.py flagged 21 of 23 homepage images without explicit width/height attributes, and next.config.ts disables Next.js image optimization.",
+          "recommendation": "Pre-size/convert raster assets to WebP and ensure responsive sizing with explicit aspect-ratio/dimensions."
+        },
+        {
+          "title": "4s DelayedQuoteModal & 950ms LogoIntro overlays",
+          "severity": "Medium",
+          "description": "Client-side popups/curtains risk mobile intrusive interstitial friction and poor perceived LCP.",
+          "recommendation": "Trigger quote modal via scroll depth / exit intent / CTA instead of a 4s timer."
+        },
+        {
+          "title": "PageSpeed Insights public API rate-limited",
+          "severity": "Info",
+          "description": "pagespeed_check.py returned HTTP 429 (PSI anonymous quota exhausted). No lab LCP/INP/CLS numbers collected from PSI.",
+          "recommendation": "Re-run pagespeed_check.py later with a Google API key configured via google_auth.py."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 90,
+      "weight": 0.1,
+      "what_works": [
+        "Live /llms.txt (200 OK, text/plain) and /llms-full.txt (200 OK, text/plain) both served with CF-Cache-Status: HIT.",
+        "Live /robots.txt (200 OK, text/plain) explicitly allows OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Applebot, and Google-Extended.",
+        "Structured FAQs and entity-rich Organization schema support AI citations."
+      ],
+      "findings": [
+        {
+          "title": "agentic_check.py encountered HTTP client UnavailableTraffic error",
+          "severity": "Info",
+          "description": "claude-seo's agentic_check.py Python client hit an HTTP/3 incompatibility against Cloudflare; core endpoints (/, /robots.txt, /llms.txt, /llms-full.txt, 404 probe) were independently verified via curl.",
+          "recommendation": "Optional: add Content-Signal headers or explicit GPTBot/ClaudeBot training-crawler policy in robots.ts."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 42,
+      "weight": 0.05,
+      "what_works": [
+        "0 missing alt and 0 empty alt attributes across all 56 live pages.",
+        "Total raster size decreased from earlier snapshot to 7.53 MB (51 raster files); 5 leftover starter SVGs are gone."
+      ],
+      "findings": [
+        {
+          "title": "Corrupt image: public/images/services/construction-consultancy.jpg is an HTML page",
+          "severity": "Critical",
+          "description": "Pillow raised UnidentifiedImageError. File size is 3.4 KB and starts with hex 3c21444f43545950452068746d6c3e0a ('<!DOCTYPE html>').",
+          "recommendation": "Immediately replace this file with a real, valid JPEG or WebP photograph."
+        },
+        {
+          "title": "2 images have wrong file extension for their actual MIME format",
+          "severity": "Medium",
+          "description": "public/images/services/design-and-build.jpg is actually AVIF (1200x1500, 139.1 KB). public/images/leadership/manish-rai.jpg is actually WEBP (1086x922, 51.8 KB).",
+          "recommendation": "Rename to .avif / .webp and update code references (or re-encode as true JPEG) so servers send accurate Content-Type headers."
+        },
+        {
+          "title": "4 oversized raster images > 300 KB and 0 .webp/.avif files by extension",
+          "severity": "Medium",
+          "description": "Largest: malls.jpg (416.0 KB), gd-hotel-construction-03.jpg (323.7 KB), grand-dreams-site.png (319.5 KB), renovation-and-expansion.jpg (302.7 KB).",
+          "recommendation": "Batch-convert public/images/ and public/media/ to WebP/AVIF using sharp."
+        }
+      ]
+    }
+  ],
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Replace corrupt public/images/services/construction-consultancy.jpg (currently a 3.4 KB HTML file).",
+          "Enable Cloudflare 'Always Use HTTPS' (301 http:// -> https://) to fix HSTS preload and duplicate protocol indexing.",
+          "Add DNS record + 301 redirect for www.aamirainfraventure.com -> https://aamirainfraventure.com.",
+          "Fix extension mismatches on design-and-build.jpg (AVIF) and manish-rai.jpg (WEBP)."
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Change openGraph.type to default to 'website' and emit article:* tags only on /insights/[slug].",
+          "Remove <meta keywords> and article:tag stuffing (up to 108 per page) to bring <head> under 60 children on all 56 pages.",
+          "Shorten titles (<= 60 chars) on 28 flagged pages and meta descriptions (<= 158 chars) on 26 flagged pages.",
+          "Add fetchPriority='high' on hero LCP image and evaluate <script type='speculationrules'>.",
+          "Fix unstable <h1> in HomeHero.tsx and trim duplicate Organization/WebSite JSON-LD."
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Performance Optimization",
+        "timeframe": "Month 2",
+        "items": [
+          "Investigate 350-508 KB HTML payloads and 2-6s response times on /our-services/* pages.",
+          "Batch-convert remaining raster images (> 300 KB) to WebP/AVIF via sharp.",
+          "Replace 4s DelayedQuoteModal timer with scroll-depth or exit-intent trigger.",
+          "Set poweredByHeader: false and deploy a Report-Only Content-Security-Policy in next.config.ts."
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Configure Google API credentials (google_auth.py) to pull live CrUX, GSC, GA4, and un-throttled PSI metrics.",
+          "Re-run python crawl_aamira.py and transport_check.py after deploys to verify regressions."
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "live_crawl": "live-crawl.json",
+    "assets_audit": "assets-audit.json"
+  }
+}

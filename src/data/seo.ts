@@ -121,7 +121,6 @@ export function aioseoGraphJsonLd(input: {
       ? input.image
       : `${SITE_URL}${input.image}`
     : `${SITE_URL}/opengraph-image`;
-  const logoUrl = `${SITE_URL}/brand/logo-dark.png`;
   const datePublished = input.publishedTime || DEFAULT_PUBLISHED_TIME;
   const dateModified = input.modifiedTime || DEFAULT_MODIFIED_TIME;
   const tags = resolveArticleTags(input.path, input.keywords);
@@ -163,21 +162,6 @@ export function aioseoGraphJsonLd(input: {
         itemListElement: items,
       },
       {
-        "@type": "Organization",
-        "@id": `${SITE_URL}/#organization`,
-        name: COMPANY.legalName,
-        alternateName: COMPANY.brandName,
-        url: `${SITE_URL}/`,
-        logo: {
-          "@type": "ImageObject",
-          url: logoUrl,
-          "@id": `${url}#organizationLogo`,
-          width: 400,
-          height: 120,
-        },
-        image: { "@id": `${url}#organizationLogo` },
-      },
-      {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
@@ -198,14 +182,6 @@ export function aioseoGraphJsonLd(input: {
         datePublished,
         dateModified,
         keywords: tags.join(", "),
-      },
-      {
-        "@type": "WebSite",
-        "@id": `${SITE_URL}/#website`,
-        url: `${SITE_URL}/`,
-        name: COMPANY.brandName,
-        inLanguage: "en-IN",
-        publisher: { "@id": `${SITE_URL}/#organization` },
       },
     ],
   };

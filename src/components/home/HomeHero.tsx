@@ -56,8 +56,24 @@ const HERO_SLIDES: HeroSlide[] = [
 
 export function HomeHero() {
   const [index, setIndex] = useState(0);
+  const [loadedSlides, setLoadedSlides] = useState<Set<number>>(() => new Set([0]));
   const [paused, setPaused] = useState(false);
   const touchStartX = useRef<number | null>(null);
+
+  useEffect(() => {
+    // Warm up the next slide after initial idle so transitions stay smooth
+    const nextIdx = (index + 1) % HERO_SLIDES.length;
+    const id = window.setTimeout(() => {
+      setLoadedSlides((prev) => {
+        if (prev.has(index) && prev.has(nextIdx)) return prev;
+        const next = new Set(prev);
+        next.add(index);
+        next.add(nextIdx);
+        return next;
+      });
+    }, 1500);
+    return () => window.clearTimeout(id);
+  }, [index]);
 
   useEffect(() => {
     if (paused) return;
@@ -100,27 +116,33 @@ export function HomeHero() {
     >
       {/* Full-Bleed Slider Images */}
       <div className="absolute inset-0">
-        {HERO_SLIDES.map((slide, idx) => (
-          <div
-            key={slide.src}
-            className={cn(
-              "absolute inset-0 transition-opacity duration-700 ease-out",
-              idx === index ? "opacity-100" : "pointer-events-none opacity-0"
-            )}
-          >
-            <Image
-              src={slide.src}
-              alt={slide.alt}
-              fill
-              priority={idx === 0}
-              sizes="100vw"
+        {HERO_SLIDES.map((slide, idx) => {
+          const shouldRender = idx === 0 || idx === index || loadedSlides.has(idx);
+          return (
+            <div
+              key={slide.src}
               className={cn(
-                "object-cover object-center",
-                slide.plain ? "" : "brightness-95"
+                "absolute inset-0 transition-opacity duration-700 ease-out",
+                idx === index ? "opacity-100" : "pointer-events-none opacity-0"
               )}
-            />
-          </div>
-        ))}
+            >
+              {shouldRender && (
+                <Image
+                  src={slide.src}
+                  alt={slide.alt}
+                  fill
+                  priority={idx === 0}
+                  loading={idx === 0 ? undefined : "lazy"}
+                  sizes="100vw"
+                  className={cn(
+                    "object-cover object-center",
+                    slide.plain ? "" : "brightness-95"
+                  )}
+                />
+              )}
+            </div>
+          );
+        })}
         {/* Scrim shown only on slides with text overlay */}
         {!current.plain && (
           <>
@@ -148,6 +170,11 @@ export function HomeHero() {
         <ChevronRight className="h-5 w-5" />
       </button>
 
+      {/* Stable semantic H1 when viewing secondary or plain slides */}
+      {(current.plain || index !== 0) && (
+        <h1 className="sr-only">{HERO_SLIDES[0].headline}</h1>
+      )}
+
       {/* Content Overlay (omitted on plain GD Hotel image slide) */}
       {!current.plain && (
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-8 md:px-16">
@@ -156,9 +183,15 @@ export function HomeHero() {
               {current.badge}
             </span>
 
-            <h1 className="font-display text-[1.7rem] font-semibold leading-[1.15] tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-6xl">
-              {current.headline}
-            </h1>
+            {index === 0 ? (
+              <h1 className="font-display text-[1.7rem] font-semibold leading-[1.15] tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-6xl">
+                {current.headline}
+              </h1>
+            ) : (
+              <h2 className="font-display text-[1.7rem] font-semibold leading-[1.15] tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-6xl">
+                {current.headline}
+              </h2>
+            )}
 
             <p className="max-w-xl text-[13px] font-medium leading-relaxed text-slate-100 drop-shadow sm:text-base lg:text-lg">
               {current.subline}

@@ -54,6 +54,7 @@ export default async function InsightArticlePage({
     "@type": "Article",
     headline: art.title,
     description: art.seoDescription,
+    image: `${SITE_URL}/opengraph-image`,
     datePublished: art.publishedAt,
     dateModified: art.publishedAt,
     author: { "@id": `${SITE_URL}/leadership#manish-rai` },

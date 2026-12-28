@@ -6,7 +6,8 @@ import { CheckCircle2, ShieldCheck, X } from "lucide-react";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 
 const MODAL_SEEN_KEY = "aamira_quote_modal_seen";
-const DELAY_MS = 4000;
+const DELAY_MS = 30000;
+const SCROLL_TRIGGER_RATIO = 0.55;
 const SKIP_PATHS = new Set([
   "/contact-us",
   "/offline",
@@ -31,7 +32,9 @@ export function DelayedQuoteModal() {
       return;
     }
 
-    const timer = window.setTimeout(() => {
+    let triggered = false;
+    const triggerModal = () => {
+      if (triggered) return;
       // Do not interrupt if the visitor already scrolled directly to the quote form
       const quoteSection = document.getElementById("quote-section");
       if (quoteSection) {
@@ -41,15 +44,29 @@ export function DelayedQuoteModal() {
         }
       }
 
+      triggered = true;
       try {
         localStorage.setItem(MODAL_SEEN_KEY, "1");
       } catch {
         // Ignore storage errors
       }
       setOpen(true);
-    }, DELAY_MS);
+    };
 
-    return () => window.clearTimeout(timer);
+    const timer = window.setTimeout(triggerModal, DELAY_MS);
+    const onScroll = () => {
+      const scrollable =
+        document.documentElement.scrollHeight - window.innerHeight;
+      if (scrollable > 0 && window.scrollY / scrollable >= SCROLL_TRIGGER_RATIO) {
+        triggerModal();
+      }
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener("scroll", onScroll);
+    };
   }, [pathname]);
 
   useEffect(() => {

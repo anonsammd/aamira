@@ -1,0 +1,2090 @@
+{
+  "summary": {
+    "total_urls": 56,
+    "status_200": 56,
+    "non_200": [],
+    "canonical_mismatches": [],
+    "h1_not_one": [],
+    "title_gt_60": [
+      {
+        "url": "https://aamirainfraventure.com",
+        "len": 116,
+        "title": "Best Construction Company in India | Turnkey, Hotel, Hospital, Warehouse & Commercial Builders \u2014 Aamira Infraventure"
+      },
+      {
+        "url": "https://aamirainfraventure.com/our-services",
+        "len": 95,
+        "title": "Construction Services in India | Hotel, Hospital, Warehouse, PEB & Commercial Builders \u2014 Aamira"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations",
+        "len": 107,
+        "title": "Service Locations | Best Construction Company in Delhi, Gurugram, Noida, Jaipur, Patna & Ahmedabad | Aamira"
+      },
+      {
+        "url": "https://aamirainfraventure.com/turnkey-civil-infrastructure-india",
+        "len": 98,
+        "title": "Best Turnkey Civil & EPC Construction Company in India | Hotel, Hospital, PEB & Warehouse \u2014 Aamira"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/faridabad",
+        "len": 84,
+        "title": "Best Construction Company in Faridabad | DI Pipeline, PEB Warehouse & Civil Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/ghaziabad",
+        "len": 78,
+        "title": "Best Construction Company in Ghaziabad | FM2 Warehouse Flooring & PEB Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/lucknow",
+        "len": 84,
+        "title": "Best Construction Company in Lucknow | School, Hospital, Hotel & Commercial Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/bihar",
+        "len": 83,
+        "title": "Best Construction Company in Bihar | Top Hospital, Hotel, School & Turnkey Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/gujarat",
+        "len": 82,
+        "title": "Best Construction Company in Gujarat | Industrial PEB, Warehouse & EPC Contractors"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/rajasthan",
+        "len": 76,
+        "title": "Best Construction Company in Rajasthan | Hotel, Resort, RIICO & PEB Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/noida",
+        "len": 85,
+        "title": "Best Construction Company in Noida | Hotel, Hospital, Commercial & Warehouse Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/greater-noida",
+        "len": 88,
+        "title": "Best Construction Company in Greater Noida | Warehouse, PEB, Factory & Hospital Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/patna",
+        "len": 88,
+        "title": "Best Construction Company in Patna | Hospital, Hotel, School & Commercial Builders Bihar"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/jaipur",
+        "len": 82,
+        "title": "Best Construction Company in Jaipur | Hotel, Resort, Hospital & Warehouse Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/ahmedabad",
+        "len": 91,
+        "title": "Best Construction Company in Ahmedabad | Warehouse, PEB, Factory, Hospital & Hotel Builders"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/the-grand-dreams-hotel-kapashera-delhi",
+        "len": 88,
+        "title": "The Grand Dreams Hotel Construction Delhi | Hotel Construction Company in Delhi \u2014 Aamira"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-dehri-on-son-sasaram",
+        "len": 87,
+        "title": "RS Healthcare G+5 Hospital Construction Dehri-on-Son, Sasaram | Hospital Builders Bihar"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-aurangabad",
+        "len": 86,
+        "title": "RS Healthcare UG+6 Hospital Aurangabad | Completed Hospital Construction Company Bihar"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/shalyam-hospital",
+        "len": 76,
+        "title": "Shalyam Hospital G+3 Construction Gopalganj, Bihar | Hospital Builders India"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/warehouse-fm2-flooring-polish-work",
+        "len": 86,
+        "title": "Warehouse FM2 Superflat Flooring Ghaziabad (LM Steel) | Warehouse Construction Company"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/laying-di-pipe-line",
+        "len": 83,
+        "title": "100mm DI Water Pipeline Laying Faridabad (JJM) | Civil Construction Company Haryana"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/seth-mr-jaipuriya-school-lucknow",
+        "len": 85,
+        "title": "Seth MR Jaipuriya School Lucknow Civil Works | School Construction Company in Lucknow"
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/hsbc-bank-vault-room-lajpat-nagar-delhi",
+        "len": 83,
+        "title": "HSBC Bank Vault Room Construction New Delhi | Commercial Construction Company Delhi"
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/best-construction-company-delhi-ncr-checklist",
+        "len": 78,
+        "title": "How to Choose the Best Construction Company in Delhi NCR | Aamira Infraventure"
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/hotel-construction-cost-guide-india",
+        "len": 78,
+        "title": "Hotel Construction Cost & Guide in India | Hotel Construction Company \u2014 Aamira"
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/hospital-construction-cost-nabh-guide-india",
+        "len": 77,
+        "title": "Hospital Construction Cost & NABH Guide India | Hospital Construction Company"
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/warehouse-peb-construction-cost-guide-india",
+        "len": 78,
+        "title": "PEB Warehouse Construction Cost & Guide India | Warehouse Construction Company"
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/commercial-building-construction-guide-india",
+        "len": 78,
+        "title": "Commercial Building Construction Guide India | Commercial Construction Company"
+      }
+    ],
+    "title_lt_30": [],
+    "desc_gt_160": [
+      {
+        "url": "https://aamirainfraventure.com",
+        "len": 298
+      },
+      {
+        "url": "https://aamirainfraventure.com/our-services",
+        "len": 194
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations",
+        "len": 210
+      },
+      {
+        "url": "https://aamirainfraventure.com/turnkey-civil-infrastructure-india",
+        "len": 181
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/faridabad",
+        "len": 193
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/ghaziabad",
+        "len": 185
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/lucknow",
+        "len": 191
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/bihar",
+        "len": 209
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/gujarat",
+        "len": 203
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/rajasthan",
+        "len": 201
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/noida",
+        "len": 206
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/greater-noida",
+        "len": 188
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/patna",
+        "len": 210
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/jaipur",
+        "len": 198
+      },
+      {
+        "url": "https://aamirainfraventure.com/locations/ahmedabad",
+        "len": 172
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/the-grand-dreams-hotel-kapashera-delhi",
+        "len": 168
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-dehri-on-son-sasaram",
+        "len": 170
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-aurangabad",
+        "len": 166
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/shalyam-hospital",
+        "len": 168
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/laying-di-pipe-line",
+        "len": 166
+      },
+      {
+        "url": "https://aamirainfraventure.com/projects/hsbc-bank-vault-room-lajpat-nagar-delhi",
+        "len": 174
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/best-construction-company-delhi-ncr-checklist",
+        "len": 180
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/hotel-construction-cost-guide-india",
+        "len": 173
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/hospital-construction-cost-nabh-guide-india",
+        "len": 169
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/warehouse-peb-construction-cost-guide-india",
+        "len": 162
+      },
+      {
+        "url": "https://aamirainfraventure.com/insights/commercial-building-construction-guide-india",
+        "len": 165
+      }
+    ],
+    "desc_lt_120": [
+      {
+        "url": "https://aamirainfraventure.com/terms-of-service",
+        "len": 113
+      }
+    ],
+    "og_type_article": 56,
+    "jsonld_errors": 0,
+    "missing_alt_total": 0,
+    "empty_alt_pages": [],
+    "thin_pages_lt_400": [
+      {
+        "url": "https://aamirainfraventure.com/terms-of-service",
+        "words": 353
+      }
+    ],
+    "head_gt_60_children": 56,
+    "avg_ms": 1165,
+    "max_ms": 6208,
+    "avg_words": 2656,
+    "avg_article_tags": 29.0,
+    "avg_kw_count": 29.2,
+    "max_kw_count": 108,
+    "avg_html_kb": 216.8
+  },
+  "pages": [
+    {
+      "url": "https://aamirainfraventure.com",
+      "status": 200,
+      "ms": 1120,
+      "bytes": 389604,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in India | Turnkey, Hotel, Hospital, Warehouse & Commercial Builders \u2014 Aamira Infraventure",
+      "title_len": 116,
+      "desc_len": 298,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 108,
+      "kw_count": 108,
+      "h1_count": 1,
+      "h1": [
+        "Turnkey construction company in India"
+      ],
+      "head_children": 168,
+      "jsonld_blocks": 4,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite",
+        "FAQPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "imgs": 23,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 2918
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services",
+      "status": 200,
+      "ms": 698,
+      "bytes": 192871,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Construction Services in India | Hotel, Hospital, Warehouse, PEB & Commercial Builders \u2014 Aamira",
+      "title_len": 95,
+      "desc_len": 194,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 28,
+      "kw_count": 28,
+      "h1_count": 1,
+      "h1": [
+        "Integrated Construction & Development Verticals"
+      ],
+      "head_children": 87,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 12,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1523
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects",
+      "status": 200,
+      "ms": 881,
+      "bytes": 183524,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Projects Portfolio | Pan-India Builders | Aamira Infra",
+      "title_len": 54,
+      "desc_len": 156,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 16,
+      "kw_count": 16,
+      "h1_count": 1,
+      "h1": [
+        "Landmark Projects Across Infrastructure, Healthcare & Hospitality"
+      ],
+      "head_children": 75,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 10,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1342
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/done",
+      "status": 200,
+      "ms": 735,
+      "bytes": 166703,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Projects Done | Completed Works India | Aamira Infra",
+      "title_len": 52,
+      "desc_len": 142,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/done",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 16,
+      "kw_count": 16,
+      "h1_count": 1,
+      "h1": [
+        "Projects Done \u2014 Completed Works Across India"
+      ],
+      "head_children": 75,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 8,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1249
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/running",
+      "status": 200,
+      "ms": 695,
+      "bytes": 147246,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Projects Running | Ongoing Works India | Aamira Infra",
+      "title_len": 53,
+      "desc_len": 143,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/running",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 16,
+      "kw_count": 16,
+      "h1_count": 1,
+      "h1": [
+        "Projects Running \u2014 Active Execution Across India"
+      ],
+      "head_children": 75,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 4,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1009
+    },
+    {
+      "url": "https://aamirainfraventure.com/pan-india",
+      "status": 200,
+      "ms": 831,
+      "bytes": 151655,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Pan-India Civil & Turnkey Builders | Aamira Infraventure",
+      "title_len": 56,
+      "desc_len": 148,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/pan-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 17,
+      "kw_count": 17,
+      "h1_count": 1,
+      "h1": [
+        "Pan-India Turnkey Construction & Civil Infrastructure Partner"
+      ],
+      "head_children": 76,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1229
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations",
+      "status": 200,
+      "ms": 602,
+      "bytes": 139377,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Service Locations | Best Construction Company in Delhi, Gurugram, Noida, Jaipur, Patna & Ahmedabad | Aamira",
+      "title_len": 107,
+      "desc_len": 210,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 32,
+      "kw_count": 32,
+      "h1_count": 1,
+      "h1": [
+        "Local Engineering Precision. Pan-India Construction Reach."
+      ],
+      "head_children": 91,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1060
+    },
+    {
+      "url": "https://aamirainfraventure.com/turnkey-civil-infrastructure-india",
+      "status": 200,
+      "ms": 793,
+      "bytes": 133445,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Turnkey Civil & EPC Construction Company in India | Hotel, Hospital, PEB & Warehouse \u2014 Aamira",
+      "title_len": 98,
+      "desc_len": 181,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/turnkey-civil-infrastructure-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 26,
+      "kw_count": 26,
+      "h1_count": 1,
+      "h1": [
+        "Turnkey Construction Company & Civil Infrastructure Contractors in India"
+      ],
+      "head_children": 85,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1157
+    },
+    {
+      "url": "https://aamirainfraventure.com/about-us",
+      "status": 200,
+      "ms": 844,
+      "bytes": 179121,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "About Aamira Infraventure | Pan-India EPC & Builders",
+      "title_len": 52,
+      "desc_len": 141,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/about-us",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 15,
+      "kw_count": 15,
+      "h1_count": 1,
+      "h1": [
+        "A New Perspective on Construction & Development"
+      ],
+      "head_children": 75,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1476
+    },
+    {
+      "url": "https://aamirainfraventure.com/leadership",
+      "status": 200,
+      "ms": 945,
+      "bytes": 204121,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Leadership & Team | Mr. Manish Kumar Rai \u2013 Aamira",
+      "title_len": 49,
+      "desc_len": 156,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/leadership",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 15,
+      "kw_count": 15,
+      "h1_count": 1,
+      "h1": [
+        "Executive Leadership Anchored In On-Site Execution"
+      ],
+      "head_children": 75,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 7,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1622
+    },
+    {
+      "url": "https://aamirainfraventure.com/partnership",
+      "status": 200,
+      "ms": 987,
+      "bytes": 142731,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Joint Venture & Land Partnerships India | Aamira Infra",
+      "title_len": 54,
+      "desc_len": 150,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/partnership",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 15,
+      "kw_count": 15,
+      "h1_count": 1,
+      "h1": [
+        "Where High-Potential Land & Institutional Vision Meet Execution"
+      ],
+      "head_children": 74,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1106
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights",
+      "status": 200,
+      "ms": 618,
+      "bytes": 137311,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Construction & Infra Insights India | Aamira Infraventure",
+      "title_len": 57,
+      "desc_len": 147,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 15,
+      "kw_count": 15,
+      "h1_count": 1,
+      "h1": [
+        "Construction & Infrastructure Insights Across India"
+      ],
+      "head_children": 74,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite",
+        "BreadcrumbList"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 853
+    },
+    {
+      "url": "https://aamirainfraventure.com/contact-us",
+      "status": 200,
+      "ms": 706,
+      "bytes": 142029,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Contact Aamira Infraventure | Pan-India Construction Desk",
+      "title_len": 57,
+      "desc_len": 148,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/contact-us",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 15,
+      "kw_count": 15,
+      "h1_count": 1,
+      "h1": [
+        "Have a Construction or Development Project in Mind?"
+      ],
+      "head_children": 74,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1150
+    },
+    {
+      "url": "https://aamirainfraventure.com/privacy-policy",
+      "status": 200,
+      "ms": 673,
+      "bytes": 72309,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Privacy Policy | Aamira Infraventure Pvt. Ltd.",
+      "title_len": 46,
+      "desc_len": 120,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/privacy-policy",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 2,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 416
+    },
+    {
+      "url": "https://aamirainfraventure.com/terms-of-service",
+      "status": 200,
+      "ms": 795,
+      "bytes": 71219,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Terms of Service | Aamira Infraventure Pvt. Ltd.",
+      "title_len": 48,
+      "desc_len": 113,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/terms-of-service",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Terms of Service"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 2,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 353
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/design-and-build",
+      "status": 200,
+      "ms": 1755,
+      "bytes": 458946,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Design & Build EPC & Turnkey Contractor India | Aamira",
+      "title_len": 54,
+      "desc_len": 142,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/design-and-build",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 44,
+      "kw_count": 44,
+      "h1_count": 1,
+      "h1": [
+        "Single Window Design & Build EPC Execution"
+      ],
+      "head_children": 104,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7787
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/construction-consultancy",
+      "status": 200,
+      "ms": 1578,
+      "bytes": 438091,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Construction Consultancy & PMC Services India | Aamira",
+      "title_len": 54,
+      "desc_len": 141,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/construction-consultancy",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 43,
+      "kw_count": 43,
+      "h1_count": 1,
+      "h1": [
+        "Independent Construction Consultancy & PMC Governance"
+      ],
+      "head_children": 103,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7451
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/renovation-and-expansion",
+      "status": 200,
+      "ms": 6208,
+      "bytes": 520759,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Building Renovation & Retrofitting India | Aamira",
+      "title_len": 49,
+      "desc_len": 157,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/renovation-and-expansion",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 41,
+      "kw_count": 41,
+      "h1_count": 1,
+      "h1": [
+        "Building Renovation Company & Structural Retrofitting Contractor for Active Assets"
+      ],
+      "head_children": 101,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7458
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/hospitals-healthcare-construction",
+      "status": 200,
+      "ms": 2812,
+      "bytes": 485336,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Hospital Construction Company India | Aamira Infra",
+      "title_len": 50,
+      "desc_len": 154,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/hospitals-healthcare-construction",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 42,
+      "kw_count": 42,
+      "h1_count": 1,
+      "h1": [
+        "Hospital Construction Company India & Healthcare Construction Contractor"
+      ],
+      "head_children": 102,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 8,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7376
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/hotels-hospitality-construction",
+      "status": 200,
+      "ms": 2309,
+      "bytes": 387093,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Hotel Construction Company India | Aamira Infraventure",
+      "title_len": 54,
+      "desc_len": 151,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/hotels-hospitality-construction",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 40,
+      "kw_count": 40,
+      "h1_count": 1,
+      "h1": [
+        "Hotel Construction Company India & Hospitality EPC Specialists"
+      ],
+      "head_children": 100,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7101
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/malls-retail-construction",
+      "status": 200,
+      "ms": 2008,
+      "bytes": 368467,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Mall Construction Company India | Aamira Infraventure",
+      "title_len": 53,
+      "desc_len": 152,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/malls-retail-construction",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 36,
+      "kw_count": 36,
+      "h1_count": 1,
+      "h1": [
+        "Mall Construction Company India & Atrium Retail EPC Engineering"
+      ],
+      "head_children": 96,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 6799
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/commercial-high-streets",
+      "status": 200,
+      "ms": 1166,
+      "bytes": 362069,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Commercial High Streets, SCO & Office Builders | Aamira",
+      "title_len": 55,
+      "desc_len": 146,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/commercial-high-streets",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 36,
+      "kw_count": 36,
+      "h1_count": 1,
+      "h1": [
+        "Commercial High Streets, SCO Plazas & Grade-A Offices Built for Generational Yield"
+      ],
+      "head_children": 96,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7303
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/residential-high-streets",
+      "status": 200,
+      "ms": 3385,
+      "bytes": 397305,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Residential High Streets & Mixed-Use Builders | Aamira",
+      "title_len": 54,
+      "desc_len": 144,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/residential-high-streets",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 34,
+      "kw_count": 34,
+      "h1_count": 1,
+      "h1": [
+        "Residential High Streets & Mixed-Use Towers Built for Quiet Living Above Vibrant Retail"
+      ],
+      "head_children": 94,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7535
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/schools-universities-construction",
+      "status": 200,
+      "ms": 1139,
+      "bytes": 410048,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "School & University Construction India | Aamira Infra",
+      "title_len": 53,
+      "desc_len": 146,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/schools-universities-construction",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 33,
+      "kw_count": 33,
+      "h1_count": 1,
+      "h1": [
+        "School Construction Company India & University Campus Builders"
+      ],
+      "head_children": 93,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7313
+    },
+    {
+      "url": "https://aamirainfraventure.com/our-services/industrial-warehousing",
+      "status": 200,
+      "ms": 1110,
+      "bytes": 406577,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Warehouse, PEB & Factory Construction | Aamira Infra",
+      "title_len": 52,
+      "desc_len": 148,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/our-services/industrial-warehousing",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 38,
+      "kw_count": 38,
+      "h1_count": 1,
+      "h1": [
+        "Warehouse Construction Company India & PEB Company in India"
+      ],
+      "head_children": 98,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7167
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/gurugram",
+      "status": 200,
+      "ms": 1194,
+      "bytes": 455619,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Gurugram | Aamira Infra",
+      "title_len": 52,
+      "desc_len": 156,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/gurugram",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 80,
+      "kw_count": 80,
+      "h1_count": 1,
+      "h1": [
+        "Gurugram HQ Command Center for the Best Construction Company in Gurugram"
+      ],
+      "head_children": 140,
+      "jsonld_blocks": 6,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite",
+        "BreadcrumbList",
+        "GeneralContractor",
+        "FAQPage",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7704
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/delhi",
+      "status": 200,
+      "ms": 1042,
+      "bytes": 464545,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Delhi | Aamira Infra",
+      "title_len": 49,
+      "desc_len": 137,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/delhi",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 80,
+      "kw_count": 80,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Delhi for Hotels, Banquets & High-Security Vaults"
+      ],
+      "head_children": 140,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7111
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/delhi-ncr",
+      "status": 200,
+      "ms": 1559,
+      "bytes": 514337,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Delhi NCR | Aamira Infra",
+      "title_len": 53,
+      "desc_len": 142,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/delhi-ncr",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 72,
+      "kw_count": 72,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Delhi NCR for Multi-City Turnkey EPC"
+      ],
+      "head_children": 132,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 6976
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/faridabad",
+      "status": 200,
+      "ms": 671,
+      "bytes": 171415,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Faridabad | DI Pipeline, PEB Warehouse & Civil Builders",
+      "title_len": 84,
+      "desc_len": 193,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/faridabad",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 28,
+      "kw_count": 28,
+      "h1_count": 1,
+      "h1": [
+        "DI Water Pipeline & Civil Construction Contractors in Faridabad"
+      ],
+      "head_children": 88,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 4,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1444
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/ghaziabad",
+      "status": 200,
+      "ms": 973,
+      "bytes": 169949,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Ghaziabad | FM2 Warehouse Flooring & PEB Builders",
+      "title_len": 78,
+      "desc_len": 185,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/ghaziabad",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 28,
+      "kw_count": 28,
+      "h1_count": 1,
+      "h1": [
+        "TR34 FM2 Warehouse Flooring & Industrial Construction in Ghaziabad"
+      ],
+      "head_children": 87,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 3,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1384
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/lucknow",
+      "status": 200,
+      "ms": 875,
+      "bytes": 169322,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Lucknow | School, Hospital, Hotel & Commercial Builders",
+      "title_len": 84,
+      "desc_len": 191,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/lucknow",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 29,
+      "kw_count": 29,
+      "h1_count": 1,
+      "h1": [
+        "Institutional, School & Turnkey Civil Contractors in Lucknow"
+      ],
+      "head_children": 89,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 4,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1366
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/bihar",
+      "status": 200,
+      "ms": 1959,
+      "bytes": 178769,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Bihar | Top Hospital, Hotel, School & Turnkey Builders",
+      "title_len": 83,
+      "desc_len": 209,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/bihar",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 30,
+      "kw_count": 30,
+      "h1_count": 1,
+      "h1": [
+        "Multi-Specialty Hospital & Turnkey Construction Company in Bihar"
+      ],
+      "head_children": 90,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1527
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/haryana",
+      "status": 200,
+      "ms": 1782,
+      "bytes": 488679,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Haryana | Aamira Infra",
+      "title_len": 51,
+      "desc_len": 143,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/haryana",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 72,
+      "kw_count": 73,
+      "h1_count": 1,
+      "h1": [
+        "State-Wide Industrial, Commercial & Utility EPC \u2014 Best Construction Company in Haryana"
+      ],
+      "head_children": 132,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 4,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 7450
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/gujarat",
+      "status": 200,
+      "ms": 1863,
+      "bytes": 181039,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Gujarat | Industrial PEB, Warehouse & EPC Contractors",
+      "title_len": 82,
+      "desc_len": 203,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/gujarat",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 30,
+      "kw_count": 30,
+      "h1_count": 1,
+      "h1": [
+        "Industrial PEB, Warehouse & Turnkey EPC Contractors in Gujarat"
+      ],
+      "head_children": 89,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1556
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/rajasthan",
+      "status": 200,
+      "ms": 693,
+      "bytes": 181545,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Rajasthan | Hotel, Resort, RIICO & PEB Builders",
+      "title_len": 76,
+      "desc_len": 201,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/rajasthan",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 31,
+      "kw_count": 31,
+      "h1_count": 1,
+      "h1": [
+        "Turnkey Hospitality, RIICO Industrial & Civil Builders in Rajasthan"
+      ],
+      "head_children": 90,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1550
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/noida",
+      "status": 200,
+      "ms": 887,
+      "bytes": 185331,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Noida | Hotel, Hospital, Commercial & Warehouse Builders",
+      "title_len": 85,
+      "desc_len": 206,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/noida",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 25,
+      "kw_count": 25,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Noida for Commercial, Hospital, Hotel & Warehouse Builds"
+      ],
+      "head_children": 84,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1765
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/greater-noida",
+      "status": 200,
+      "ms": 1044,
+      "bytes": 178431,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Greater Noida | Warehouse, PEB, Factory & Hospital Builders",
+      "title_len": 88,
+      "desc_len": 188,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/greater-noida",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 24,
+      "kw_count": 24,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Greater Noida for Warehouses, PEB Factories & Campuses"
+      ],
+      "head_children": 83,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1535
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/patna",
+      "status": 200,
+      "ms": 1056,
+      "bytes": 176551,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Patna | Hospital, Hotel, School & Commercial Builders Bihar",
+      "title_len": 88,
+      "desc_len": 210,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/patna",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 24,
+      "kw_count": 24,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Patna for Hospitals, Hotels, Schools & Commercial Buildings"
+      ],
+      "head_children": 84,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1456
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/jaipur",
+      "status": 200,
+      "ms": 891,
+      "bytes": 174402,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Jaipur | Hotel, Resort, Hospital & Warehouse Builders",
+      "title_len": 82,
+      "desc_len": 198,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/jaipur",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 24,
+      "kw_count": 24,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Jaipur for Hotels, Resorts, Hospitals & Warehouses"
+      ],
+      "head_children": 83,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1450
+    },
+    {
+      "url": "https://aamirainfraventure.com/locations/ahmedabad",
+      "status": 200,
+      "ms": 757,
+      "bytes": 174619,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Best Construction Company in Ahmedabad | Warehouse, PEB, Factory, Hospital & Hotel Builders",
+      "title_len": 91,
+      "desc_len": 172,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/locations/ahmedabad",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 23,
+      "kw_count": 23,
+      "h1_count": 1,
+      "h1": [
+        "Best Construction Company in Ahmedabad for PEB Warehouses, Factories & Commercial EPC"
+      ],
+      "head_children": 82,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 5,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1447
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/the-grand-dreams-hotel-kapashera-delhi",
+      "status": 200,
+      "ms": 1129,
+      "bytes": 254678,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "The Grand Dreams Hotel Construction Delhi | Hotel Construction Company in Delhi \u2014 Aamira",
+      "title_len": 88,
+      "desc_len": 168,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/the-grand-dreams-hotel-kapashera-delhi",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 29,
+      "kw_count": 29,
+      "h1_count": 1,
+      "h1": [
+        "The Grand Dreams \u2014 Hotel & Banquet Building at GD Hotel, Kapashera, Delhi"
+      ],
+      "head_children": 89,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 23,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 1955
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-dehri-on-son-sasaram",
+      "status": 200,
+      "ms": 597,
+      "bytes": 125111,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "RS Healthcare G+5 Hospital Construction Dehri-on-Son, Sasaram | Hospital Builders Bihar",
+      "title_len": 87,
+      "desc_len": 170,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-dehri-on-son-sasaram",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 23,
+      "kw_count": 25,
+      "h1_count": 1,
+      "h1": [
+        "Construction of Hospital Building (G+5) for RS Healthcare at Dehri-on-Son, Sasaram"
+      ],
+      "head_children": 83,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 7,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 758
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-aurangabad",
+      "status": 200,
+      "ms": 654,
+      "bytes": 137849,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "RS Healthcare UG+6 Hospital Aurangabad | Completed Hospital Construction Company Bihar",
+      "title_len": 86,
+      "desc_len": 166,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/rs-healthcare-hospital-aurangabad",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 24,
+      "kw_count": 25,
+      "h1_count": 1,
+      "h1": [
+        "Construction of Hospital (UG+6) for RS Healthcare at Aurangabad, Bihar"
+      ],
+      "head_children": 84,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 14,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 812
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/shalyam-hospital",
+      "status": 200,
+      "ms": 819,
+      "bytes": 118522,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Shalyam Hospital G+3 Construction Gopalganj, Bihar | Hospital Builders India",
+      "title_len": 76,
+      "desc_len": 168,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/shalyam-hospital",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 22,
+      "kw_count": 23,
+      "h1_count": 1,
+      "h1": [
+        "Construction of Hospital Building (G+3) at Gopalganj, Bihar"
+      ],
+      "head_children": 82,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 665
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/warehouse-fm2-flooring-polish-work",
+      "status": 200,
+      "ms": 680,
+      "bytes": 119292,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Warehouse FM2 Superflat Flooring Ghaziabad (LM Steel) | Warehouse Construction Company",
+      "title_len": 86,
+      "desc_len": 159,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/warehouse-fm2-flooring-polish-work",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 23,
+      "kw_count": 24,
+      "h1_count": 1,
+      "h1": [
+        "Warehouse Dust-Proof FM2 Superflat Flooring & Polish Work at Ghaziabad"
+      ],
+      "head_children": 83,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 669
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/laying-di-pipe-line",
+      "status": 200,
+      "ms": 673,
+      "bytes": 118226,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "100mm DI Water Pipeline Laying Faridabad (JJM) | Civil Construction Company Haryana",
+      "title_len": 83,
+      "desc_len": 166,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/laying-di-pipe-line",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 21,
+      "kw_count": 22,
+      "h1_count": 1,
+      "h1": [
+        "Laying of 100mm I/D DI Water Supply Pipeline & JJM Tap Connections, Faridabad"
+      ],
+      "head_children": 81,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 708
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/seth-mr-jaipuriya-school-lucknow",
+      "status": 200,
+      "ms": 651,
+      "bytes": 118520,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Seth MR Jaipuriya School Lucknow Civil Works | School Construction Company in Lucknow",
+      "title_len": 85,
+      "desc_len": 152,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/seth-mr-jaipuriya-school-lucknow",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 22,
+      "kw_count": 24,
+      "h1_count": 1,
+      "h1": [
+        "Civil & Plumbing Works for Seth MR Jaipuriya School, Gomati Nagar, Lucknow"
+      ],
+      "head_children": 82,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 663
+    },
+    {
+      "url": "https://aamirainfraventure.com/projects/hsbc-bank-vault-room-lajpat-nagar-delhi",
+      "status": 200,
+      "ms": 607,
+      "bytes": 118478,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "HSBC Bank Vault Room Construction New Delhi | Commercial Construction Company Delhi",
+      "title_len": 83,
+      "desc_len": 174,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/projects/hsbc-bank-vault-room-lajpat-nagar-delhi",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 21,
+      "kw_count": 22,
+      "h1_count": 1,
+      "h1": [
+        "Construction of High-Security Vault Room for HSBC Bank, Lajpat Nagar, New Delhi"
+      ],
+      "head_children": 81,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 6,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 680
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/turnkey-construction-guide-india",
+      "status": 200,
+      "ms": 756,
+      "bytes": 96895,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Turnkey Design & Build Construction Guide India | Aamira",
+      "title_len": 56,
+      "desc_len": 154,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/turnkey-construction-guide-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Turnkey Design & Build Construction Guide for Commercial & Institutional India"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 585
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/fm2-superflat-warehouse-flooring-standards-india",
+      "status": 200,
+      "ms": 716,
+      "bytes": 95109,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "FM2 Warehouse Flooring Standards India | Aamira Infra",
+      "title_len": 53,
+      "desc_len": 139,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/fm2-superflat-warehouse-flooring-standards-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "FM2 Superflat Warehouse Flooring: Engineering Standards for Indian Logistics Hubs"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 520
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/nabh-ready-hospital-construction-checklist-india",
+      "status": 200,
+      "ms": 685,
+      "bytes": 96027,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "NABH Hospital Construction Checklist India | Aamira",
+      "title_len": 51,
+      "desc_len": 122,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/nabh-ready-hospital-construction-checklist-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "NABH-Ready Hospital Construction Checklist for Healthcare Promoters in India"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 526
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/best-construction-company-delhi-ncr-checklist",
+      "status": 200,
+      "ms": 767,
+      "bytes": 97437,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "How to Choose the Best Construction Company in Delhi NCR | Aamira Infraventure",
+      "title_len": 78,
+      "desc_len": 180,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/best-construction-company-delhi-ncr-checklist",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "How to Choose the Best Construction Company in Delhi NCR (2026 Engineering Checklist)"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 590
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/hotel-construction-cost-guide-india",
+      "status": 200,
+      "ms": 1562,
+      "bytes": 95729,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Hotel Construction Cost & Guide in India | Hotel Construction Company \u2014 Aamira",
+      "title_len": 78,
+      "desc_len": 173,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/hotel-construction-cost-guide-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Hotel & Banquet Hall Construction Cost & Engineering Guide in India"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 546
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/hospital-construction-cost-nabh-guide-india",
+      "status": 200,
+      "ms": 835,
+      "bytes": 96920,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Hospital Construction Cost & NABH Guide India | Hospital Construction Company",
+      "title_len": 77,
+      "desc_len": 169,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/hospital-construction-cost-nabh-guide-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Hospital Construction Cost & NABH Readiness Guide for Healthcare Promoters in India"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 547
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/warehouse-peb-construction-cost-guide-india",
+      "status": 200,
+      "ms": 663,
+      "bytes": 95500,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "PEB Warehouse Construction Cost & Guide India | Warehouse Construction Company",
+      "title_len": 78,
+      "desc_len": 162,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/warehouse-peb-construction-cost-guide-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "PEB Warehouse & Industrial Shed Construction Guide for India (2026)"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 535
+    },
+    {
+      "url": "https://aamirainfraventure.com/insights/commercial-building-construction-guide-india",
+      "status": 200,
+      "ms": 813,
+      "bytes": 95209,
+      "error": null,
+      "x_opennext_cache": "HIT",
+      "title": "Commercial Building Construction Guide India | Commercial Construction Company",
+      "title_len": 78,
+      "desc_len": 165,
+      "robots": "index, follow",
+      "canonical": "https://aamirainfraventure.com/insights/commercial-building-construction-guide-india",
+      "canonical_match": true,
+      "og_type": "article",
+      "article_tags": 12,
+      "kw_count": 12,
+      "h1_count": 1,
+      "h1": [
+        "Commercial High-Street, SCO Plaza & Office Building Construction Guide in India"
+      ],
+      "head_children": 71,
+      "jsonld_blocks": 3,
+      "jsonld_errors": 0,
+      "jsonld_types": [
+        "['Organization', 'GeneralContractor', 'LocalBusiness']",
+        "WebSite"
+      ],
+      "imgs": 2,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "words": 504
+    }
+  ]
+}
