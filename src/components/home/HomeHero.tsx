@@ -132,6 +132,7 @@ export function HomeHero() {
                   alt={slide.alt}
                   fill
                   priority={idx === 0}
+                  fetchPriority={idx === 0 ? "high" : undefined}
                   loading={idx === 0 ? undefined : "lazy"}
                   sizes="100vw"
                   className={cn(

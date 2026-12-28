@@ -72,6 +72,24 @@ export default function RootLayout({
       className={`${cinzel.variable} ${jakarta.variable}`}
     >
       <body className="min-h-screen flex flex-col bg-[#f8f7f3] text-[#0f172a] font-sans antialiased">
+        <script
+          type="speculationrules"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              prefetch: [
+                {
+                  where: {
+                    and: [
+                      { href_matches: "/*" },
+                      { not: { href_matches: "/api/*" } },
+                    ],
+                  },
+                  eagerness: "moderate",
+                },
+              ],
+            }),
+          }}
+        />
         <JsonLd data={organizationJsonLd()} />
         <JsonLd data={websiteJsonLd()} />
         <SerwistProvider

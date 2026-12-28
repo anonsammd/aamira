@@ -46,6 +46,25 @@ export function buildMetadata(input: PageSeoInput): Metadata {
   );
   const publishedTime = input.publishedTime || DEFAULT_PUBLISHED_TIME;
   const modifiedTime = input.modifiedTime || DEFAULT_MODIFIED_TIME;
+  const ogType = input.type ?? "website";
+  const isArticle = ogType === "article";
+
+  const openGraphBase = {
+    title: resolvedOgTitle,
+    description: resolvedOgDescription,
+    url: canonical,
+    siteName: COMPANY.brandName,
+    locale: "en_IN",
+    images: [
+      {
+        url: ogImg,
+        secureUrl: ogImg,
+        width: 1200,
+        height: 630,
+        alt: input.imageAlt || resolvedOgTitle,
+      },
+    ],
+  };
 
   return {
     title: input.title,
@@ -54,26 +73,18 @@ export function buildMetadata(input: PageSeoInput): Metadata {
     alternates: {
       canonical,
     },
-    openGraph: {
-      title: resolvedOgTitle,
-      description: resolvedOgDescription,
-      url: canonical,
-      siteName: COMPANY.brandName,
-      locale: "en_IN",
-      type: "article",
-      publishedTime,
-      modifiedTime,
-      tags: resolvedTags,
-      images: [
-        {
-          url: ogImg,
-          secureUrl: ogImg,
-          width: 1200,
-          height: 630,
-          alt: input.imageAlt || resolvedOgTitle,
+    openGraph: isArticle
+      ? {
+          ...openGraphBase,
+          type: "article",
+          publishedTime,
+          modifiedTime,
+          tags: resolvedTags,
+        }
+      : {
+          ...openGraphBase,
+          type: "website",
         },
-      ],
-    },
     twitter: {
       card: "summary_large_image",
       title: resolvedTwitterTitle,
@@ -97,8 +108,12 @@ export function buildMetadata(input: PageSeoInput): Metadata {
       "geo.position": `${COMPANY.corporateOffice.lat};${COMPANY.corporateOffice.lng}`,
       ICBM: `${COMPANY.corporateOffice.lat}, ${COMPANY.corporateOffice.lng}`,
       "og:image:secure_url": ogImg,
-      "article:published_time": publishedTime,
-      "article:modified_time": modifiedTime,
+      ...(isArticle
+        ? {
+            "article:published_time": publishedTime,
+            "article:modified_time": modifiedTime,
+          }
+        : {}),
     },
   };
 }
