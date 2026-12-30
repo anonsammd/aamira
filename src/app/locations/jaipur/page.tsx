@@ -31,11 +31,29 @@ import { JaipurThermalHospitalityEstimator } from "@/components/locations/Jaipur
 const loc = getLocationBySlug("jaipur")!;
 
 export const metadata = buildMetadata({
-  title: loc.seoTitle,
+  title: `${loc.seoTitle} | Aamira`,
   description: loc.seoDescription,
   imageAlt: loc.heroImageAlt,
   path: `/locations/${loc.slug}`,
-  keywords: [loc.primaryKeyword, ...loc.secondaryKeywords],
+  keywords: [
+    loc.primaryKeyword,
+    "Aamira Jaipur",
+    "Aamira construction company in Jaipur",
+    "construction company in Jaipur",
+    "turnkey construction company Jaipur",
+    "hotel construction company Jaipur",
+    "resort construction company Jaipur",
+    "hospital construction company Jaipur",
+    "RIICO warehouse construction Jaipur",
+    "PEB company in Jaipur",
+    "commercial construction company Jaipur",
+    "civil contractor Jaipur",
+    "EPC contractor Jaipur",
+    "school construction company Jaipur",
+    "building renovation contractor Jaipur",
+    "PMC consultant Jaipur",
+    ...loc.secondaryKeywords,
+  ],
   ogImage: loc.heroImage || undefined,
 });
 
@@ -423,6 +441,131 @@ export default function JaipurLocationPage() {
           </div>
         </section>
       )}
+
+      {/* 8B. JAIPUR THERMAL, HERITAGE & RIICO ENGINEERING MATRIX */}
+      <section className="border-t border-[#c89a3c]/30 bg-white py-12 sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-3">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#9e4b2e]">
+              Jaipur Thermal, Heritage &amp; Industrial Specification Guide
+            </p>
+            <h2 className="font-display text-2xl font-semibold text-[#1f1916] sm:text-4xl">
+              Built for Rajasthan Heat, Destination Hospitality &amp; RIICO Manufacturing Growth
+            </h2>
+            <p className="text-sm leading-relaxed text-[#463a33] sm:text-base">
+              Choosing a construction company in Jaipur means working with engineers who understand semi-arid thermal loads, sandstone heritage facades, water scarcity, and fast-track RIICO industrial delivery. Aamira brings turnkey Design &amp; Build EPC execution across Kukas, Tonk Road, Ajmer Road, Sitapura, Bagru, Vishwakarma (VKI), and Vaishali Nagar.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-[#c89a3c]/35 shadow-sm">
+            <table className="w-full min-w-[760px] border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#1f1916] text-xs font-semibold uppercase tracking-wider text-[#e6c86b]">
+                  <th className="px-4 py-3.5">Jaipur Asset Type</th>
+                  <th className="px-4 py-3.5">Key Corridors</th>
+                  <th className="px-4 py-3.5">Envelope &amp; Thermal Strategy</th>
+                  <th className="px-4 py-3.5">Authority / Code</th>
+                  <th className="px-4 py-3.5">Core EPC Deliverables</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#1f1916]/10 bg-white text-[#463a33]">
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#1f1916]">Destination Wedding Resort &amp; Hotel</td>
+                  <td className="px-4 py-3.5">Kukas, Delhi Road, Tonk Road</td>
+                  <td className="px-4 py-3.5">Dholpur sandstone cladding, AAC cavity walls, cool roof</td>
+                  <td className="px-4 py-3.5">JDA / Tourism, NBC Part 4</td>
+                  <td className="px-4 py-3.5">Grand ballroom, banquet lawns, STP water recycling, guestroom acoustics, pools</td>
+                </tr>
+                <tr className="bg-[#faf5ec]">
+                  <td className="px-4 py-3.5 font-semibold text-[#1f1916]">RIICO PEB Factory &amp; Warehouse</td>
+                  <td className="px-4 py-3.5">Sitapura, Bagru, VKI, Mahindra World City</td>
+                  <td className="px-4 py-3.5">Insulated PU/rockwool roofing, ridge turbo vents</td>
+                  <td className="px-4 py-3.5">RIICO norms, IS 800, TR34 FM2</td>
+                  <td className="px-4 py-3.5">Clear-span steel portals, laser-screed FM2 slab, EOT crane girders, fire ring</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#1f1916]">Multi-Specialty Hospital</td>
+                  <td className="px-4 py-3.5">Malviya Nagar, Mansarovar, Jagatpura</td>
+                  <td className="px-4 py-3.5">Low-E glazing, HEPA-ready HVAC insulation</td>
+                  <td className="px-4 py-3.5">NABH, AERB, JDA Fire NOC</td>
+                  <td className="px-4 py-3.5">Modular OT civil prep, MGPS risers, radiology concrete shielding, stretcher lifts</td>
+                </tr>
+                <tr className="bg-[#faf5ec]">
+                  <td className="px-4 py-3.5 font-semibold text-[#1f1916]">Commercial Plaza &amp; Retail High-Street</td>
+                  <td className="px-4 py-3.5">Vaishali Nagar, C-Scheme, Ajmer Road</td>
+                  <td className="px-4 py-3.5">Shaded colonnades, solar-control DGU glass</td>
+                  <td className="px-4 py-3.5">JDA / JMC building bye-laws</td>
+                  <td className="px-4 py-3.5">Showroom bays, basement parking, ACP/stone facade, electrical &amp; fire MEP</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#1f1916]">School, University &amp; Hostel</td>
+                  <td className="px-4 py-3.5">Jagatpura, Ajmer Road, Pratap Nagar</td>
+                  <td className="px-4 py-3.5">Courtyard cross-ventilation, high-SRI terrace</td>
+                  <td className="px-4 py-3.5">NBC Group B, CBSE/UGC</td>
+                  <td className="px-4 py-3.5">Academic blocks, labs, auditorium, student hostels, sports courts, RWH</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {[
+              {
+                title: "Luxury Hotel, Banquet & Heritage Resort Construction in Jaipur",
+                body: "Jaipur is India's premier destination-wedding and boutique hospitality hub. Promoters searching for a hotel construction company or resort construction company in Jaipur need seamless coordination between ornate architectural facades and hidden heavy engineering. Aamira pairs sandstone jali and lime-plaster detailing with post-tensioned column-free banquet halls, STC 52 acoustic guestroom partitions, commercial kitchen exhaust shafts, grease traps, laundry utilities, and zero-leakage sunken bathroom ponding tests.",
+              },
+              {
+                title: "RIICO Industrial, Factory & PEB Warehouse Construction",
+                body: "Across Sitapura, Bagru, Vishwakarma Industrial Area (VKI), and the Mahindra World City corridor, Aamira operates as a trusted PEB warehouse builder and factory construction company in Jaipur. We deliver IS 800 steel portals, IS 875 wind-load framing, heavy machine foundations, EOT crane runway girders, TR34 FM2 laser-screed superflat industrial flooring, M30 loading dock aprons, and complete industrial fire-fighting ring mains under one locked turnkey BOQ.",
+              },
+              {
+                title: "Thermal-Envelope & Water-Smart Engineering for 46°C Summers",
+                body: "Poor insulation drives unsustainable HVAC electricity bills across Rajasthan commercial buildings and hotels. Our civil construction teams specify aerated autoclave concrete (AAC) blocks, external cavity insulation, high-SRI reflective cool roofs, shaded deep fins, and double-glazed solar-control facades. On every Jaipur site, Aamira also integrates dual plumbing, STP greywater recycling for landscape irrigation, and deep rainwater harvesting recharge pits.",
+              },
+              {
+                title: "Hospital, School & Commercial High-Street Builders in Jaipur",
+                body: "From NABH-ready multi-specialty hospitals in Malviya Nagar and Mansarovar to corporate offices, retail malls, SCO plazas, K-12 schools, and university hostels in Jagatpura and Vaishali Nagar, Aamira delivers disciplined RCC execution and integrated MEP coordination. Our 50+ member permanent workforce enforces strict concrete cube testing, Fe-550D mill certificates, EHS safety compliance, and milestone-linked billing so every project finishes on schedule.",
+              },
+              {
+                title: "Turnkey Design & Build EPC vs. Fragmented Contracting",
+                body: "When hoteliers or factory owners split civil, PEB, plumbing, electrical, and interior work across disconnected contractors, timeline drift and blame-shifting follow quickly. As an integrated design and build EPC contractor in Jaipur, Aamira locks structural drawings, clash-free MEP routing, vendor procurement, and quality sign-offs under single-window accountability—reducing rework and minimizing Total Cost of Ownership (TCO).",
+              },
+              {
+                title: "Building Renovation, Retrofitting & PMC Consultancy in Jaipur",
+                body: "Aamira also serves Jaipur property owners needing structural retrofitting, vertical expansion, heritage facade conservation, NDT rebound hammer and UPV concrete testing, or independent project management consultancy (PMC). Our engineers audit existing BOQs, normalize contractor bids, supervise QA/QC lab testing, and execute live-site renovations with minimal disruption to running hotels, offices, and industrial plants.",
+              },
+            ].map((item) => (
+              <article key={item.title} className="rounded-2xl border border-[#c89a3c]/25 bg-[#faf5ec] p-6">
+                <h3 className="font-display text-lg font-semibold text-[#1f1916] sm:text-xl">
+                  {item.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-[#463a33]">
+                  {item.body}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="rounded-3xl border border-[#c89a3c]/40 bg-[#1f1916] p-6 text-[#faf5ec] sm:p-9">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#e6c86b]">
+              JDA, RIICO &amp; Rajasthan Statutory Execution Roadmap
+            </div>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { label: "01. Land & Setback Audit", desc: "JDA / RIICO / JMC plot rules, ground coverage, FAR verification, and SPT soil profiling." },
+                { label: "02. Thermal & Structural Design", desc: "Seismic Zone II/III RCC checks, heat-load glazing specs, PEB portal optimization, and RWH sizing." },
+                { label: "03. Procurement & Site QA/QC", desc: "Direct-mill Fe-550D steel, chilled-water summer concreting, cube lab audits, and daily EHS checks." },
+                { label: "04. Commissioning & NOCs", desc: "Fire hydrant testing, STP trial runs, snag closure, as-built dossiers, and completion certification." },
+              ].map((s) => (
+                <div key={s.label} className="rounded-2xl border border-[#c89a3c]/25 bg-white/[0.04] p-4">
+                  <div className="font-display text-base font-semibold text-[#e6c86b]">{s.label}</div>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#e6dfd6]">{s.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 9. QUOTE + FAQS */}
       <section

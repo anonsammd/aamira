@@ -29,11 +29,27 @@ import { PatnaHospitalReadinessChecker } from "@/components/locations/PatnaHospi
 const loc = getLocationBySlug("patna")!;
 
 export const metadata = buildMetadata({
-  title: loc.seoTitle,
+  title: `${loc.seoTitle} | Aamira`,
   description: loc.seoDescription,
   imageAlt: loc.heroImageAlt,
   path: `/locations/${loc.slug}`,
-  keywords: [loc.primaryKeyword, ...loc.secondaryKeywords],
+  keywords: [
+    loc.primaryKeyword,
+    "Aamira Patna",
+    "Aamira construction company in Patna",
+    "construction company in Patna",
+    "turnkey construction company Patna",
+    "hospital construction company Patna",
+    "hotel construction company Patna",
+    "commercial construction company Patna",
+    "civil contractor Patna",
+    "EPC contractor Patna",
+    "PEB warehouse builder Bihta Patna",
+    "school construction company Patna",
+    "building renovation contractor Patna",
+    "PMC consultant Patna",
+    ...loc.secondaryKeywords,
+  ],
   ogImage: loc.heroImage || undefined,
 });
 
@@ -377,6 +393,132 @@ export default function PatnaLocationPage() {
           </div>
         </section>
       )}
+
+      {/* 7B. PATNA COST MATRIX & ALLUVIAL SOIL PLAYBOOK */}
+      <section className="border-t border-[#0a2a33]/10 bg-white py-12 sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-3">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#9a6e04]">
+              Patna Technical Planning Matrix
+            </p>
+            <h2 className="font-display text-2xl font-semibold text-[#0a2a33] sm:text-4xl">
+              Patna Construction Specifications for Hospitals, Hotels, Commercial Plazas, Schools &amp; Bihta Warehouses
+            </h2>
+            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+              As a specialist construction company in Patna backed by completed hospital delivery across Bihar, Aamira structures every turnkey estimate around Gangetic soil bearing capacity, monsoon water-table depth, Seismic Zone IV ductile detailing, and municipal Fire NOC readiness.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-[#0a2a33]/15 shadow-sm">
+            <table className="w-full min-w-[760px] border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#0a2a33] text-xs font-semibold uppercase tracking-wider text-[#e6c86b]">
+                  <th className="px-4 py-3.5">Project Type in Patna</th>
+                  <th className="px-4 py-3.5">Priority Micro-Markets</th>
+                  <th className="px-4 py-3.5">Recommended Foundation</th>
+                  <th className="px-4 py-3.5">Compliance &amp; Code</th>
+                  <th className="px-4 py-3.5">Key Engineering Deliverables</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0a2a33]/10 bg-white text-slate-700">
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#0a2a33]">Multi-Specialty Hospital</td>
+                  <td className="px-4 py-3.5">Kankarbagh, Bailey Road, Danapur</td>
+                  <td className="px-4 py-3.5">Bored cast-in-situ pile / raft</td>
+                  <td className="px-4 py-3.5">NABH, AERB, Zone IV RCC</td>
+                  <td className="px-4 py-3.5">Modular OTs, MGPS risers, ICU airflow shafts, stretcher lift core, biomedical STP</td>
+                </tr>
+                <tr className="bg-[#f3f8f7]">
+                  <td className="px-4 py-3.5 font-semibold text-[#0a2a33]">Hotel &amp; Banquet Hall</td>
+                  <td className="px-4 py-3.5">Boring Road, Fraser Road, Bailey Road</td>
+                  <td className="px-4 py-3.5">Mat raft with basement dewatering</td>
+                  <td className="px-4 py-3.5">NBC Part 4, STC 52 acoustics</td>
+                  <td className="px-4 py-3.5">Column-free ballroom girder, kitchen exhaust, guestroom mock-up, VRV &amp; interiors</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#0a2a33]">Commercial High-Street &amp; Retail</td>
+                  <td className="px-4 py-3.5">Boring Road, Dakbunglow, Saguna More</td>
+                  <td className="px-4 py-3.5">Deep pile-supported podium</td>
+                  <td className="px-4 py-3.5">Bihar Building Bye-Laws, PMC</td>
+                  <td className="px-4 py-3.5">Double-height showroom glazing, ACP facade, parking ramp, fire hydrant riser</td>
+                </tr>
+                <tr className="bg-[#f3f8f7]">
+                  <td className="px-4 py-3.5 font-semibold text-[#0a2a33]">School, Coaching &amp; Hostel</td>
+                  <td className="px-4 py-3.5">Gola Road, Phulwari, Danapur</td>
+                  <td className="px-4 py-3.5">Combined footing / raft frame</td>
+                  <td className="px-4 py-3.5">NBC Group B, CBSE/ICSE norms</td>
+                  <td className="px-4 py-3.5">Wide evacuation stairs, lab utilities, daylight classrooms, academic deadline delivery</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#0a2a33]">PEB Warehouse &amp; Factory</td>
+                  <td className="px-4 py-3.5">Bihta Industrial Area, Fatuha, Didarganj</td>
+                  <td className="px-4 py-3.5">Tie-beam pedestals + M30 slab</td>
+                  <td className="px-4 py-3.5">IS 800, TR34 FM2 floor</td>
+                  <td className="px-4 py-3.5">Clear-span steel portal, laser-screed superflat floor, dock aprons, fire-ring main</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {[
+              {
+                title: "Gangetic Alluvial Soil & Plinth Elevation",
+                desc: "Patna's low-lying silty clay and fine sand strata require accurate SPT borehole profiling and elevated plinth levels engineered above local High Flood Levels (HFL). Aamira pairs pile or raft foundations with positive stormwater drainage, anti-floatation checks for basements, and multi-coat crystalline waterproofing so monsoon waterlogging never compromises hospital or commercial basements.",
+              },
+              {
+                title: "Hospital & Healthcare Construction in Patna",
+                desc: "Healthcare promoters searching for a hospital construction company in Patna need teams who understand clinical workflow, not just brickwork. Drawing from Aamira's delivered UG+6 RS Healthcare Aurangabad, G+3 Shalyam Hospital Gopalganj, and ongoing G+5 Dehri-on-Son projects, we build 4.2m OT clear heights, positive/negative pressure isolation rooms, oxygen manifold rooms, and radiation-shielded radiology bunkers.",
+              },
+              {
+                title: "Hotels, Banquet Halls & Hospitality EPC",
+                desc: "Rising wedding and business travel demand across Patna creates strong returns for modern hotels and banquet destinations. Aamira's hotel construction company team integrates column-free banquet transfer beams, acoustic guestroom walls, back-of-house commercial kitchens with grease traps, heavy-duty laundry steam lines, and 72-hour sunken bathroom ponding tests under one fixed turnkey contract.",
+              },
+              {
+                title: "Commercial Buildings, Showrooms & Office Plazas",
+                desc: "Tight urban plots along Boring Road, Bailey Road, and Kankarbagh require disciplined site logistics, night-time RMC pouring, shoring protection for adjacent properties, and zero-delay statutory coordination. As a turnkey commercial construction company and civil contractor in Patna, we deliver structural RCC superstructures, DGU curtain walls, ACP cladding, elevators, and MEP commissioning on locked BOQs.",
+              },
+              {
+                title: "Bihta & Didarganj PEB Warehousing & FM2 Flooring",
+                desc: "With Bihta's emerging industrial corridor and Didarganj's freight connectivity, Aamira delivers PEB steel warehouses, cold-storage envelopes, manufacturing sheds, and TR34 FM2 superflat densified concrete flooring. Our industrial EPC teams handle sub-base compaction, steel-armored joints, insulated roof panels, turbo ventilators, and fire hydrant systems with single-window accountability.",
+              },
+              {
+                title: "Schools, Hostels, Renovation & PMC in Patna",
+                desc: "From K-12 school campuses and residential student hostels built around academic session calendars to independent construction consultancy (PMC), BOQ audits, NDT structural testing, RCC column jacketing, and building renovation in Patna, Aamira equips Bihar promoters with institutional engineering rigor and transparent milestone reporting.",
+              },
+            ].map((card) => (
+              <article key={card.title} className="rounded-2xl border border-[#0a2a33]/12 bg-[#f3f8f7] p-6">
+                <h3 className="font-display text-lg font-semibold text-[#0a2a33]">
+                  {card.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-700">
+                  {card.desc}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="rounded-3xl bg-[#0a2a33] p-6 text-white sm:p-9">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#e6c86b]">
+              Patna &amp; Bihar Turnkey Delivery Stages
+            </div>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { step: "01", title: "Geotech & Bye-Laws", text: "SPT soil investigation, flood-level verification, Patna Municipal Corporation & Bihar Fire Service drawing checks." },
+                { step: "02", title: "BOQ & Structural Lock", text: "Seismic Zone IV ductile RCC detailing, mill-certified Fe-550D steel planning, and itemized fixed-rate BOQ sign-off." },
+                { step: "03", title: "Monitored Site Execution", text: "Dedicated resident engineer, cube lab reports, EHS safety gear compliance, and weekly photo progress reports." },
+                { step: "04", title: "Testing & Handover", text: "MEP pressure testing, waterproofing ponding logs, snag closure, as-built drawings, and commissioning handover." },
+              ].map((st) => (
+                <div key={st.step} className="rounded-2xl border border-white/15 bg-white/[0.05] p-4">
+                  <div className="font-mono text-xs font-bold text-[#e6c86b]">Stage {st.step}</div>
+                  <div className="mt-1 font-display text-base font-semibold">{st.title}</div>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-300">{st.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 8. FAQS + QUOTE FORM */}
       <FaqSection

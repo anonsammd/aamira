@@ -31,11 +31,29 @@ import { NoidaSectorAdvisor } from "@/components/locations/NoidaSectorAdvisor";
 const loc = getLocationBySlug("noida")!;
 
 export const metadata = buildMetadata({
-  title: loc.seoTitle,
+  title: `${loc.seoTitle} | Aamira`,
   description: loc.seoDescription,
   imageAlt: loc.heroImageAlt,
   path: `/locations/${loc.slug}`,
-  keywords: [loc.primaryKeyword, ...loc.secondaryKeywords],
+  keywords: [
+    loc.primaryKeyword,
+    "Aamira Noida",
+    "Aamira construction company in Noida",
+    "construction company in Noida",
+    "turnkey construction company Noida",
+    "commercial construction company Noida",
+    "office building construction Noida",
+    "hospital construction company Noida",
+    "hotel construction company Noida",
+    "school construction company Noida",
+    "PEB warehouse builder Noida",
+    "factory construction Sector 80 Noida",
+    "civil contractor Noida",
+    "EPC contractor Noida",
+    "building renovation contractor Noida",
+    "PMC consultant Noida",
+    ...loc.secondaryKeywords,
+  ],
   ogImage: loc.heroImage || undefined,
 });
 
@@ -532,6 +550,126 @@ export default function NoidaLocationPage() {
           </div>
         </section>
       )}
+
+      {/* 7B. NOIDA COST MATRIX, AUTHORITY COMPLIANCE & DEEP-DIVE */}
+      <section className="border-t border-[#e2dfd7] bg-[#f4f6fa] py-12 sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-3">
+            <p className="text-xs font-bold uppercase tracking-widest text-[#9a6e04]">
+              Noida Authority &amp; Engineering Matrix
+            </p>
+            <h2 className="font-display text-2xl font-semibold text-[#0b2249] sm:text-4xl">
+              Sector-Wise Construction Planning Across Noida Expressway, Sector 62/63, Sector 18 &amp; Phase II
+            </h2>
+            <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+              Executing commercial, hospital, hotel, industrial, and school projects in Noida requires strict alignment with Noida Authority building regulations, UP Fire Service NOC standards, Seismic Zone IV ductile RCC detailing, and CAQM/GRAP winter dust controls. Aamira&apos;s Gurugram HQ engineering desk mobilizes directly across all Noida sectors.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-[#0b2249]/15 bg-white shadow-sm">
+            <table className="w-full min-w-[760px] border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#0b2249] text-xs font-semibold uppercase tracking-wider text-[#e6c86b]">
+                  <th className="px-4 py-3.5">Noida Sector / Zone</th>
+                  <th className="px-4 py-3.5">Primary Asset Class</th>
+                  <th className="px-4 py-3.5">Structural &amp; Facade Spec</th>
+                  <th className="px-4 py-3.5">Key Compliance Focus</th>
+                  <th className="px-4 py-3.5">Typical Delivery Model</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-[#0b2249]/10 text-slate-700">
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#0b2249]">Noida Expressway (Sec 125–145)</td>
+                  <td className="px-4 py-3.5">IT/Corporate Office, Grade-A Commercial</td>
+                  <td className="px-4 py-3.5">Post-tensioned slab, low-E DGU curtain wall</td>
+                  <td className="px-4 py-3.5">Noida Authority, IGBC, GRAP Stage I–IV</td>
+                  <td className="px-4 py-3.5">Turnkey Design &amp; Build EPC</td>
+                </tr>
+                <tr className="bg-[#f4f6fa]">
+                  <td className="px-4 py-3.5 font-semibold text-[#0b2249]">Sector 62, 63 &amp; 18</td>
+                  <td className="px-4 py-3.5">Offices, Retail Plazas, Clinics &amp; Fit-Outs</td>
+                  <td className="px-4 py-3.5">RCC frame, ACP cladding, basement retrofit</td>
+                  <td className="px-4 py-3.5">UP Fire NOC, night-shift live-site dust barriers</td>
+                  <td className="px-4 py-3.5">Renovation, Expansion &amp; PMC</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-[#0b2249]">Phase II, Sector 80 &amp; 88</td>
+                  <td className="px-4 py-3.5">Manufacturing Factories, PEB Warehouses</td>
+                  <td className="px-4 py-3.5">IS 800 PEB portal, TR34 FM2 superflat slab</td>
+                  <td className="px-4 py-3.5">UPPCB ETP/STP, hydrant ring, crane load test</td>
+                  <td className="px-4 py-3.5">Industrial Civil + PEB Turnkey</td>
+                </tr>
+                <tr className="bg-[#f4f6fa]">
+                  <td className="px-4 py-3.5 font-semibold text-[#0b2249]">Sector 75–79 &amp; 150</td>
+                  <td className="px-4 py-3.5">Hospitals, Schools, Hotels &amp; Mixed-Use</td>
+                  <td className="px-4 py-3.5">Zone IV ductile RCC, STC 52 acoustic walls</td>
+                  <td className="px-4 py-3.5">NABH / NBC Group B / Occupancy Cert.</td>
+                  <td className="px-4 py-3.5">Full Civil + MEP Commissioning</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {[
+              {
+                title: "Commercial & Corporate Office Construction Company in Noida",
+                body: "Noida Expressway and Sector 62/63 attract corporate campuses, co-working hubs, and high-street retail plazas that demand maximum carpet-to-super-area efficiency and rapid leasing readiness. As a turnkey commercial construction company in Noida, Aamira delivers deep basement dewatering, diaphragm/secant piling support, wide-bay RCC floor plates, solar-control DGU glazing, basement smoke extraction, EV-ready parking ramps, and fire-safety commissioning on locked BOQ schedules.",
+              },
+              {
+                title: "NABH-Ready Hospital & Healthcare Construction in Noida",
+                body: "Healthcare groups across Noida and Gautam Buddha Nagar rely on Aamira for clinical accuracy rather than generic building contracting. Drawing on delivered hospital projects across Bihar and North India, our hospital construction company scope integrates 4.2m modular OT floor heights, medical gas pipeline (MGPS) shafts, HEPA-ready HVAC risers, AERB-shielded radiology concrete bunkers, wide stretcher corridors, and biomedical STP/ETP systems ready for NABH inspection.",
+              },
+              {
+                title: "Hotel, Banquet & Institutional School Construction",
+                body: "With rising business hospitality and educational demand in Sector 150, Sector 75–79, and the Expressway belt, Aamira executes luxury hotels, column-free banquet halls, K-12 schools, university academic blocks, and student hostels. Our hotel construction teams engineer PT transfer girders for ballrooms, mock-up rooms, acoustic guestroom walls, and commercial kitchen exhausts, while school campuses follow strict academic-session handover deadlines.",
+              },
+              {
+                title: "Factory, PEB Warehouse & TR34 FM2 Flooring in Noida Phase II",
+                body: "Manufacturing and logistics promoters in Sector 80, Phase II, and Sector 88 choose Aamira as their industrial construction company and PEB contractor in Noida. We handle plate-load tested sub-bases, clear-span IS 800 steel portals, heavy machine foundations, EOT crane girders, TR34 FM2 laser-screed superflat concrete flooring with armored dowel joints, lithium silicate densification, diamond polishing, and dock aprons under one EPC timeline.",
+              },
+              {
+                title: "GRAP / CAQM Dust Control & Urban Site Safety in Noida",
+                body: "Construction across Noida faces strict winter CAQM and GRAP enforcement. Aamira proactively embeds anti-smog guns, green shade-net enclosures, wheel-wash bays, covered RMC chutes, damp debris handling, and digital air-quality checklists inside site operations—protecting both worker EHS safety and your schedule from avoidable stop-work notices.",
+              },
+              {
+                title: "Building Renovation, Retrofitting & Independent PMC in Noida",
+                body: "For operational corporate offices, retail complexes, and factories needing structural expansion or modernization without shutting down, Aamira offers live-site building renovation, NDT rebound hammer/UPV audits, RCC column jacketing, FRP carbon-fiber wrapping, facade glass replacement, and independent PMC consultancy covering BOQ verification, RA bill certification, and QA/QC lab oversight.",
+              },
+            ].map((item) => (
+              <article key={item.title} className="rounded-2xl border border-[#0b2249]/12 bg-white p-6 shadow-sm">
+                <h3 className="font-display text-lg font-semibold text-[#0b2249] sm:text-xl">
+                  {item.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-700">
+                  {item.body}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="rounded-3xl bg-[#0b2249] p-6 text-white sm:p-9">
+            <div className="text-xs font-bold uppercase tracking-widest text-[#e6c86b]">
+              Pre-Excavation to Occupancy Certificate (OC) — 5-Step Noida Delivery
+            </div>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+              {[
+                { n: "01", t: "Site & Soil Audit", d: "SPT borelogs, water-table reading, plot setback & utility check." },
+                { n: "02", t: "Design & Value Eng.", d: "Zone IV ductile RCC, clash-free MEP shafts & facade optimization." },
+                { n: "03", t: "Locked BOQ Sign-Off", d: "Transparent specs, mill-certified steel & S-curve milestones." },
+                { n: "04", t: "QA/QC Execution", d: "7/28-day cube tests, GRAP dust compliance & weekly progress logs." },
+                { n: "05", t: "NOC & OC Handover", d: "Fire testing, STP trial, snag closure & as-built dossier delivery." },
+              ].map((st) => (
+                <div key={st.n} className="rounded-2xl border border-white/15 bg-white/[0.05] p-4">
+                  <div className="font-mono text-xs font-bold text-[#e6c86b]">{st.n}</div>
+                  <div className="mt-1 font-display text-sm font-semibold">{st.t}</div>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-300">{st.d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 8. FAQS + QUOTE DESK */}
       <FaqSection

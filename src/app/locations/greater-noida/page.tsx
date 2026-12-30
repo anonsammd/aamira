@@ -31,11 +31,30 @@ import { GreaterNoidaPebConfigurator } from "@/components/locations/GreaterNoida
 const loc = getLocationBySlug("greater-noida")!;
 
 export const metadata = buildMetadata({
-  title: loc.seoTitle,
+  title: `${loc.seoTitle} | Aamira`,
   description: loc.seoDescription,
   imageAlt: loc.heroImageAlt,
   path: `/locations/${loc.slug}`,
-  keywords: [loc.primaryKeyword, ...loc.secondaryKeywords],
+  keywords: [
+    loc.primaryKeyword,
+    "Aamira Greater Noida",
+    "Aamira construction company in Greater Noida",
+    "construction company in Greater Noida",
+    "turnkey construction company Greater Noida",
+    "PEB warehouse construction Greater Noida",
+    "warehouse builder Yamuna Expressway Jewar",
+    "factory construction Ecotech Kasna Surajpur",
+    "FM2 flooring contractor Greater Noida",
+    "school university hostel builder Knowledge Park",
+    "hospital construction company Greater Noida",
+    "hotel construction company Greater Noida",
+    "commercial construction company Noida Extension",
+    "civil contractor Greater Noida",
+    "EPC contractor Greater Noida",
+    "building renovation contractor Greater Noida",
+    "PMC consultant Greater Noida",
+    ...loc.secondaryKeywords,
+  ],
   ogImage: loc.heroImage || undefined,
 });
 
@@ -435,6 +454,127 @@ export default function GreaterNoidaLocationPage() {
           </div>
         </section>
       )}
+
+      {/* 7B. GREATER NOIDA & YEIDA INDUSTRIAL / CAMPUS MATRIX */}
+      <section className="border-t border-[#d4af37]/25 bg-[#0b192c] py-12 text-white sm:py-20">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl space-y-3">
+            <p className="font-mono text-xs uppercase tracking-widest text-[#e6c86b]">
+              {"// Greater Noida, GNIDA & YEIDA Engineering Specification Matrix"}
+            </p>
+            <h2 className="font-display text-2xl font-semibold text-white sm:text-4xl">
+              Built for Ecotech Manufacturing, Jewar Logistics Parks, Knowledge Park Campuses &amp; Noida Extension Retail
+            </h2>
+            <p className="text-sm leading-relaxed text-slate-300 sm:text-base">
+              Greater Noida sits at the center of North India&apos;s fastest-expanding industrial and aviation-linked corridor. As a turnkey construction company in Greater Noida, Aamira delivers clear-span PEB warehouses, manufacturing factories, TR34 FM2 superflat flooring, university hostels, hospitals, hotels, and commercial high streets under one accountable EPC contract.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto rounded-2xl border border-[#d4af37]/30 bg-[#071220]">
+            <table className="w-full min-w-[760px] border-collapse text-left text-xs sm:text-sm">
+              <thead>
+                <tr className="border-b border-[#d4af37]/30 font-mono text-[11px] uppercase tracking-wider text-[#e6c86b]">
+                  <th className="px-4 py-3.5">Greater Noida Corridor</th>
+                  <th className="px-4 py-3.5">Dominant Asset Class</th>
+                  <th className="px-4 py-3.5">Structural / Floor System</th>
+                  <th className="px-4 py-3.5">Authority &amp; Codes</th>
+                  <th className="px-4 py-3.5">EPC Execution Scope</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/10 text-slate-200">
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-white">Ecotech I–XII &amp; Kasna / Surajpur</td>
+                  <td className="px-4 py-3.5">Factories, Assembly Plants &amp; Cold Chain</td>
+                  <td className="px-4 py-3.5">IS 800 PEB portal, EOT crane girders, M30 floor</td>
+                  <td className="px-4 py-3.5">GNIDA, UPPCB, IS 875 wind</td>
+                  <td className="px-4 py-3.5">Anchor pedestals, machine foundations, PEB erection, ETP/STP &amp; electrical</td>
+                </tr>
+                <tr className="bg-white/[0.03]">
+                  <td className="px-4 py-3.5 font-semibold text-white">Yamuna Expressway &amp; Jewar Belt</td>
+                  <td className="px-4 py-3.5">Grade-A 3PL Logistics Parks &amp; Warehouses</td>
+                  <td className="px-4 py-3.5">TR34 FM2 laser-screed superflat slab, dock aprons</td>
+                  <td className="px-4 py-3.5">YEIDA, Fire NOC, GRAP</td>
+                  <td className="px-4 py-3.5">Sub-base compaction, armored dowel joints, insulated roof, hydrant ring</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3.5 font-semibold text-white">Knowledge Park I–V</td>
+                  <td className="px-4 py-3.5">Universities, K-12 Schools &amp; Hostels</td>
+                  <td className="px-4 py-3.5">Zone IV ductile RCC modular academic frame</td>
+                  <td className="px-4 py-3.5">NBC Group B, UGC/CBSE</td>
+                  <td className="px-4 py-3.5">Lecture halls, labs, auditoriums, hostels, mess halls &amp; sports courts</td>
+                </tr>
+                <tr className="bg-white/[0.03]">
+                  <td className="px-4 py-3.5 font-semibold text-white">Greater Noida West (Noida Extension)</td>
+                  <td className="px-4 py-3.5">Commercial High Streets, Hospitals &amp; Hotels</td>
+                  <td className="px-4 py-3.5">Basement + RCC podium, DGU curtain wall</td>
+                  <td className="px-4 py-3.5">GNIDA, NABH, UP Fire</td>
+                  <td className="px-4 py-3.5">Retail bays, multi-specialty clinics, banquet halls, VRV MEP &amp; interiors</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            {[
+              {
+                title: "PEB Warehouse & Grade-A Logistics Park Builder in Greater Noida",
+                body: "E-commerce fulfillment centers, 3PL operators, and aviation-cargo developers along the Yamuna Expressway and Jewar Airport belt require wide-bay, column-free steel structures with zero floor-flatness failures. As an experienced PEB warehouse construction company in Greater Noida, Aamira delivers clear-span IS 800 portals, insulated standing-seam roofs, skylight strips, turbo ventilators, dock levellers, M30 truck turning aprons, and NFPA/IS-compliant fire hydrant ring mains.",
+              },
+              {
+                title: "TR34 FM2 Laser-Screed Superflat Flooring in Greater Noida",
+                body: "High-bay racking and reach-truck aisles depend on precision floor tolerances. Drawing from Aamira's completed FM2 industrial flooring work for LM Steel in Ghaziabad, our Greater Noida industrial flooring contractor team executes plate-load sub-base testing, vapor barriers, laser-screed concrete pours, steel-armored dowel construction joints, lithium silicate densification, and dust-proof diamond polishing.",
+              },
+              {
+                title: "Manufacturing Factory & EOT Crane-Bay Construction",
+                body: "Across Ecotech, Kasna, and Surajpur, manufacturing units demand tight coordination between heavy civil foundations and structural steel fabrication. Aamira's factory construction company scope covers CNC machine pads, isolated vibration-damped foundations, EOT crane runway beams, utility pipe racks, compressed-air trenches, administrative RCC office blocks, and staff welfare amenities under one locked BOQ.",
+              },
+              {
+                title: "University, School & Student Hostel Construction — Knowledge Park",
+                body: "Educational trusts across Knowledge Park rely on predictable construction schedules locked to academic admissions. As a dedicated school construction company and institutional EPC contractor in Greater Noida, Aamira delivers seismic Zone IV RCC academic wings, science and computer labs, libraries, auditoriums, barrier-free ramps, multi-storey student hostels, dining halls, and reliable plumbing infrastructure.",
+              },
+              {
+                title: "Hospital, Hotel & Commercial High-Street Builders",
+                body: "Rapid residential absorption in Greater Noida West (Noida Extension) is fueling demand for multi-specialty hospitals, boutique hotels, banquet halls, and high-street retail plazas. Aamira brings NABH-ready hospital construction (modular OTs, MGPS shafts, AERB bunkers), column-free banquet halls with acoustic guestrooms, and double-height commercial showrooms with DGU glazing and multi-level basement parking.",
+              },
+              {
+                title: "Turnkey Design & Build EPC, Renovation & PMC in Greater Noida",
+                body: "Whether you are commissioning a greenfield factory on a YEIDA plot or retrofitting an existing industrial shed in Surajpur, Aamira offers single-window design and build EPC, live-site building renovation, NDT structural audits, RCC jacketing, roof waterproofing upgrades, and independent PMC consultancy—with direct director oversight, Fe-550D mill certificates, and transparent milestone billing.",
+              },
+            ].map((item) => (
+              <article key={item.title} className="rounded-2xl border border-white/15 bg-white/[0.04] p-6">
+                <h3 className="font-display text-lg font-semibold text-[#e6c86b] sm:text-xl">
+                  {item.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-slate-300">
+                  {item.body}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="rounded-2xl border border-[#d4af37]/35 bg-[#071220] p-6 sm:p-8">
+            <div className="font-mono text-xs font-bold uppercase tracking-widest text-[#e6c86b]">
+              {"// GNIDA & YEIDA 6-Gate Industrial Handover Checklist"}
+            </div>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {[
+                { g: "GATE 01", t: "Geotech & Plot Survey", d: "Borehole SPT logs, benchmark leveling, GNIDA/YEIDA setback & ground-coverage check." },
+                { g: "GATE 02", t: "Anchor Bolt & PEB Audit", d: "Total-station pedestal alignment, weld NDT inspection & bolt torque verification." },
+                { g: "GATE 03", t: "FM2 Floor Flatness Log", d: "Sub-base compaction tests, dowel joint alignment & TR34 straightedge/profilograph check." },
+                { g: "GATE 04", t: "Fire Ring & Utility Testing", d: "Hydrostatic testing of DI/CI fire lines, overhead tank sizing & pump-room commissioning." },
+                { g: "GATE 05", t: "EHS & GRAP Compliance", d: "PPE discipline, work-at-height harnesses, anti-smog guns & debris moisture management." },
+                { g: "GATE 06", t: "OC & As-Built Dossier", d: "Structural stability certificate, snag register closure, O&M manuals & key handover." },
+              ].map((gate) => (
+                <div key={gate.g} className="rounded-xl border border-white/10 bg-white/[0.03] p-4">
+                  <div className="font-mono text-[11px] font-bold text-[#e6c86b]">{gate.g}</div>
+                  <div className="mt-1 font-display text-base font-semibold text-white">{gate.t}</div>
+                  <p className="mt-1.5 text-xs leading-relaxed text-slate-300">{gate.d}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* 8. QUOTE FORM + FAQS */}
       <section
