@@ -355,7 +355,7 @@ const FAQS = [
     question:
       "What sets Aamira Infraventure apart as a hotel construction company India?",
     answer:
-      "Aamira Infraventure Private Limited (CIN U42909HR2026PTC140790, from MR Infratech Projects, Est. 2018) operates from Gurugram with 50+ permanent staff led by Mr. Manish Kumar Rai (14+ years civil/PEB experience). As a hotel construction company India building The Grand Dreams (GD Hotel, Kapashera) for AroraCrest Holdings, we integrate RCC/PEB work, acoustics, and MEP under one hospitality EPC contractor and banquet hall construction company.",
+      "Aamira (Aamira Infraventure Private Limited, CIN U42909HR2026PTC140790, Est. 2018) operates from Gurugram with 50+ permanent staff led by Mr. Manish Kumar Rai (14+ years civil/PEB experience). As a hotel construction company India building The Grand Dreams (GD Hotel, Kapashera) for AroraCrest Holdings, we integrate RCC/PEB work, acoustics, and MEP under one hospitality EPC contractor and banquet hall construction company.",
   },
   {
     question:
@@ -688,7 +688,7 @@ export default function HotelsHospitalityConstructionPage() {
                 from opening day onward.
               </p>
               <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
-                Evolved from MR Infratech Projects (Est. 2018) into Aamira
+                Delivering projects since 2018 as Aamira
                 Infraventure Private Limited, we deliver civil, steel, acoustic,
                 and MEP precision. Whether you need a{" "}
                 banquet hall construction company for a wedding

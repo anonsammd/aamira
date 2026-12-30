@@ -852,7 +852,7 @@ export default function ResidentialHighStreetsPage() {
                   <div className="mt-1 text-sm font-bold text-white">
                     Est. 2018
                   </div>
-                  <div className="text-[11px] text-slate-400">MR Infratech</div>
+                  <div className="text-[11px] text-slate-400">Aamira</div>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-[#0b2249]/70 p-3">
                   <div className="text-[10px] font-bold uppercase tracking-wider text-[#e6c86b]">
@@ -955,8 +955,7 @@ export default function ResidentialHighStreetsPage() {
             commissioning.
           </p>
           <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
-            At Aamira Infraventure Private Limited (evolved from MR Infratech
-            Projects, est. 2018; CIN {COMPANY.cin}), our permanent engineers treat
+            At Aamira (Aamira Infraventure Private Limited, est. 2018; CIN {COMPANY.cin}), our permanent engineers treat
             vertical zoning as a coordinated civil, acoustic, and MEP discipline.
             Operating from our Gurugram corporate office at SF-328, Tower A, Ansal&apos;s Corporate Plaza, Palam Vihar, Gurugram – 122017, our apartment construction contractor division integrates
             seismic Zone-IV frame design, verified waterproofing ponding

@@ -76,9 +76,9 @@ const SECTOR_STANDARDS = [
 
 const STANDALONE_FAQS = [
   {
-    question: "What makes Aamira Infraventure a preferred turnkey construction company in India?",
+    question: "What makes Aamira (Aamira Infraventure) a preferred turnkey construction company in India?",
     answer:
-      "Evolved from MR Infratech Projects (founded in 2018), Aamira Infraventure combines a 50+ member permanent engineering and field workforce, 14+ years of leadership experience, and proven multi-state delivery across hospitals, hotels, bridges, DI pipelines, and FM2 warehouses.",
+      "Delivering projects since 2018, Aamira (Aamira Infraventure Private Limited) combines a 50+ member permanent engineering and field workforce, 14+ years of leadership experience, and proven multi-state delivery across hospitals, hotels, bridges, DI pipelines, and FM2 warehouses.",
   },
   {
     question: "Which industrial, commercial, and institutional sectors do your EPC teams serve?",

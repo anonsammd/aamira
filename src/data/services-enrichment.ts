@@ -69,7 +69,7 @@ export const SERVICE_ENRICHMENTS: Record<string, ServiceEnrichment> = {
           "Why Aamira Infraventure Is Chosen Among the Best Construction Companies for Turnkey EPC",
         paragraphs: [
           "Selecting the right construction company in India determines whether a capital-intensive building finishes on schedule or stalls in contractor disputes. Traditional fragmented contracting separates the architect, structural engineer, MEP vendor, and civil labor contractor—creating blind spots that surface only after concrete is poured. As an integrated Design & Build EPC company in India, Aamira Infraventure unites engineering coordination, locked BOQ procurement, RCC and PEB execution, MEP readiness, and EHS safety governance under a single accountable contract.",
-          "Evolved from MR Infratech Projects (Est. 2018) and led by Mr. Manish Kumar Rai (14+ years hands-on experience), our 50+ member permanent engineering and field team delivers commercial buildings, hotels, hospitals, industrial warehouses, schools, and civil infrastructure across Delhi NCR, Haryana, Uttar Pradesh, Bihar, Gujarat, Rajasthan, and Pan-India.",
+          "Building since 2018 and led by Mr. Manish Kumar Rai (14+ years hands-on experience), Aamira's 50+ member permanent engineering and field team delivers commercial buildings, hotels, hospitals, industrial warehouses, schools, and civil infrastructure across Delhi NCR, Haryana, Uttar Pradesh, Bihar, Gujarat, Rajasthan, and Pan-India.",
         ],
       },
       {

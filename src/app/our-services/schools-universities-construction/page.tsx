@@ -596,7 +596,7 @@ const FAQS = [
     question:
       "Does Aamira Infraventure have completed educational project experience in India?",
     answer:
-      "Yes. Aamira Infraventure (evolved from MR Infratech Projects, Est. 2018) completed civil and plumbing works at Seth MR Jaipuriya School, Gomati Nagar, Lucknow, for Raj Wood Interior Ltd. That real proof backs our role as a school construction company India, university campus builders, hostel construction contractor, turnkey K-12 school and institutional building contractors India, and academic calendar locked school civil and plumbing contractors.",
+      "Yes. Aamira (Aamira Infraventure, Est. 2018) completed civil and plumbing works at Seth MR Jaipuriya School, Gomati Nagar, Lucknow, for Raj Wood Interior Ltd. That real proof backs our role as a school construction company India, university campus builders, hostel construction contractor, turnkey K-12 school and institutional building contractors India, and academic calendar locked school civil and plumbing contractors.",
   },
   {
     question:
@@ -912,7 +912,7 @@ export default function SchoolsUniversitiesConstructionPage() {
                   load balancing.
                 </p>
                 <p>
-                  Evolved from MR Infratech Projects (established in 2018) and
+                  Delivering projects since 2018 and
                   headquartered at Ansal's Corporate Plaza in Palam Vihar in Gurugram,
                   Haryana, Aamira Infraventure operates under CIN{" "}
                   <span className="font-mono text-xs text-[#0b2249]">
@@ -977,7 +977,7 @@ export default function SchoolsUniversitiesConstructionPage() {
                   <li className="flex items-start gap-2.5">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                     <span>
-                      Evolved from MR Infratech Projects (Est. 2018); CIN
+                      Aamira (Est. 2018); CIN
                       U42909HR2026PTC140790.
                     </span>
                   </li>

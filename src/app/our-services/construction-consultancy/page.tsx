@@ -699,7 +699,7 @@ const ADVISORY_FAQS = [
     question:
       "What makes Aamira's PMC advice grounded in real site execution?",
     answer:
-      "Evolved from MR Infratech Projects (Est. 2018; CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), our PMC company in India builds real hospitals, hotels, FM2 floors, and DI pipelines with a 50+ permanent workforce.",
+      "Delivering projects since 2018 (CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), Aamira's PMC company in India builds real hospitals, hotels, FM2 floors, and DI pipelines with a 50+ permanent workforce.",
   },
   {
     question:
@@ -1090,7 +1090,7 @@ export default function ConstructionConsultancyPage() {
                       Est. 2018
                     </p>
                     <p className="text-[10px] uppercase tracking-wider text-slate-500">
-                      MR Infratech
+                      Aamira
                     </p>
                   </div>
                   <div>
@@ -1203,8 +1203,8 @@ export default function ConstructionConsultancyPage() {
                   measurements, and protecting schedule critical paths.
                 </p>
                 <p>
-                  What makes Aamira Infraventure distinct is our dual heritage.
-                  Evolved from MR Infratech Projects (Est. 2018) under founder{" "}
+                  What makes Aamira Infraventure distinct is our execution depth.
+                  Delivering projects since 2018 under founder{" "}
                   {COMPANY.leadership.name}, our engineers pour real concrete,
                   erect real PEB frames, test real DI water pipelines, and
                   commission complex hospitals and hotels. That hands-on memory
@@ -2053,7 +2053,7 @@ export default function ConstructionConsultancyPage() {
                   <strong className="text-[#0b2249]">
                     Aamira Infraventure Private Limited
                   </strong>{" "}
-                  (evolved from MR Infratech Projects, Est. 2018; CIN{" "}
+                  (delivering since 2018; CIN{" "}
                   {COMPANY.cin}), our{" "}
                   
                     construction consultancy India

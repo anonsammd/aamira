@@ -105,7 +105,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
     heroImageAlt:
       "Aamira Infraventure engineering and civil construction workforce serving Gurugram and Delhi NCR",
     geoAnswerBlock:
-      "Aamira Infraventure Private Limited is a Gurugram-headquartered turnkey construction company (SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017) serving corporate, healthcare, hospitality, and industrial clients across Gurgaon, IMT Manesar, Udyog Vihar, and Delhi NCR. Evolved from MR Infratech Projects (Est. 2018), the 50+ member team executes Design & Build EPC, RCC/PEB structures, TR34 FM2 flooring, and PMC consultancy under one roof.",
+      "Aamira (Aamira Infraventure Private Limited) is a Gurugram-headquartered turnkey construction company (SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017) serving corporate, healthcare, hospitality, and industrial clients across Gurgaon, IMT Manesar, Udyog Vihar, and Delhi NCR. Delivering projects since 2018, Aamira's 50+ member team executes Design & Build EPC, RCC/PEB structures, TR34 FM2 flooring, and PMC consultancy under one roof.",
     editorialTitle: "Why Developers & Corporates Choose Our Gurugram Engineering Desk",
     editorialParagraphs: [
       "Building in Gurugram demands speed, zero-ambiguity BOQ pricing, and strict compliance with HSVP, GMDA, and DTCP norms. Whether a landowner is developing a high-street SCO plaza on Golf Course Extension Road or a logistics promoter is erecting a clear-span PEB warehouse in IMT Manesar, fragmented contracting leads to basement seepage, MEP clashes, and costly handover delays.",
@@ -116,7 +116,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       { label: "HQ Office", value: "Ansal's Corporate Plaza, Palam Vihar", detail: "Ansal's Corporate Plaza, Palam Vihar, Gurugram – 122017" },
       { label: "Workforce", value: "50+", detail: "Permanent Engineers & Field Team" },
       { label: "Seismic Std", value: "Zone IV", detail: "IS 1893 / IS 13920 Ductile RCC" },
-      { label: "Heritage", value: "2018+", detail: "Evolved from MR Infratech Projects" },
+      { label: "Heritage", value: "2018+", detail: "Delivered by Aamira" },
     ],
     corridors: [
       {

@@ -298,7 +298,7 @@ const FAQS = [
     question:
       "Why choose Aamira Infraventure as your mall construction company India?",
     answer:
-      "Aamira Infraventure Private Limited (CIN U42909HR2026PTC140790, evolved from MR Infratech Projects, Est. 2018) operates from Gurugram with a 50+ member permanent workforce led by Founder Mr. Manish Kumar Rai (14+ years civil and PEB experience). As a mall construction company India, shopping mall builders, and retail construction contractor, we integrate RCC frames, FM2 laser-screed flatness, and MEP control for shopping mall and atrium glazing construction contractors India and multi-level basement parking and NBC fire-compliant retail builders.",
+      "Aamira (Aamira Infraventure Private Limited, CIN U42909HR2026PTC140790, Est. 2018) operates from Gurugram with a 50+ member permanent workforce led by Founder Mr. Manish Kumar Rai (14+ years civil and PEB experience). As a mall construction company India, shopping mall builders, and retail construction contractor, we integrate RCC frames, FM2 laser-screed flatness, and MEP control for shopping mall and atrium glazing construction contractors India and multi-level basement parking and NBC fire-compliant retail builders.",
   },
   {
     question:
@@ -1543,8 +1543,8 @@ export default function MallsRetailConstructionPage() {
               Developers evaluating a{" "}
               mall construction company India or{" "}
               retail construction contractor need verifiable
-              engineering discipline rather than theoretical promises. Evolved
-              from MR Infratech Projects (Est. 2018) with a permanent 50+ member
+              engineering discipline rather than theoretical promises. Delivering
+              since 2018 with a permanent 50+ member
               workforce led by {COMPANY.leadership.name}, Aamira executes complex
               commercial, hospitality, healthcare, industrial flooring, and
               utility infrastructure across India.

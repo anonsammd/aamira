@@ -834,7 +834,7 @@ export default function CommercialHighStreetsPage() {
             specialized heavy-load or armored bays on short fit-out timelines.
           </p>
           <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
-            Evolved from MR Infratech Projects (established in 2018) and led by
+            Delivering projects since 2018 and led by
             Founder &amp; Director Mr. Manish Kumar Rai with over 14 years of
             hands-on civil and PEB leadership, Aamira Infraventure Private Limited
             operates out of SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana. Our

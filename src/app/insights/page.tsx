@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen, Clock } from "lucide-react";
 import { getAllInsights } from "@/lib/content";
-import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
+import { AAMIRA_BRAND_FAQS } from "@/data/faqs";
+import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { PanIndiaScopeBlock } from "@/components/sections/PanIndiaScopeBlock";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
@@ -25,10 +27,13 @@ export default function InsightsPage() {
   return (
     <>
       <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Insights", path: "/insights" },
-        ])}
+        data={[
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Insights", path: "/insights" },
+          ]),
+          faqJsonLd(AAMIRA_BRAND_FAQS),
+        ]}
       />
 
       <section className="bg-blueprint-dark pt-24 pb-10 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
@@ -85,6 +90,11 @@ export default function InsightsPage() {
       <PanIndiaScopeBlock
         title="Engineering & Turnkey Construction Domains Covered Across India"
         intro="Explore the core civil, industrial, healthcare, hospitality, and commercial execution verticals behind our technical field guides."
+      />
+
+      <FaqSection
+        title="About Aamira — Brand & Engineering FAQs"
+        faqs={AAMIRA_BRAND_FAQS}
       />
 
       <SharedCTA />

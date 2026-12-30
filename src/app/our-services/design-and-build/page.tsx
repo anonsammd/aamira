@@ -857,7 +857,7 @@ const FAQS = [
     question:
       "What verified hospital and hospitality credentials back Aamira Infraventure?",
     answer:
-      "Evolved from MR Infratech Projects (Est. 2018; CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), our EPC contractor India and design and build company record includes The Grand Dreams Delhi, RS Healthcare Aurangabad & Dehri-on-Son, and Shalyam Hospital Gopalganj.",
+      "Delivering projects since 2018 (CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), Aamira's EPC contractor India and design and build company record includes The Grand Dreams Delhi, RS Healthcare Aurangabad & Dehri-on-Son, and Shalyam Hospital Gopalganj.",
   },
   {
     question:
@@ -1044,7 +1044,7 @@ export default function DesignAndBuildPage() {
                 Est. 2018
               </div>
               <p className="mt-1 text-xs text-slate-300">
-                MR Infratech Projects heritage delivering Pan-India
+                Aamira delivering Pan-India
               </p>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
@@ -1154,8 +1154,7 @@ export default function DesignAndBuildPage() {
               engineering transparency across every running bill.
             </p>
             <p>
-              Aamira Infraventure brings ground-tested discipline forged through
-              MR Infratech Projects since 2018. As an active{" "}
+              Aamira Infraventure brings ground-tested discipline built since 2018. As an active{" "}
               
                 turnkey construction company in India
               
@@ -1603,7 +1602,7 @@ export default function DesignAndBuildPage() {
             
               turnkey construction company in India
             {" "}
-            team (evolved from MR Infratech Projects, Est. 2018), demonstrating
+            team (Aamira, Est. 2018), demonstrating
             how an accountable{" "}
             EPC contractor India and{" "}
             design and build company{" "}

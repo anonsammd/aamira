@@ -190,7 +190,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       },
     ],
     areaServed: ["Noida", "Noida Expressway", "Sector 62", "Sector 63", "Sector 18", "Sector 142", "Uttar Pradesh"],
-    updatedAt: "2026-12-25",
+    updatedAt: "2026-12-30",
   },
 
   {
@@ -368,7 +368,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       },
     ],
     areaServed: ["Greater Noida", "Noida Extension", "Ecotech", "Surajpur", "Kasna", "Yamuna Expressway", "Jewar", "Uttar Pradesh"],
-    updatedAt: "2026-12-25",
+    updatedAt: "2026-12-30",
   },
 
   {
@@ -545,7 +545,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       },
     ],
     areaServed: ["Patna", "Bailey Road", "Danapur", "Bihta", "Kankarbagh", "Bihar"],
-    updatedAt: "2026-12-25",
+    updatedAt: "2026-12-30",
   },
 
   {
@@ -717,7 +717,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       },
     ],
     areaServed: ["Jaipur", "Sitapura", "Bagru", "Mahindra World City", "Vaishali Nagar", "Kukas", "Rajasthan"],
-    updatedAt: "2026-12-25",
+    updatedAt: "2026-12-30",
   },
 
   {
@@ -888,6 +888,6 @@ export const NEW_LOCATIONS: LocationData[] = [
       },
     ],
     areaServed: ["Ahmedabad", "Sanand", "Changodar", "Bavla", "Aslali", "SG Highway", "Gujarat"],
-    updatedAt: "2026-12-25",
+    updatedAt: "2026-12-30",
   },
 ];

@@ -627,7 +627,7 @@ const FAQ_CATEGORIES = [
         question:
           "Does Aamira Infraventure build both regional multi-specialty hospitals and expansion wings?",
         answer:
-          "Yes. From our Gurugram HQ (Ansal's Corporate Plaza, Palam Vihar), Aamira Infraventure Private Limited (CIN U42909HR2026PTC140790; evolved from MR Infratech Projects, Est. 2018) builds new multi-storey hospitals and phased clinical expansions across India—backed by completed UG+6 Aurangabad and G+3 Gopalganj hospitals plus ongoing G+5 Dehri-on-Son execution in Bihar.",
+          "Yes. From our Gurugram HQ (Ansal's Corporate Plaza, Palam Vihar), Aamira (Aamira Infraventure Private Limited, CIN U42909HR2026PTC140790; building since 2018) builds new multi-storey hospitals and phased clinical expansions across India—backed by completed UG+6 Aurangabad and G+3 Gopalganj hospitals plus ongoing G+5 Dehri-on-Son execution in Bihar.",
       },
       {
         question:
@@ -815,7 +815,7 @@ export default function HospitalsHealthcareConstructionPage() {
                   </p>
 
                   <p className="text-sm leading-relaxed text-slate-300">
-                    Backed by the execution heritage of MR Infratech Projects (Est. 2018; CIN
+                    Backed by Aamira&apos;s execution track record since 2018 (CIN
                     U42909HR2026PTC140790) and led by Founder Mr. Manish Kumar Rai (14+ years civil
                     and PEB experience), our 50+ member permanent workforce has delivered completed
                     UG+6 and G+3 hospitals in Bihar alongside an ongoing G+5 repeat healthcare
@@ -1706,7 +1706,7 @@ export default function HospitalsHealthcareConstructionPage() {
                   Aamira Infraventure Private Limited
                 </div>
                 <p className="mt-1">
-                  Evolved from MR Infratech Projects (Est. 2018) • CIN U42909HR2026PTC140790
+                  Aamira (Est. 2018) &bull; CIN U42909HR2026PTC140790
                 </p>
                 <p className="mt-1">
                   SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017

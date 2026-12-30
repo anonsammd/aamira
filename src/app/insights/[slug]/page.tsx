@@ -8,9 +8,11 @@ import {
 } from "@/lib/content";
 import { SERVICES } from "@/data/services";
 import { COMPANY, SITE_URL } from "@/data/company";
-import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
+import { AAMIRA_BRAND_FAQS } from "@/data/faqs";
+import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
@@ -72,6 +74,7 @@ export default async function InsightArticlePage({
             { name: art.title, path: `/insights/${art.slug}` },
           ]),
           articleJsonLd,
+          faqJsonLd(AAMIRA_BRAND_FAQS),
         ]}
       />
 
@@ -168,6 +171,11 @@ export default async function InsightArticlePage({
       </article>
 
       <GoldSwooshDivider />
+
+      <FaqSection
+        title="About Aamira — Brand & Project FAQs"
+        faqs={AAMIRA_BRAND_FAQS}
+      />
 
       <SharedCTA />
     </>

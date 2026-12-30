@@ -24,7 +24,7 @@ export function Footer() {
               Building dependable spaces and infrastructure Pan-India through disciplined engineering, quality construction, and long-term value creation.
             </p>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 text-xs space-y-1">
-              <div className="text-[#d4af37]">{COMPANY.legalName}</div>
+              <div className="text-[#d4af37]">Aamira &bull; {COMPANY.legalName}</div>
               <div className="text-slate-400">
                 CIN: {COMPANY.cin} &bull; {COMPANY.roc}
               </div>

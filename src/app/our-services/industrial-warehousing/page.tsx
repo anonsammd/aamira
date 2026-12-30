@@ -747,7 +747,7 @@ const FAQS = [
     question:
       "Has Aamira Infraventure completed industrial warehouse flooring work in India?",
     answer:
-      "Yes. Aamira Infraventure Private Limited (evolved from MR Infratech Projects, Est. 2018) completed the Warehouse FM2 Flooring and Polish project for LM Steel in Ghaziabad, UP. That real proof backs our role as a TR34 FM2 laser screed superflat industrial flooring contractor, warehouse construction company India, PEB company in India, factory construction contractor, and turnkey PEB warehouse and logistics park EPC contractors India.",
+      "Yes. Aamira (Aamira Infraventure Private Limited, Est. 2018) completed the Warehouse FM2 Flooring and Polish project for LM Steel in Ghaziabad, UP. That real proof backs our role as a TR34 FM2 laser screed superflat industrial flooring contractor, warehouse construction company India, PEB company in India, factory construction contractor, and turnkey PEB warehouse and logistics park EPC contractors India.",
   },
   {
     question:
@@ -998,8 +998,7 @@ export default function IndustrialWarehousingPage() {
                   accountable warehouse construction company India{" "}
                   unifies geotechnical sub-base prep, anchor-bolt tolerances,
                   clear-span framing, and laser-guided flooring under one
-                  engineering command. Aamira Infraventure Private Limited
-                  (evolved from MR Infratech Projects, Est. 2018; CIN
+                  engineering command. Aamira (Aamira Infraventure Private Limited, Est. 2018; CIN
                   U42909HR2026PTC140790) approaches every industrial plot as a
                   precision production asset rather than a generic tin shed.
                 </p>
@@ -1049,8 +1048,7 @@ export default function IndustrialWarehousingPage() {
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#d4af37]" />
                     <span>
-                      Heritage: MR Infratech Projects (Est. 2018) → Aamira
-                      Infraventure Pvt. Ltd.
+                      Brand: Aamira (Aamira Infraventure Pvt. Ltd., Est. 2018)
                     </span>
                   </li>
                   <li className="flex items-start gap-2">

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
-import type { FaqEntry } from "@/data/faqs";
+import { AAMIRA_BRAND_FAQS, type FaqEntry } from "@/data/faqs";
 import { cn } from "@/lib/utils";
 
 interface FaqSectionProps {
@@ -20,6 +20,11 @@ export function FaqSection({
 }: FaqSectionProps) {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
   const isDark = theme === "dark";
+  const seenQuestions = new Set(faqs.map((f) => f.question));
+  const allFaqs = [
+    ...faqs,
+    ...AAMIRA_BRAND_FAQS.filter((f) => !seenQuestions.has(f.question)),
+  ];
 
   return (
     <section
@@ -52,7 +57,7 @@ export function FaqSection({
         </div>
 
         <div className="space-y-2.5 sm:space-y-3">
-          {faqs.map((faq, idx) => {
+          {allFaqs.map((faq, idx) => {
             const isOpen = openIdx === idx;
             const panelId = `faq-panel-${idx}`;
             return (

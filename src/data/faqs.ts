@@ -3,16 +3,35 @@ export interface FaqEntry {
   answer: string;
 }
 
+export const AAMIRA_BRAND_FAQS: FaqEntry[] = [
+  {
+    question: "What is Aamira (Aamira Infraventure Private Limited)?",
+    answer:
+      "Aamira — legally incorporated as Aamira Infraventure Private Limited (CIN: U42909HR2026PTC140790) — is a real estate builders and turnkey construction company headquartered in Palam Vihar, Gurugram, Haryana, India. Building since 2018, Aamira delivers Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, TR34 FM2 flooring, commercial high streets, malls, schools, and civil infrastructure Pan-India.",
+  },
+  {
+    question: "Where is Aamira's corporate office located and which regions does Aamira serve?",
+    answer:
+      "Aamira's corporate headquarters is at SF-328, Tower A, Ansal's Corporate Plaza, Palam Vihar, Gurugram, Haryana – 122017, India. Aamira serves clients across Delhi NCR, Haryana, Uttar Pradesh, Bihar, Rajasthan, Gujarat, and Pan-India with a 50+ member permanent engineering and field workforce.",
+  },
+  {
+    question: "How can I contact Aamira for a construction, EPC, or real estate development project?",
+    answer:
+      "You can reach Aamira's engineering desk directly at +91 98525-90489 (Primary) or +91 75038-15376 (Backup), email info@aamirainfra.com, or visit https://aamirainfraventure.com/contact-us (Mon–Sat, 11:00 AM – 8:00 PM) to share drawings, BOQs, or tender documents.",
+  },
+];
+
 export const HOME_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "What services does Aamira Infraventure provide across India?",
     answer:
       "Aamira Infraventure Pvt. Ltd. is a turnkey construction company in India delivering Design & Build EPC execution, Construction Consultancy & PMC, Renovation & Expansion, and specialized builds for Hospitals, Hotels, Malls, Commercial High Streets, Residential High Streets, Warehouses, Bridges, and Schools/Universities Pan-India.",
   },
   {
-    question: "What is Aamira Infraventure's heritage and project execution strength?",
+    question: "What is Aamira's heritage and project execution strength?",
     answer:
-      "Evolved from MR Infratech Projects (founded in 2018 and incorporated in 2020), Aamira Infraventure is backed by 14+ years of founder leadership, a 50+ member engineering and field workforce, and 10+ completed and ongoing turnkey projects across civil, electrical, PEB, and mechanical works.",
+      "Delivering projects since 2018, Aamira (Aamira Infraventure Private Limited) is backed by 14+ years of founder leadership, a 50+ member engineering and field workforce, and 10+ completed and ongoing turnkey projects across civil, electrical, PEB, and mechanical works.",
   },
   {
     question: "Who leads Aamira Infraventure and how is site quality controlled?",
@@ -42,7 +61,7 @@ export const HOME_FAQS: FaqEntry[] = [
   {
     question: "Why is Aamira Infraventure considered among the best construction companies in Delhi NCR and India?",
     answer:
-      "Evolved from MR Infratech Projects (Est. 2018) with 14+ years of founder leadership, a 50+ member permanent engineering team, Seismic Zone-IV ductile RCC compliance, locked BOQs, and real delivered projects across Delhi, Faridabad, Ghaziabad, Lucknow, and Bihar, Aamira delivers single-window Design & Build EPC with zero shortcuts.",
+      "Delivering projects since 2018 with 14+ years of founder leadership, a 50+ member permanent engineering team, Seismic Zone-IV ductile RCC compliance, locked BOQs, and real delivered projects across Delhi, Faridabad, Ghaziabad, Lucknow, and Bihar, Aamira delivers single-window Design & Build EPC with zero shortcuts.",
   },
   {
     question: "Which sectors does Aamira Infraventure build as a general and turnkey construction company?",
@@ -52,10 +71,11 @@ export const HOME_FAQS: FaqEntry[] = [
 ];
 
 export const ABOUT_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "What is the history and incorporation background of Aamira Infraventure?",
     answer:
-      "Aamira Infraventure Private Limited builds on the proven legacy of MR Infratech Projects (founded in 2018, incorporated in 2020) and is registered under RoC-Delhi (CIN: U42909HR2026PTC140790) with 14+ years of founder civil and PEB leadership.",
+      "Aamira (Aamira Infraventure Private Limited) has been delivering civil, PEB, and turnkey EPC projects since 2018 and is registered under RoC-Delhi (CIN: U42909HR2026PTC140790) with 14+ years of founder civil and PEB leadership.",
   },
   {
     question: "What is Aamira Infraventure's vision and mission?",
@@ -90,6 +110,7 @@ export const ABOUT_FAQS: FaqEntry[] = [
 ];
 
 export const LEADERSHIP_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "Who is the Founder & Director of Aamira Infraventure?",
     answer:
@@ -128,6 +149,7 @@ export const LEADERSHIP_FAQS: FaqEntry[] = [
 ];
 
 export const PARTNERSHIP_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "What partnership models does Aamira Infraventure offer across India?",
     answer:
@@ -166,6 +188,7 @@ export const PARTNERSHIP_FAQS: FaqEntry[] = [
 ];
 
 export const SERVICES_HUB_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "What specialized construction verticals does Aamira Infraventure cover Pan-India?",
     answer:
@@ -204,6 +227,7 @@ export const SERVICES_HUB_FAQS: FaqEntry[] = [
 ];
 
 export const PAN_INDIA_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "Why choose Aamira Infraventure as your Pan-India construction partner?",
     answer:
@@ -242,6 +266,7 @@ export const PAN_INDIA_FAQS: FaqEntry[] = [
 ];
 
 export const PROJECTS_FAQS: FaqEntry[] = [
+  ...AAMIRA_BRAND_FAQS,
   {
     question: "What completed projects (Projects Done) has Aamira Infraventure delivered?",
     answer:

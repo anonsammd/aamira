@@ -3,6 +3,13 @@
 // Every page gets its own content-matched construction keywords (zero unrelated topics).
 
 const BASE_BRAND_TAGS = [
+  "aamira",
+  "aamira construction",
+  "aamira builders",
+  "aamira real estate builders",
+  "aamira gurugram",
+  "aamira infra",
+  "aamira india",
   "aamira infraventure",
   "aamira infraventure private limited",
   "best construction company in india",

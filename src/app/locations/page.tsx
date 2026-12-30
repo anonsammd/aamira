@@ -5,9 +5,11 @@ import {
   NCR_LOCATIONS,
   PROJECT_CITY_LOCATIONS,
 } from "@/data/locations";
-import { buildMetadata, breadcrumbJsonLd } from "@/data/seo";
+import { AAMIRA_BRAND_FAQS } from "@/data/faqs";
+import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/data/seo";
 import { BlueprintRule, GsapReveal } from "@/components/motion/MotionPrimitives";
 import { GoldSwooshDivider } from "@/components/brand/GoldSwooshDivider";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
@@ -45,10 +47,13 @@ export default function LocationsHubPage() {
   return (
     <>
       <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "Home", path: "/" },
-          { name: "Service Locations", path: "/locations" },
-        ])}
+        data={[
+          breadcrumbJsonLd([
+            { name: "Home", path: "/" },
+            { name: "Service Locations", path: "/locations" },
+          ]),
+          faqJsonLd(AAMIRA_BRAND_FAQS),
+        ]}
       />
 
       <section className="bg-blueprint-dark pt-24 pb-12 text-white sm:pt-32 sm:pb-16 lg:pt-36 lg:pb-20">
@@ -181,6 +186,11 @@ export default function LocationsHubPage() {
           </div>
         </div>
       </section>
+
+      <FaqSection
+        title="About Aamira — Brand & Regional FAQs"
+        faqs={AAMIRA_BRAND_FAQS}
+      />
 
       <SharedCTA
         eyebrow="PLANNING A PROJECT?"

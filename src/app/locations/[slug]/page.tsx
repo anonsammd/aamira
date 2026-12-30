@@ -28,7 +28,17 @@ import { QuoteForm } from "@/components/forms/QuoteForm";
 import { SharedCTA } from "@/components/sections/SharedCTA";
 import { JsonLd } from "@/components/sections/JsonLd";
 
-const STANDALONE_LOCATION_SLUGS = new Set(["gurugram", "delhi", "delhi-ncr", "haryana"]);
+const STANDALONE_LOCATION_SLUGS = new Set([
+  "gurugram",
+  "delhi",
+  "delhi-ncr",
+  "haryana",
+  "noida",
+  "greater-noida",
+  "patna",
+  "jaipur",
+  "ahmedabad",
+]);
 
 export function generateStaticParams() {
   return LOCATIONS.filter((loc) => !STANDALONE_LOCATION_SLUGS.has(loc.slug)).map((loc) => ({

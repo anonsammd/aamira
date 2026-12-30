@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { COMPANY, SITE_URL } from "./company";
+import { AAMIRA_BRAND_FAQS } from "./faqs";
 import { resolveArticleTags } from "./seo-tags";
 
 export interface PageSeoInput {
@@ -208,13 +209,13 @@ export function organizationJsonLd() {
     "@type": ["Organization", "GeneralContractor", "LocalBusiness"],
     "@id": `${SITE_URL}/#organization`,
     name: COMPANY.legalName,
-    alternateName: [COMPANY.brandName, COMPANY.shortName, "MR Infratech Projects"],
+    alternateName: [...COMPANY.brandAliases],
     url: SITE_URL,
     logo: `${SITE_URL}/brand/logo-dark.png`,
     image: `${SITE_URL}/images/projects/grand-dreams-hero.jpg`,
     description: COMPANY.about.intro,
     disambiguatingDescription:
-      "Aamira Infraventure Private Limited (CIN: U42909HR2026PTC140790), headquartered in Gurugram, Haryana, evolved from MR Infratech Projects (Est. 2018) and delivers turnkey civil construction, PEB warehouses, NABH-ready hospitals, hotels, and EPC infrastructure across Delhi NCR, Haryana, Gujarat, Rajasthan, and Pan-India.",
+      "Aamira (Aamira Infraventure Private Limited, CIN: U42909HR2026PTC140790) is a real estate builder, turnkey civil construction, PEB warehousing, and EPC infrastructure company headquartered in Gurugram, Haryana, India. Delivering projects since 2018, Aamira builds NABH-ready hospitals, luxury hotels, warehouses, commercial buildings, schools, and DI pipelines across Delhi NCR, Haryana, Gujarat, Rajasthan, Bihar, Uttar Pradesh, and Pan-India.",
     telephone: COMPANY.phoneDisplay,
     email: COMPANY.emailPrimary,
     foundingDate: COMPANY.incorporationDate,
@@ -347,7 +348,14 @@ export function websiteJsonLd() {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     url: SITE_URL,
-    name: COMPANY.brandName,
+    name: COMPANY.exactBrand,
+    alternateName: [
+      COMPANY.brandName,
+      COMPANY.shortName,
+      COMPANY.legalName,
+    ],
+    description:
+      "Official website of Aamira (Aamira Infraventure Private Limited) — Gurugram-headquartered real estate builders, turnkey civil construction, PEB warehouse, hospital, hotel, and EPC infrastructure company in India.",
     publisher: { "@id": `${SITE_URL}/#organization` },
     inLanguage: "en-IN",
   };
@@ -367,10 +375,15 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
 }
 
 export function faqJsonLd(faqs: { question: string; answer: string }[]) {
+  const seen = new Set(faqs.map((f) => f.question));
+  const merged = [
+    ...faqs,
+    ...AAMIRA_BRAND_FAQS.filter((f) => !seen.has(f.question)),
+  ];
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: faqs.map((f) => ({
+    mainEntity: merged.map((f) => ({
       "@type": "Question",
       name: f.question,
       acceptedAnswer: {

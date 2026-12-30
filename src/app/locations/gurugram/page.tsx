@@ -1058,9 +1058,9 @@ export default function GurugramLocationPage() {
                     </dd>
                   </div>
                   <div className="flex justify-between gap-4 border-b border-[#e2dfd7] pb-2">
-                    <dt className="font-medium text-slate-600">Legacy Roots</dt>
+                    <dt className="font-medium text-slate-600">Established</dt>
                     <dd className="text-right font-semibold text-[#0b2249]">
-                      MR Infratech Projects (Est. 2018)
+                      Aamira (Est. 2018)
                     </dd>
                   </div>
                   <div className="flex justify-between gap-4 border-b border-[#e2dfd7] pb-2">

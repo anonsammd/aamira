@@ -213,7 +213,7 @@ export function GdHotelSeoDeepDive() {
               Turnkey Hotel, Banquet, Commercial &amp; Civil Construction Services Across India
             </h3>
             <p className="text-sm leading-relaxed text-slate-600">
-              Backed by our heritage from MR Infratech Projects (Est. 2018), a 50+ member permanent engineering and labor workforce, and 14+ years of leadership experience, Aamira Infraventure executes all specialized hotel, banquet, commercial, healthcare, industrial, and civil infrastructure scopes nationwide:
+              Backed by Aamira&apos;s execution track record since 2018, a 50+ member permanent engineering and labor workforce, and 14+ years of leadership experience, Aamira Infraventure executes all specialized hotel, banquet, commercial, healthcare, industrial, and civil infrastructure scopes nationwide:
             </p>
             <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
               {HOSPITALITY_AND_CONSTRUCTION_KEYWORDS.map((kw) => (

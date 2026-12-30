@@ -1,6 +1,13 @@
 export const SITE_URL = "https://aamirainfraventure.com";
 
 export const PRIMARY_SEO_KEYWORDS = [
+  // Exact-match brand capture keywords
+  "Aamira",
+  "Aamira Infraventure",
+  "Aamira construction",
+  "Aamira builders",
+  "Aamira Gurugram",
+  "Aamira real estate builders",
   // Existing long-tail keywords (100% preserved)
   "turnkey construction company in India",
   "civil construction and infrastructure contractors in India",
@@ -31,7 +38,15 @@ export const COMPANY = {
   legalName: "Aamira Infraventure Private Limited",
   brandName: "Aamira Infraventure",
   shortName: "Aamira Infra",
-  heritageNote: "Evolved from MR Infratech Projects (Est. 2018)",
+  exactBrand: "Aamira",
+  brandAliases: [
+    "Aamira",
+    "Aamira Infraventure",
+    "Aamira Infra",
+    "Aamira Infraventure Private Limited",
+    "Aamira Builders Gurugram",
+  ],
+  heritageNote: "Established in 2018 • Pan-India Civil & EPC Delivery",
   tagline: "Building Today, Shaping Tomorrow",
   philosophy: "Think Beyond. Develop Better. Create Lasting Value.",
   motto: "Quality and Timely Completion of Projects",
@@ -118,7 +133,7 @@ export const COMPANY = {
   },
   about: {
     intro:
-      "Aamira Infraventure Private Limited (evolved from MR Infratech Projects, founded in 2018 and incorporated in 2020) is a Pan-India civil construction, PEB, infrastructure, and turnkey EPC company delivering durable, code-compliant assets across India.",
+      "Aamira (Aamira Infraventure Private Limited, building since 2018) is a Pan-India civil construction, PEB, infrastructure, and turnkey EPC company delivering durable, code-compliant assets across India.",
     extendedIntro:
       "Backed by our 50+ member engineering and site team, we execute Factory Units, RCC & PEB Structures, Warehouses, Hospitals, Hotels, Malls, Schools, Minor Bridges, Culverts, CC/Bituminous Roads, FM2 Industrial Flooring, DI Water Supply Pipelines, STP/Sewerage, Glazing, ACP Cladding, and complete MEP & Interior Works across India.",
     vision:
@@ -183,6 +198,20 @@ export const COMPANY = {
     },
   ],
   keywords: [
+    // Exact-match brand capture keywords (added without removing any existing keyword)
+    "Aamira",
+    "Aamira Infraventure",
+    "Aamira Infra",
+    "Aamira construction",
+    "Aamira construction company",
+    "Aamira builders",
+    "Aamira real estate builders",
+    "Aamira Gurugram",
+    "Aamira Gurgaon",
+    "Aamira India",
+    "Aamira infrastructure",
+    "Aamira EPC",
+    "Aamira Infraventure Private Limited",
     // Existing long-tail keywords (100% preserved)
     "turnkey construction company in India",
     "civil construction and infrastructure contractors in India",

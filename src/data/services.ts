@@ -51,7 +51,7 @@ export const SERVICES: ServiceItem[] = [
       "Aamira Infraventure is a Pan-India Design & Build EPC contractor delivering turnkey construction across India, unifying concept planning, RCC and PEB structural engineering, MEP coordination, procurement, and civil execution under one accountable contract.",
     longOverview: [
       "Fragmented contracting creates friction between architects, structural consultants, MEP vendors, and labor-only civil contractors—resulting in variation claims and handover delays across India. As one of the trusted design and build EPC contractors in India, Aamira Infraventure places planning, value engineering, statutory coordination, and site execution under a single leadership team.",
-      "Backed by our heritage from MR Infratech Projects (Est. 2018) and a 50+ member permanent engineering and field workforce, we serve industrial, healthcare, hospitality, commercial, and institutional clients across India seeking predictable budgets, IS-code structural rigor, and transparent milestone governance from excavation to handover.",
+      "Backed by Aamira's execution track record since 2018 and a 50+ member permanent engineering and field workforce, we serve industrial, healthcare, hospitality, commercial, and institutional clients across India seeking predictable budgets, IS-code structural rigor, and transparent milestone governance from excavation to handover.",
     ],
     deliverables: [
       { label: "Concept & Structural Engineering", detail: "Feasibility, geotechnical coordination, IS-code RCC/PEB design, and clash-free MEP integration." },

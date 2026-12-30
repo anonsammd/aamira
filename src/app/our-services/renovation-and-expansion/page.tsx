@@ -618,7 +618,7 @@ const FAQS = [
     question:
       "What makes Aamira Infraventure reliable for live-site commercial building renovation and expansion India?",
     answer:
-      "Aamira Infraventure Private Limited combines the hands-on engineering heritage of MR Infratech Projects (Est. 2018; CIN U42909HR2026PTC140790) with a 50+ member permanent workforce led by Founder Mr. Manish Kumar Rai, bringing 14+ years of civil and PEB execution experience. Our live-site commercial building renovation and expansion India playbook enforces dust-tight negative-air hoardings, night-shift noisy works, redundant shoring, and LOTO utility protection so commercial operations stay safe and open throughout execution.",
+      "Aamira (Aamira Infraventure Private Limited, Est. 2018; CIN U42909HR2026PTC140790) combines hands-on engineering expertise with a 50+ member permanent workforce led by Founder Mr. Manish Kumar Rai, bringing 14+ years of civil and PEB execution experience. Our live-site commercial building renovation and expansion India playbook enforces dust-tight negative-air hoardings, night-shift noisy works, redundant shoring, and LOTO utility protection so commercial operations stay safe and open throughout execution.",
   },
   {
     question:
@@ -776,7 +776,7 @@ export default function RenovationAndExpansionPage() {
               </p>
 
               <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
-                Backed by the operational legacy of MR Infratech Projects (Est. 2018; CIN
+                Backed by Aamira&apos;s operational track record since 2018 (CIN
                 U42909HR2026PTC140790) and led by Founder Mr. Manish Kumar Rai with 14+ years of
                 hands-on civil and PEB execution, we serve commercial landlords, logistics operators,
                 banks, and institutions as an accountable commercial renovation contractor operating
@@ -814,7 +814,7 @@ export default function RenovationAndExpansionPage() {
               <div className="grid grid-cols-2 gap-3 border-t border-white/10 pt-6 sm:grid-cols-4">
                 <div>
                   <div className="font-display text-xl font-semibold text-[#e6c86b]">2018</div>
-                  <div className="text-[11px] text-slate-300">Legacy Heritage (MR Infratech)</div>
+                  <div className="text-[11px] text-slate-300">Delivering Since (Aamira)</div>
                 </div>
                 <div>
                   <div className="font-display text-xl font-semibold text-[#e6c86b]">14+ Yrs</div>
@@ -943,7 +943,7 @@ export default function RenovationAndExpansionPage() {
                 Aamira Infraventure Private Limited
               </h3>
               <p className="mt-2 text-xs leading-relaxed text-slate-600">
-                Evolved from MR Infratech Projects (Est. 2018). Registered civil, PEB, and turnkey
+                Aamira (Est. 2018). Registered civil, PEB, and turnkey
                 engineering firm executing complex retrofits and new builds across India.
               </p>
               <dl className="mt-5 space-y-3 border-t border-[#e2dfd7] pt-4 text-xs">

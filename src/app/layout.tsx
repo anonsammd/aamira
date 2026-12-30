@@ -39,11 +39,11 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Best Construction Company in India | Aamira Infraventure",
+    default: "Aamira — Aamira Infraventure | Best Construction Company in India",
     template: "%s",
   },
   description:
-    "Aamira Infraventure is a trusted construction company in India delivering turnkey Design & Build EPC, hotels, hospitals, PEB warehouses, malls, commercial high streets, schools & civil infrastructure.",
+    "Aamira (Aamira Infraventure Private Limited) is a Gurugram-headquartered real estate builders and construction company in India delivering turnkey Design & Build EPC, hotels, hospitals, PEB warehouses, malls, commercial high streets, schools & civil infrastructure.",
   keywords: [...COMPANY.keywords],
   authors: [{ name: COMPANY.leadership.name, url: `${SITE_URL}/leadership` }],
   creator: COMPANY.legalName,

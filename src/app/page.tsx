@@ -34,15 +34,15 @@ import { JsonLd } from "@/components/sections/JsonLd";
 
 export const metadata = buildMetadata({
   title:
-    "Best Construction Company in India | Turnkey, Hotel, Hospital, Warehouse & Commercial Builders — Aamira Infraventure",
+    "Aamira | Best Construction Company in India — Aamira Infraventure",
   description:
-    "Aamira Infraventure is a trusted construction company in India delivering turnkey Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, TR34 FM2 flooring, commercial high streets, malls, schools & infrastructure across Delhi, Gurugram, Noida, Bihar, Haryana, Gujarat & Rajasthan.",
+    "Aamira (Aamira Infraventure Private Limited, Gurugram) is a trusted real estate builders & construction company in India delivering turnkey Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, TR34 FM2 flooring, commercial high streets, malls, schools & infrastructure across Delhi, Gurugram, Noida, Bihar, Haryana, Gujarat & Rajasthan.",
   ogTitle:
-    "Best Construction Company in India | Aamira Infraventure Pvt. Ltd.",
+    "Aamira | Aamira Infraventure — Best Construction Company in India",
   twitterTitle:
-    "Best Construction Company in India | Hotel, Hospital & PEB Builders — Aamira",
+    "Aamira | Best Construction Company in India — Hotel, Hospital & PEB Builders",
   imageAlt:
-    "Aamira Infraventure — best construction company in India delivering hotels, hospitals, warehouses, commercial plazas, and turnkey EPC projects",
+    "Aamira (Aamira Infraventure) — real estate builders and best construction company in India delivering hotels, hospitals, warehouses, commercial plazas, and turnkey EPC projects",
   path: "/",
   keywords: [...COMPANY.keywords],
 });
@@ -116,11 +116,11 @@ export default function HomePage() {
       <JsonLd
         data={aioseoGraphJsonLd({
           path: "/",
-          name: "Best Construction Company in India | Aamira Infraventure",
+          name: "Aamira | Best Construction Company in India — Aamira Infraventure",
           description:
-            "Aamira Infraventure delivers turnkey Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, schools & commercial builds across India.",
+            "Official website of Aamira (Aamira Infraventure Private Limited), a Gurugram-headquartered real estate builders & turnkey construction company delivering Design & Build EPC, luxury hotels, NABH-ready hospitals, PEB warehouses, schools & commercial builds across India.",
           image: "/images/projects/grand-dreams-hero.jpg",
-          imageAlt: "Aamira Infraventure — Best Construction Company in India",
+          imageAlt: "Aamira (Aamira Infraventure) — Best Construction Company in India",
           breadcrumbName: "Home",
         })}
       />
@@ -162,7 +162,7 @@ export default function HomePage() {
             </div>
             <div className="flex items-start gap-2 text-slate-300 sm:items-center lg:shrink-0">
               <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#d4af37] sm:mt-0" />
-              <span>Pan-India Execution &bull; Evolved from MR Infratech Projects (Est. 2018)</span>
+              <span>Pan-India Execution &bull; Aamira (Est. 2018)</span>
             </div>
           </div>
         </div>
@@ -519,7 +519,7 @@ export default function HomePage() {
             </h2>
             <BlueprintRule />
             <div className="rounded-2xl border-l-4 border-[#d4af37] bg-[#f8f7f3] p-5 text-sm leading-relaxed text-[#0b2249] sm:text-base">
-              <strong>Executive Summary:</strong> Aamira Infraventure Private Limited (evolved from MR Infratech Projects, Est. 2018; CIN: U42909HR2026PTC140790) is a Gurugram-headquartered Pan-India construction company and Design &amp; Build EPC contractor delivering hotels, banquet halls, multi-specialty hospitals, PEB warehouses, TR34 FM2 superflat flooring, commercial high streets, malls, schools, residential towers, and DI water pipelines with a 50+ member engineering and field workforce.
+              <strong>What is Aamira? (Executive Summary):</strong> <strong>Aamira</strong> — legally incorporated as <strong>Aamira Infraventure Private Limited</strong> (delivering projects since 2018; CIN: U42909HR2026PTC140790) — is a Gurugram-headquartered real estate builders, Pan-India construction company, and Design &amp; Build EPC contractor delivering hotels, banquet halls, multi-specialty hospitals, PEB warehouses, TR34 FM2 superflat flooring, commercial high streets, malls, schools, residential towers, and DI water pipelines with a 50+ member engineering and field workforce.
             </div>
           </div>
 

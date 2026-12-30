@@ -515,7 +515,7 @@ const PIPELINE_QA_NOTES = [
 const FAQS = [
   {
     question: `Why choose Aamira Infraventure as the ${K1}?`,
-    answer: `Headquartered in Gurugram (Ansal's Corporate Plaza, Palam Vihar) with a 50+ member workforce led by Founder & Director Mr. Manish Kumar Rai (14+ years experience), Aamira evolved from MR Infratech Projects (Est. 2018) to deliver RCC, PEB, FM2 slabs, pipelines, hospitals, and hotels with transparent QA/EHS discipline expected from the ${K1}.`,
+    answer: `Headquartered in Gurugram (Ansal's Corporate Plaza, Palam Vihar) with a 50+ member workforce led by Founder & Director Mr. Manish Kumar Rai (14+ years experience), Aamira has been delivering since 2018—executing RCC, PEB, FM2 slabs, pipelines, hospitals, and hotels with transparent QA/EHS discipline expected from the ${K1}.`,
   },
   {
     question: `Which Haryana corridors do the ${K2} cover from Gurugram HQ?`,
@@ -1079,7 +1079,7 @@ export default function HaryanaLocationPage() {
               </div>
               <div className="mt-5 space-y-3 text-sm leading-relaxed text-slate-200">
                 <p>
-                  Evolved from MR Infratech Projects (Est. 2018) with a 50+
+                  Delivering projects since 2018 with a 50+
                   member engineering and site team, our Gurugram HQ leads
                   estimation, EHS audits, and drawing reviews for clients hiring
                   the {K1} and the {K2}. Direct founder oversight accelerates

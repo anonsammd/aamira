@@ -1175,7 +1175,7 @@ export default function DelhiLocationPage() {
               and verify real capital sites before signing.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-slate-700 sm:text-base">
-              Evolved from MR Infratech Projects (Est. 2018), Aamira serves
+              Delivering projects since 2018, Aamira serves
               promoters seeking the{" "}
               
                 best turnkey hotel and banquet construction contractors in Delhi
