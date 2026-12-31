@@ -537,7 +537,7 @@ export default function HomePage() {
                 Hospital, Hotel &amp; School Construction Company
               </h3>
               <p className="text-xs leading-relaxed text-slate-600 sm:text-sm">
-                As a proven hospital construction company (RS Healthcare UG+6 Aurangabad, G+5 Dehri-on-Son &amp; Shalyam G+3 Gopalganj), hotel construction company (The Grand Dreams, GD Hotel, Kapashera, Delhi), and school construction company (Seth MR Jaipuriya School, Lucknow), we build NABH-ready healthcare, luxury hospitality, and campus infrastructure.
+                As a proven hospital construction company (Million Hope Pvt. Ltd. UG+6 Aurangabad, RS Healthcare G+5 Dehri-on-Son &amp; Shalyam G+3 Gopalganj), hotel construction company (The Grand Dreams, GD Hotel, Kapashera, Delhi), and school construction company (Seth MR Jaipuriya School, Lucknow), we build NABH-ready healthcare, luxury hospitality, and campus infrastructure.
               </p>
             </div>
             <div className="space-y-2 rounded-xl border border-[#e2dfd7] bg-[#f8f7f3] p-4 sm:space-y-2.5 sm:rounded-2xl sm:p-6">

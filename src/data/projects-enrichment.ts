@@ -73,15 +73,15 @@ export const PROJECT_ENRICHMENTS: Record<string, ProjectEnrichment> = {
   },
   "rs-healthcare-hospital-aurangabad": {
     seoTitle:
-      "RS Healthcare UG+6 Hospital Aurangabad | Completed Hospital Construction Company Bihar",
+      "Million Hope Pvt. Ltd. UG+6 Hospital Aurangabad | Completed Hospital Construction Company Bihar",
     seoDescription:
-      "Completed UG+6 multi-specialty hospital (Million Hope Hospital) for RS Healthcare at Aurangabad, Bihar with modular OT, ICU wards & ACP facade by Aamira Infraventure.",
+      "Completed UG+6 multi-specialty hospital for Million Hope Pvt. Ltd. at Aurangabad, Bihar with modular OT, ICU wards & ACP facade by Aamira Infraventure.",
     ogTitle: "Completed UG+6 Hospital Aurangabad, Bihar | Aamira Infraventure",
-    twitterTitle: "RS Healthcare UG+6 Hospital Aurangabad | Aamira",
+    twitterTitle: "Million Hope Pvt. Ltd. UG+6 Hospital Aurangabad | Aamira",
     imageAlt:
       "Completed UG+6 multi-specialty hospital facade at Aurangabad Bihar by Aamira Infraventure — best hospital construction company",
     geoAnswerBlock:
-      "Aamira Infraventure completed the 7-level (UG+6) multi-specialty hospital building (Million Hope Hospital) for RS Healthcare at Aurangabad, Bihar. The turnkey scope covered seismic-compliant RCC superstructure, ACP exterior facade, modular Operation Theatre (OT) civil and surgical-light readiness, ICU wards, finished interior halls, and clinical MEP commissioning.",
+      "Aamira Infraventure completed the 7-level (UG+6) multi-specialty hospital building for Million Hope Pvt. Ltd. at Aurangabad, Bihar. The turnkey scope covered seismic-compliant RCC superstructure, ACP exterior facade, modular Operation Theatre (OT) civil and surgical-light readiness, ICU wards, finished interior halls, and clinical MEP commissioning.",
     keywords: [
       "hospital construction company in aurangabad",
       "hospital construction company in bihar",
@@ -95,7 +95,7 @@ export const PROJECT_ENRICHMENTS: Record<string, ProjectEnrichment> = {
     locationLabel: "Hospital Construction Company in Bihar",
     faqs: [
       {
-        question: "What clinical facilities were included in the RS Healthcare UG+6 Aurangabad hospital?",
+        question: "What clinical facilities were included in the Million Hope Pvt. Ltd. UG+6 Aurangabad hospital?",
         answer:
           "The completed UG+6 hospital covers emergency/OPD zoning, modular Operation Theatre (OT) shells with surgical lights, ICU/inpatient wards, finished interior halls, stretcher lifts, ACP facade, and utility commissioning.",
       },

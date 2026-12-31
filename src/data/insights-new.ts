@@ -93,7 +93,7 @@ export const NEW_INSIGHTS: InsightArticle[] = [
       },
       {
         heading: "2. Lessons from Our UG+6, G+5 & G+3 Hospital Builds in Bihar",
-        body: "Delivering RS Healthcare (Million Hope Hospital, UG+6, Aurangabad), Shalyam Hospital (G+3, Gopalganj), and ongoing RS Healthcare (G+5, Dehri-on-Son, Sasaram) proved that early MEP-shaft coordination eliminates expensive slab core-cutting and speeds up hospital opening.",
+        body: "Delivering Million Hope Pvt. Ltd. (Million Hope Hospital, UG+6, Aurangabad), Shalyam Hospital (G+3, Gopalganj), and ongoing RS Healthcare (G+5, Dehri-on-Son, Sasaram) proved that early MEP-shaft coordination eliminates expensive slab core-cutting and speeds up hospital opening.",
       },
       {
         heading: "3. Choosing a Hospital Construction Company in India",

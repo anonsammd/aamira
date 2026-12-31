@@ -293,7 +293,7 @@ export const LOCATION_ENRICHMENTS: Record<string, LocationEnrichment> = {
     seoTitle:
       "Best Construction Company in Bihar | Top Hospital, Hotel, School & Turnkey Builders",
     seoDescription:
-      "Best construction company in Bihar with 3 multi-specialty hospitals: completed UG+6 RS Healthcare (Aurangabad), G+3 Shalyam (Gopalganj) & ongoing G+5 Dehri-on-Son, Sasaram. Turnkey hospitals, hotels & schools.",
+      "Best construction company in Bihar with 3 multi-specialty hospitals: completed UG+6 Million Hope Pvt. Ltd. (Aurangabad), G+3 Shalyam (Gopalganj) & ongoing RS Healthcare G+5 Dehri-on-Son, Sasaram. Turnkey hospitals, hotels & schools.",
     ogTitle:
       "Best Construction Company in Bihar | 3 Multi-Specialty Hospitals — Aamira",
     twitterTitle: "Best Hospital & Construction Company in Bihar | Aamira",
@@ -316,7 +316,7 @@ export const LOCATION_ENRICHMENTS: Record<string, LocationEnrichment> = {
       {
         heading: "Three Multi-Specialty Hospitals: Why Bihar Healthcare Trusts Choose Aamira",
         paragraphs: [
-          "Healthcare construction in Bihar demands metro-grade engineering, seismic Zone III–IV safety, reliable material supply chains, and zero compromise on OT/ICU clearances. Aamira Infraventure delivered the UG+6 Million Hope Hospital (RS Healthcare) in Aurangabad—including modular OT shells, ICU wards, clinical halls, and ACP facade—alongside the G+3 Shalyam Hospital in Gopalganj, and earned a repeat G+5 hospital construction mandate from RS Healthcare at Dehri-on-Son, Sasaram.",
+          "Healthcare construction in Bihar demands metro-grade engineering, seismic Zone III–IV safety, reliable material supply chains, and zero compromise on OT/ICU clearances. Aamira Infraventure delivered the UG+6 Million Hope Hospital (Million Hope Pvt. Ltd.) in Aurangabad—including modular OT shells, ICU wards, clinical halls, and ACP facade—alongside the G+3 Shalyam Hospital in Gopalganj, and earned a repeat G+5 hospital construction mandate from RS Healthcare at Dehri-on-Son, Sasaram.",
         ],
         bullets: [
           "4.0m–4.5m clear floor heights for laminar-airflow HEPA HVAC and medical gas pipelines.",
@@ -341,7 +341,7 @@ export const LOCATION_ENRICHMENTS: Record<string, LocationEnrichment> = {
       {
         question: "Who is the best construction company in Bihar for hospitals and commercial buildings?",
         answer:
-          "Aamira Infraventure holds a proven track record of three multi-specialty hospitals in Bihar—RS Healthcare UG+6 (Aurangabad), Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—plus turnkey commercial, hotel, school, and warehouse capabilities across Patna and Bihar.",
+          "Aamira Infraventure holds a proven track record of three multi-specialty hospitals in Bihar—Million Hope Pvt. Ltd. UG+6 (Aurangabad), Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—plus turnkey commercial, hotel, school, and warehouse capabilities across Patna and Bihar.",
       },
     ],
   },

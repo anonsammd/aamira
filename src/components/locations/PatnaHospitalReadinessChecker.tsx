@@ -22,7 +22,7 @@ const SCALES = [
     id: "tertiary",
     label: "150+ Bed Tertiary / UG+6 Hospital",
     clearHeight: "4.2m – 4.5m clinical floors + basement plant",
-    structuralRef: "Comparable to RS Healthcare Million Hope (UG+6), Aurangabad",
+    structuralRef: "Comparable to Million Hope Pvt. Ltd. (UG+6), Aurangabad",
     authority: "Full NABH Entry/Full Standards + Dual Stretcher Cores + STP/ETP",
   },
   {

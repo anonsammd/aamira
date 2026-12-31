@@ -398,12 +398,12 @@ export const NEW_LOCATIONS: LocationData[] = [
     ],
     h1: "Best Construction Company in Patna for Hospitals, Hotels, Schools & Commercial Buildings",
     heroSummary:
-      "Backed by three real multi-specialty hospital projects across Bihar—completed UG+6 RS Healthcare (Aurangabad), completed G+3 Shalyam Hospital (Gopalganj), and ongoing G+5 RS Healthcare (Dehri-on-Son)—bringing metro-grade EPC execution to Patna, Bihta, Danapur, and Bailey Road.",
+      "Backed by three real multi-specialty hospital projects across Bihar—completed UG+6 Million Hope Pvt. Ltd. (Aurangabad), completed G+3 Shalyam Hospital (Gopalganj), and ongoing G+5 RS Healthcare (Dehri-on-Son)—bringing metro-grade EPC execution to Patna, Bihta, Danapur, and Bailey Road.",
     heroImage: "/images/projects/rs-healthcare-aurangabad.jpg",
     heroImageAlt:
       "Best construction company in Patna and Bihar delivering multi-specialty UG+6 hospital building — Aamira Infraventure",
     geoAnswerBlock:
-      "Aamira Infraventure is a proven hospital and turnkey construction company serving Patna, Bihar—with three multi-specialty hospital projects executed across Bihar (completed UG+6 RS Healthcare in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare in Dehri-on-Son, Sasaram). We deliver NABH-ready hospitals, hotels, banquet halls, K-12 schools, commercial high streets, and PEB warehouses across Patna, Bailey Road, Danapur, and Bihta.",
+      "Aamira Infraventure is a proven hospital and turnkey construction company serving Patna, Bihar—with three multi-specialty hospital projects executed across Bihar (completed UG+6 Million Hope Pvt. Ltd. in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare in Dehri-on-Son, Sasaram). We deliver NABH-ready hospitals, hotels, banquet halls, K-12 schools, commercial high streets, and PEB warehouses across Patna, Bailey Road, Danapur, and Bihta.",
     editorialTitle: "Metro-Grade Engineering Standards for Patna's Rapid Urban Expansion",
     editorialParagraphs: [
       "Patna is experiencing rapid institutional, healthcare, hospitality, and commercial growth across Bailey Road, Boring Road, Kankarbagh, Danapur, and the Bihta industrial/airport corridor. Healthcare trusts and commercial developers in Patna increasingly want disciplined, BOQ-locked, IS-code compliant construction instead of informal local contracting.",
@@ -472,7 +472,7 @@ export const NEW_LOCATIONS: LocationData[] = [
         context: "Complete Bihar healthcare portfolio",
       },
       {
-        label: "RS Healthcare UG+6 Hospital Aurangabad",
+        label: "Million Hope Pvt. Ltd. UG+6 Hospital Aurangabad",
         href: "/projects/rs-healthcare-hospital-aurangabad",
         context: "Modular OT, ICU & facade gallery",
       },
@@ -491,7 +491,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       {
         heading: "Why Healthcare Groups & Developers Choose Aamira in Patna & Bihar",
         paragraphs: [
-          "Repeat orders speak louder than marketing promises. After completing RS Healthcare's 7-level (UG+6) Million Hope Hospital in Aurangabad, Bihar, we earned a second multi-specialty hospital mandate (G+5) at Dehri-on-Son, Sasaram—alongside completing the G+3 Shalyam Hospital in Gopalganj. That regional supply-chain mastery directly benefits Patna hospitals, hotels, schools, and commercial builds.",
+          "Repeat orders speak louder than marketing promises. After completing Million Hope Pvt. Ltd.'s 7-level (UG+6) Million Hope Hospital in Aurangabad, Bihar, we earned a second multi-specialty hospital mandate (G+5) for RS Healthcare at Dehri-on-Son, Sasaram—alongside completing the G+3 Shalyam Hospital in Gopalganj. That regional supply-chain mastery directly benefits Patna hospitals, hotels, schools, and commercial builds.",
         ],
         bullets: [
           "Mill-certified Fe-550D steel, verified RMC/batching concrete quality, and documented cube testing.",
@@ -516,7 +516,7 @@ export const NEW_LOCATIONS: LocationData[] = [
       {
         question: "Which is the best construction company in Patna for multi-specialty hospitals?",
         answer:
-          "Aamira Infraventure is backed by three real multi-specialty hospital builds across Bihar—RS Healthcare UG+6 (Aurangabad), Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—delivering NABH-ready clinical engineering.",
+          "Aamira Infraventure is backed by three real multi-specialty hospital builds across Bihar—Million Hope Pvt. Ltd. UG+6 (Aurangabad), Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—delivering NABH-ready clinical engineering.",
       },
       {
         question: "Do you build commercial complexes, hotels, and banquet halls in Patna?",

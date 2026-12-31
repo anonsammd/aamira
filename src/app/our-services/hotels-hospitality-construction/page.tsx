@@ -409,7 +409,7 @@ const FAQS = [
     question:
       "Which real projects demonstrate Aamira Infraventure's civil and MEP execution discipline?",
     answer:
-      "Alongside The Grand Dreams (GD Hotel, Kapashera — AroraCrest Holdings, Ongoing), Aamira delivers RS Healthcare (G+5 Dehri-on-Son Ongoing, UG+6 Aurangabad Completed), Shalyam Hospital (G+3 Gopalganj Completed), Warehouse FM2 Flooring (LM Steel, Ghaziabad), 100mm DI Pipeline JJM (Sarvo Technologies, Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). That record backs our hotel construction company India, hospitality EPC contractor, and column-free banquet hall and acoustic guestroom builders team.",
+      "Alongside The Grand Dreams (GD Hotel, Kapashera — AroraCrest Holdings, Ongoing), Aamira delivers RS Healthcare (G+5 Dehri-on-Son Ongoing), Million Hope Pvt. Ltd. (UG+6 Aurangabad Completed), Shalyam Hospital (G+3 Gopalganj Completed), Warehouse FM2 Flooring (LM Steel, Ghaziabad), 100mm DI Pipeline JJM (Sarvo Technologies, Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). That record backs our hotel construction company India, hospitality EPC contractor, and column-free banquet hall and acoustic guestroom builders team.",
   },
   {
     question:

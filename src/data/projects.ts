@@ -245,15 +245,15 @@ export const PROJECTS: ProjectItem[] = [
   {
     slug: "rs-healthcare-hospital-aurangabad",
     oldSlug: "/project/milion-hope-hospital",
-    title: "Construction of Hospital (UG+6) for RS Healthcare at Aurangabad, Bihar",
-    shortTitle: "RS Healthcare (UG+6), Aurangabad",
+    title: "Construction of Hospital (UG+6) for Million Hope Pvt. Ltd. at Aurangabad, Bihar",
+    shortTitle: "Million Hope Pvt. Ltd. (UG+6), Aurangabad",
     category: "Healthcare Infrastructure",
     location: "Aurangabad, Bihar",
-    client: "RS Healthcare",
+    client: "Million Hope Pvt. Ltd.",
     status: "Completed",
-    seoTitle: "RS Healthcare UG+6 Hospital Aurangabad | Aamira Infra",
+    seoTitle: "Million Hope Pvt. Ltd. UG+6 Hospital Aurangabad | Aamira Infra",
     seoDescription:
-      "Completed UG+6 multi-specialty hospital building for RS Healthcare at Aurangabad, Bihar. End-to-end civil & MEP-ready delivery by Aamira Infraventure.",
+      "Completed UG+6 multi-specialty hospital building for Million Hope Pvt. Ltd. at Aurangabad, Bihar. End-to-end civil & MEP-ready delivery by Aamira Infraventure.",
     primaryKeyword: "hospital and healthcare construction company in India",
     image: "/images/projects/rs-healthcare-aurangabad.jpg",
     gallery: [
@@ -269,8 +269,8 @@ export const PROJECTS: ProjectItem[] = [
     galleryItems: [
       {
         src: "/images/projects/rs-healthcare-aurangabad.jpg",
-        alt: "Million Hope Hospital (RS Healthcare UG+6) completed exterior facade at Aurangabad, Bihar by Aamira Infraventure",
-        caption: "Completed UG+6 Exterior Facade — Million Hope Hospital (RS Healthcare), Aurangabad",
+        alt: "Million Hope Hospital (Million Hope Pvt. Ltd. UG+6) completed exterior facade at Aurangabad, Bihar by Aamira Infraventure",
+        caption: "Completed UG+6 Exterior Facade — Million Hope Hospital (Million Hope Pvt. Ltd.), Aurangabad",
       },
       {
         src: "/images/projects/million-hope-hospital/million-hope-hospital-modular-ot.jpg",
@@ -304,13 +304,13 @@ export const PROJECTS: ProjectItem[] = [
       },
       {
         src: "/images/projects/rs-healthcare-structure.jpg",
-        alt: "RS Healthcare hospital RCC superstructure execution in Bihar by Aamira Infraventure",
-        caption: "RCC Superstructure Execution Phase — RS Healthcare",
+        alt: "Million Hope Pvt. Ltd. hospital RCC superstructure execution in Bihar by Aamira Infraventure",
+        caption: "RCC Superstructure Execution Phase — Million Hope Pvt. Ltd.",
       },
     ],
     legacyThumb: "/images/projects/rs-healthcare-aurangabad.jpg",
     summary:
-      "Completed UG+6 multi-specialty hospital building for RS Healthcare at Aurangabad, Bihar—delivered from RCC structural frame through facade cladding, clinical interior readiness, and utility commissioning.",
+      "Completed UG+6 multi-specialty hospital building for Million Hope Pvt. Ltd. at Aurangabad, Bihar—delivered from RCC structural frame through facade cladding, clinical interior readiness, and utility commissioning.",
     challenge:
       "Constructing a 7-level (Lower Ground + 6 floors) acute-care hospital in Aurangabad required deep foundation stability, wide stretcher-accessible lift cores, and seamless coordination of clinical MEP shafts.",
     solution:
@@ -322,7 +322,7 @@ export const PROJECTS: ProjectItem[] = [
       "Earned repeat hospital construction mandate from RS Healthcare at Dehri-on-Son",
     ],
     specs: [
-      { label: "Client", value: "RS Healthcare" },
+      { label: "Client", value: "Million Hope Pvt. Ltd." },
       { label: "Configuration", value: "UG + 6 Floors (7 Levels)" },
       { label: "Location", value: "Aurangabad, Bihar" },
       { label: "Status", value: "Completed (Projects Done)" },

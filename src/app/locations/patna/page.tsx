@@ -468,7 +468,7 @@ export default function PatnaLocationPage() {
               },
               {
                 title: "Hospital & Healthcare Construction in Patna",
-                desc: "Healthcare promoters searching for a hospital construction company in Patna need teams who understand clinical workflow, not just brickwork. Drawing from Aamira's delivered UG+6 RS Healthcare Aurangabad, G+3 Shalyam Hospital Gopalganj, and ongoing G+5 Dehri-on-Son projects, we build 4.2m OT clear heights, positive/negative pressure isolation rooms, oxygen manifold rooms, and radiation-shielded radiology bunkers.",
+                desc: "Healthcare promoters searching for a hospital construction company in Patna need teams who understand clinical workflow, not just brickwork. Drawing from Aamira's delivered UG+6 Million Hope Pvt. Ltd. Aurangabad, G+3 Shalyam Hospital Gopalganj, and ongoing G+5 RS Healthcare Dehri-on-Son projects, we build 4.2m OT clear heights, positive/negative pressure isolation rooms, oxygen manifold rooms, and radiation-shielded radiology bunkers.",
               },
               {
                 title: "Hotels, Banquet Halls & Hospitality EPC",

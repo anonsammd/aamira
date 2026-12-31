@@ -14,7 +14,7 @@ import { JsonLd } from "@/components/sections/JsonLd";
 export const metadata = buildMetadata({
   title: "Projects Done | Completed Works India | Aamira Infra",
   description:
-    "Projects Done by Aamira Infraventure across India: RS Healthcare, Shalyam Hospital, FM2 Warehouse Flooring, DI Pipelines, School & Bank Vault.",
+    "Projects Done by Aamira Infraventure across India: Million Hope Pvt. Ltd., Shalyam Hospital, FM2 Warehouse Flooring, DI Pipelines, School & Bank Vault.",
   path: "/projects/done",
   keywords: [
     "completed civil construction projects India",
@@ -74,7 +74,7 @@ export default function ProjectsDonePage() {
               Verified Track Record Across Healthcare, Hospitality &amp; Public Infra
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">
-              From RS Healthcare&apos;s UG+6 multi-specialty hospital in Aurangabad and Shalyam Hospital in Gopalganj to LM Steel&apos;s FM2 warehouse floor in Ghaziabad, JJM DI pipelines in Faridabad, Seth MR Jaipuriya School in Lucknow, and HSBC Bank Vault Room in New Delhi, every completed project reflects Aamira Infraventure&apos;s commitment to quality and timely completion.
+              From Million Hope Pvt. Ltd.&apos;s UG+6 multi-specialty hospital in Aurangabad and Shalyam Hospital in Gopalganj to LM Steel&apos;s FM2 warehouse floor in Ghaziabad, JJM DI pipelines in Faridabad, Seth MR Jaipuriya School in Lucknow, and HSBC Bank Vault Room in New Delhi, every completed project reflects Aamira Infraventure&apos;s commitment to quality and timely completion.
             </p>
           </GsapReveal>
         </div>

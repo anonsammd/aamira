@@ -1448,7 +1448,7 @@ export default function DelhiLocationPage() {
                   Regional depth includes TR34 FM2 warehouse flooring for LM
                   Steel (Ghaziabad), 100mm DI water pipelines for Sarvo
                   Technologies (Faridabad), Seth MR Jaipuriya School (Lucknow),
-                  RS Healthcare hospitals in Aurangabad (UG+6) and Dehri-on-Son
+                  RS Healthcare hospital in Dehri-on-Son and Million Hope Pvt. Ltd. in Aurangabad (UG+6)
                   (G+5), and Shalyam Hospital (G+3). That consistency strengthens
                   the{" "}
                   

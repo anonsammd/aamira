@@ -1087,7 +1087,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
     badge: "3 Multi-Specialty Hospital Projects • Bihar",
     seoTitle: "Hospital Construction Company in Bihar | Aamira Infra",
     seoDescription:
-      "Proven hospital construction company in Bihar: completed RS Healthcare UG+6 (Aurangabad), Shalyam G+3 (Gopalganj) & ongoing G+5 Dehri-on-Son.",
+      "Proven hospital construction company in Bihar: completed Million Hope Pvt. Ltd. UG+6 (Aurangabad), Shalyam G+3 (Gopalganj) & ongoing RS Healthcare G+5 Dehri-on-Son.",
     primaryKeyword: "hospital construction company in Bihar",
     secondaryKeywords: [
       "multi specialty hospital builders Bihar",
@@ -1097,20 +1097,20 @@ const EXISTING_LOCATIONS: LocationData[] = [
     ],
     h1: "Multi-Specialty Hospital & Turnkey Construction Company in Bihar",
     heroSummary:
-      "Bihar's trusted healthcare construction partner—with two completed hospitals (RS Healthcare UG+6 at Aurangabad, Shalyam Hospital G+3 at Gopalganj) and an ongoing G+5 hospital for RS Healthcare at Dehri-on-Son, Sasaram.",
+      "Bihar's trusted healthcare construction partner—with two completed hospitals (Million Hope Pvt. Ltd. UG+6 at Aurangabad, Shalyam Hospital G+3 at Gopalganj) and an ongoing G+5 hospital for RS Healthcare at Dehri-on-Son, Sasaram.",
     heroImage: "/images/projects/rs-healthcare-aurangabad.jpg",
     heroImageAlt:
-      "Completed UG+6 multi-specialty hospital for RS Healthcare (Million Hope Hospital) in Aurangabad, Bihar",
+      "Completed UG+6 multi-specialty hospital for Million Hope Pvt. Ltd. (Million Hope Hospital) in Aurangabad, Bihar",
     geoAnswerBlock:
-      "Aamira Infraventure is a leading hospital and turnkey construction company in Bihar with three multi-specialty healthcare projects: completed UG+6 RS Healthcare (Million Hope Hospital) in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram. The team builds NABH-ready structures with modular OT prep, medical gas risers, and seismic-compliant RCC framing.",
+      "Aamira Infraventure is a leading hospital and turnkey construction company in Bihar with three multi-specialty healthcare projects: completed UG+6 Million Hope Pvt. Ltd. (Million Hope Hospital) in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram. The team builds NABH-ready structures with modular OT prep, medical gas risers, and seismic-compliant RCC framing.",
     editorialTitle: "Earned Repeat Trust: Three Multi-Specialty Hospitals Across Bihar",
     editorialParagraphs: [
-      "In healthcare construction, a repeat order from the same hospital group is the strongest possible proof of quality. After delivering the 7-level (UG+6) multi-specialty hospital for RS Healthcare (Million Hope Hospital) at Aurangabad, Bihar—complete with modular OT readiness, ICU wards, exterior facade, and clinical interiors—RS Healthcare entrusted Aamira Infraventure with their next G+5 (Ground + 5 Floors) hospital building at Dehri-on-Son, Sasaram.",
+      "In healthcare construction, a repeat order from the same hospital group is the strongest possible proof of quality. After delivering the 7-level (UG+6) multi-specialty hospital for Million Hope Pvt. Ltd. (Million Hope Hospital) at Aurangabad, Bihar—complete with modular OT readiness, ICU wards, exterior facade, and clinical interiors—RS Healthcare entrusted Aamira Infraventure with their next G+5 (Ground + 5 Floors) hospital building at Dehri-on-Son, Sasaram.",
       "In North Bihar, our engineering team also delivered the G+3 surgical and diagnostic Shalyam Hospital in Gopalganj—featuring vibration-free OT floor grids, modern glass and CNC facade elevation, ambulance bay gradients, and compartmentalized medical-gas and HVAC shafts.",
       "Whether developing a 50-bed regional nursing home or a 200-bed multi-specialty hospital in Patna, Gaya, Muzaffarpur, Aurangabad, Sasaram, or Gopalganj, Aamira brings metro-grade engineering, reliable material logistics, and transparent milestone billing to Bihar.",
     ],
     highlights: [
-      { label: "Aurangabad", value: "UG + 6", detail: "RS Healthcare (Completed)" },
+      { label: "Aurangabad", value: "UG + 6", detail: "Million Hope Pvt. Ltd. (Completed)" },
       { label: "Gopalganj", value: "G + 3", detail: "Shalyam Hospital (Completed)" },
       { label: "Dehri-on-Son", value: "G + 5", detail: "RS Healthcare (Ongoing)" },
       { label: "Repeat Orders", value: "2x Trust", detail: "Repeat healthcare mandate" },
@@ -1165,7 +1165,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
     ],
     contextualLinks: [
       {
-        label: "RS Healthcare UG+6 Hospital in Aurangabad",
+        label: "Million Hope Pvt. Ltd. UG+6 Hospital in Aurangabad",
         href: "/projects/rs-healthcare-hospital-aurangabad",
         context: "Modular OT, ICU & inauguration photo gallery",
       },
@@ -1189,7 +1189,7 @@ const EXISTING_LOCATIONS: LocationData[] = [
       {
         question: "How many hospital projects has Aamira Infraventure executed in Bihar?",
         answer:
-          "Three: completed UG+6 RS Healthcare (Million Hope Hospital) in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram.",
+          "Three: completed UG+6 Million Hope Pvt. Ltd. (Million Hope Hospital) in Aurangabad, completed G+3 Shalyam Hospital in Gopalganj, and ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram.",
       },
       {
         question: "Do you build NABH-ready hospitals in Patna, Gaya, and Tier-2 Bihar towns?",

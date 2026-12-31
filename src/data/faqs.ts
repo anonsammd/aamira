@@ -46,7 +46,7 @@ export const HOME_FAQS: FaqEntry[] = [
   {
     question: "What completed and ongoing projects has Aamira Infraventure delivered?",
     answer:
-      "Completed projects (Projects Done) include RS Healthcare UG+6 Hospital (Aurangabad), Shalyam Hospital (Gopalganj), Warehouse FM2 Flooring for LM Steel (Ghaziabad), 100mm DI Water Pipeline (Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). Ongoing projects (Projects Running) include The Grand Dreams for AroraCrest Holdings (GD Hotel, Kapashera, Delhi) and RS Healthcare Hospital (Dehri-on-Son).",
+      "Completed projects (Projects Done) include Million Hope Pvt. Ltd. UG+6 Hospital (Aurangabad), Shalyam Hospital (Gopalganj), Warehouse FM2 Flooring for LM Steel (Ghaziabad), 100mm DI Water Pipeline (Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). Ongoing projects (Projects Running) include The Grand Dreams for AroraCrest Holdings (GD Hotel, Kapashera, Delhi) and RS Healthcare Hospital (Dehri-on-Son).",
   },
   {
     question: "How can landowners or investors collaborate with Aamira Infraventure Pan-India?",
@@ -270,7 +270,7 @@ export const PROJECTS_FAQS: FaqEntry[] = [
   {
     question: "What completed projects (Projects Done) has Aamira Infraventure delivered?",
     answer:
-      "Our Projects Done portfolio includes RS Healthcare UG+6 Hospital (Aurangabad, Bihar), Shalyam Hospital G+3 (Gopalganj, Bihar), Warehouse FM2 Flooring for LM Steel (Ghaziabad, UP), 100mm DI Water Pipeline under JJM (Faridabad, Haryana), Seth MR Jaipuriya School (Lucknow, UP), and HSBC Bank Vault Room (New Delhi).",
+      "Our Projects Done portfolio includes Million Hope Pvt. Ltd. UG+6 Hospital (Aurangabad, Bihar), Shalyam Hospital G+3 (Gopalganj, Bihar), Warehouse FM2 Flooring for LM Steel (Ghaziabad, UP), 100mm DI Water Pipeline under JJM (Faridabad, Haryana), Seth MR Jaipuriya School (Lucknow, UP), and HSBC Bank Vault Room (New Delhi).",
   },
   {
     question: "What ongoing projects (Projects Running) is Aamira Infraventure currently executing?",

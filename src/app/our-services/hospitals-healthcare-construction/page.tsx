@@ -58,7 +58,7 @@ export const metadata = buildMetadata({
   path: PAGE_PATH,
   ogImage: HERO_IMAGE,
   imageAlt:
-    "Hospital construction company India and NABH compliant multi-specialty hospital RS Healthcare Aurangabad by Aamira Infraventure",
+    "Hospital construction company India and NABH compliant multi-specialty hospital Million Hope Pvt. Ltd. Aurangabad by Aamira Infraventure",
   keywords: [...TARGET_KEYWORDS],
 });
 
@@ -284,11 +284,11 @@ const BIHAR_PORTFOLIO = [
   {
     status: "Completed",
     config: "UG + 6 Floors (7 Levels)",
-    title: "RS Healthcare — Aurangabad, Bihar",
-    client: "RS Healthcare",
+    title: "Million Hope Pvt. Ltd. — Aurangabad, Bihar",
+    client: "Million Hope Pvt. Ltd.",
     location: "Aurangabad, Bihar",
     image: "/images/projects/rs-healthcare-aurangabad.jpg",
-    alt: "Completed RS Healthcare UG+6 hospital building Aurangabad Bihar built by hospital construction company India Aamira Infraventure",
+    alt: "Completed Million Hope Pvt. Ltd. UG+6 hospital building Aurangabad Bihar built by hospital construction company India Aamira Infraventure",
     href: "/projects/rs-healthcare-hospital-aurangabad",
     summary:
       "Seven-level acute-care hospital delivered from foundation and seismic RCC superstructure through modern ACP exterior facade, clinical zoning, lift-core precision, and MEP readiness for modular OT, ICU, and inpatient wards—earning a direct repeat hospital order from RS Healthcare.",
@@ -504,7 +504,7 @@ const REGIONAL_CORRIDORS = [
   {
     region: "East India & Bihar Hub",
     cities: "Aurangabad • Gopalganj • Dehri-on-Son • Sasaram • Patna • Jharkhand",
-    copy: "Our flagship healthcare track record lives across Bihar, led by completed RS Healthcare (UG+6, Aurangabad), completed Shalyam Hospital (G+3, Gopalganj), and ongoing RS Healthcare (G+5, Dehri-on-Son). As a proven hospital construction company India and reliable healthcare construction contractor, Aamira solves regional supply logistics, monsoon curing, and skilled-crew deployment so hospital builders India promoters achieve surgical-grade standards with modular OT cleanroom and medical gas civil work India ready from day one.",
+    copy: "Our flagship healthcare track record lives across Bihar, led by completed Million Hope Pvt. Ltd. (UG+6, Aurangabad), completed Shalyam Hospital (G+3, Gopalganj), and ongoing RS Healthcare (G+5, Dehri-on-Son). As a proven hospital construction company India and reliable healthcare construction contractor, Aamira solves regional supply logistics, monsoon curing, and skilled-crew deployment so hospital builders India promoters achieve surgical-grade standards with modular OT cleanroom and medical gas civil work India ready from day one.",
   },
   {
     region: "North India & Delhi NCR",
@@ -656,7 +656,7 @@ const FAQ_CATEGORIES = [
         question:
           "Can hospital builders India deliver ISO-grade cleanroom envelopes inside regional towns?",
         answer:
-          "Yes. Disciplined hospital builders India mobilize specialist cleanroom panel installers, vinyl welders, HVAC balancing engineers, and verified QA protocols to Tier-2 and Tier-3 cities—just as Aamira delivered multi-specialty clinical readiness for RS Healthcare at Aurangabad and Shalyam Hospital at Gopalganj, Bihar.",
+          "Yes. Disciplined hospital builders India mobilize specialist cleanroom panel installers, vinyl welders, HVAC balancing engineers, and verified QA protocols to Tier-2 and Tier-3 cities—just as Aamira delivered multi-specialty clinical readiness for Million Hope Pvt. Ltd. at Aurangabad and Shalyam Hospital at Gopalganj, Bihar.",
       },
       {
         question:
@@ -702,7 +702,7 @@ const FAQ_CATEGORIES = [
         question:
           "How does Aamira Infraventure prove experience as a hospital construction company India?",
         answer:
-          "Our healthcare portfolio features three real Bihar hospitals: completed RS Healthcare UG+6 (Aurangabad), completed Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—a direct repeat client order. Founder Mr. Manish Kumar Rai brings 14+ years of civil and PEB leadership backed by our 50+ member permanent engineering and site workforce.",
+          "Our healthcare portfolio features three real Bihar hospitals: completed Million Hope Pvt. Ltd. UG+6 (Aurangabad), completed Shalyam Hospital G+3 (Gopalganj), and ongoing RS Healthcare G+5 (Dehri-on-Son, Sasaram)—a direct repeat client order. Founder Mr. Manish Kumar Rai brings 14+ years of civil and PEB leadership backed by our 50+ member permanent engineering and site workforce.",
       },
       {
         question:
@@ -843,7 +843,7 @@ export default function HospitalsHealthcareConstructionPage() {
                   <div className="grid grid-cols-3 gap-3 border-t border-white/10 pt-5">
                     <div className="rounded-xl border border-white/10 bg-white/5 p-3">
                       <div className="font-display text-lg font-semibold text-[#e6c86b]">UG+6</div>
-                      <div className="text-[10px] text-slate-300">RS Healthcare Aurangabad</div>
+                      <div className="text-[10px] text-slate-300">Million Hope Pvt. Ltd. Aurangabad</div>
                     </div>
                     <div className="rounded-xl border border-white/10 bg-white/5 p-3">
                       <div className="font-display text-lg font-semibold text-[#e6c86b]">G+3</div>
@@ -862,7 +862,7 @@ export default function HospitalsHealthcareConstructionPage() {
                     <div className="relative h-64 w-full overflow-hidden rounded-xl sm:h-72">
                       <ArchitecturalFrame
                         src={HERO_IMAGE}
-                        alt="RS Healthcare UG+6 multi-specialty hospital Aurangabad completed by hospital builders India Aamira Infraventure"
+                        alt="Million Hope Pvt. Ltd. UG+6 multi-specialty hospital Aurangabad completed by hospital builders India Aamira Infraventure"
                         className="h-full w-full"
                         sizes="(max-width: 1024px) 100vw, 42vw"
                         priority
@@ -881,7 +881,7 @@ export default function HospitalsHealthcareConstructionPage() {
                       <div className="relative h-24 overflow-hidden rounded-lg border border-white/10">
                         <ArchitecturalFrame
                           src="/images/projects/million-hope-hospital/million-hope-hospital-modular-ot.jpg"
-                          alt="Modular OT cleanroom and medical gas civil work India completed interior at RS Healthcare Aurangabad"
+                          alt="Modular OT cleanroom and medical gas civil work India completed interior at Million Hope Pvt. Ltd. Aurangabad"
                           className="h-full w-full"
                           sizes="20vw"
                         />
@@ -904,7 +904,7 @@ export default function HospitalsHealthcareConstructionPage() {
                       </div>
                     </div>
                     <div className="mt-3 px-1 text-[11px] leading-relaxed text-slate-300">
-                      Real completed photography — RS Healthcare (UG+6), Aurangabad, Bihar. Built by
+                      Real completed photography — Million Hope Pvt. Ltd. (UG+6), Aurangabad, Bihar. Built by
                       our hospital construction company India team.
                     </div>
                   </div>

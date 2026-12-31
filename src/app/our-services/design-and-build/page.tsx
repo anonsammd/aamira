@@ -857,7 +857,7 @@ const FAQS = [
     question:
       "What verified hospital and hospitality credentials back Aamira Infraventure?",
     answer:
-      "Delivering projects since 2018 (CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), Aamira's EPC contractor India and design and build company record includes The Grand Dreams Delhi, RS Healthcare Aurangabad & Dehri-on-Son, and Shalyam Hospital Gopalganj.",
+      "Delivering projects since 2018 (CIN U42909HR2026PTC140790) under Mr. Manish Kumar Rai (14+ yrs), Aamira's EPC contractor India and design and build company record includes The Grand Dreams Delhi, Million Hope Pvt. Ltd. Aurangabad, RS Healthcare Dehri-on-Son, and Shalyam Hospital Gopalganj.",
   },
   {
     question:
@@ -1687,12 +1687,12 @@ export default function DesignAndBuildPage() {
             </div>
           </article>
 
-          {/* Proof Card 2: RS Healthcare UG+6 Aurangabad */}
+          {/* Proof Card 2: Million Hope Pvt. Ltd. UG+6 Aurangabad */}
           <article className="overflow-hidden rounded-3xl border border-[#e2dfd7] bg-white shadow-sm">
             <div className="relative h-64 sm:h-72">
               <ArchitecturalFrame
                 src="/images/projects/rs-healthcare-aurangabad.jpg"
-                alt="RS Healthcare UG+6 multi-specialty hospital Aurangabad Bihar completed by Aamira Infraventure"
+                alt="Million Hope Pvt. Ltd. UG+6 multi-specialty hospital Aurangabad Bihar completed by Aamira Infraventure"
                 className="h-full w-full"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
@@ -1711,7 +1711,7 @@ export default function DesignAndBuildPage() {
                   Aurangabad, Bihar · Multi-Specialty Hospital
                 </p>
                 <h3 className="mt-1 font-display text-2xl font-semibold">
-                  RS Healthcare (UG+6)
+                  Million Hope Pvt. Ltd. (UG+6)
                 </h3>
               </div>
             </div>
@@ -1720,13 +1720,13 @@ export default function DesignAndBuildPage() {
                 Multi-level healthcare buildings require basement waterproofing
                 integrity, ductile seismic framing, dedicated diagnostic
                 shielding zones, and uninterrupted service shafts. Completed by
-                our team, RS Healthcare UG+6 proves how an accountable{" "}
+                our team, Million Hope Pvt. Ltd. UG+6 proves how an accountable{" "}
                 EPC contractor India{" "}
                 delivers technical healthcare infrastructure outside metro hubs
                 with metro-grade engineering control.
               </p>
               <p>
-                Executing both RS Healthcare UG+6 in Aurangabad and the ongoing
+                Executing both Million Hope Pvt. Ltd. UG+6 in Aurangabad and the ongoing
                 G+5 Dehri-on-Son facility confirms repeat trust in our{" "}
                 
                   design and build company

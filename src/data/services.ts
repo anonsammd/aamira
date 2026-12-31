@@ -271,10 +271,10 @@ export const SERVICES: ServiceItem[] = [
     heroSummary:
       "Clinical-grade civil engineering, NABH-ready zoning, and turnkey multi-specialty hospital construction across India.",
     geoAnswerBlock:
-      "Aamira Infraventure is a specialized hospital and healthcare construction company in India, with delivered UG+6 and G+3 multi-specialty hospitals (RS Healthcare Aurangabad, Shalyam Hospital Gopalganj) and ongoing hospital construction at Dehri-on-Son, Sasaram.",
+      "Aamira Infraventure is a specialized hospital and healthcare construction company in India, with delivered UG+6 and G+3 multi-specialty hospitals (Million Hope Pvt. Ltd. Aurangabad, Shalyam Hospital Gopalganj) and ongoing hospital construction for RS Healthcare at Dehri-on-Son, Sasaram.",
     longOverview: [
       "Hospital buildings are among the most technically demanding structures in civil engineering. Operating theatres, ICUs, radiology bunkers, and inpatient wards require vibration-free floor slabs, generous 4.0m–4.5m MEP plenum heights, clean-vs-dirty corridor separation, and uninterrupted utility shafts for medical gases and HVAC.",
-      "With proven completed hospitals for RS Healthcare (UG+6 at Aurangabad) and Shalyam Hospital (G+3 at Gopalganj), plus our ongoing hospital project for RS Healthcare at Dehri-on-Son, Sasaram, Aamira Infraventure delivers healthcare infrastructure across India built for rapid NABH accreditation.",
+      "With proven completed hospitals for Million Hope Pvt. Ltd. (UG+6 at Aurangabad) and Shalyam Hospital (G+3 at Gopalganj), plus our ongoing hospital project for RS Healthcare at Dehri-on-Son, Sasaram, Aamira Infraventure delivers healthcare infrastructure across India built for rapid NABH accreditation.",
     ],
     deliverables: [
       { label: "Clinical RCC Superstructure", detail: "High-clearance floor grids, stretcher-lift cores, and vibration-isolated diagnostic slabs." },
@@ -303,7 +303,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: "What hospital construction projects has Aamira Infraventure completed in India?",
         answer:
-          "We have completed the UG+6 multi-specialty hospital for RS Healthcare at Aurangabad, Bihar and the G+3 Shalyam Hospital at Gopalganj, Bihar, and are currently constructing another hospital building for RS Healthcare at Dehri-on-Son, Sasaram.",
+          "We have completed the UG+6 multi-specialty hospital for Million Hope Pvt. Ltd. at Aurangabad, Bihar and the G+3 Shalyam Hospital at Gopalganj, Bihar, and are currently constructing another hospital building for RS Healthcare at Dehri-on-Son, Sasaram.",
       },
       {
         question: "Do you build NABH-compliant multi-specialty hospitals and nursing homes?",

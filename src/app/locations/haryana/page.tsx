@@ -346,7 +346,7 @@ const TIER2_TRACKS = [
     title: "Multi-Specialty NABH-Ready Hospitals",
     cities: "Panipat • Karnal • Sonipat • Rohtak • Rewari • Ambala • Hisar",
     body: [
-      `Using real hospital builds (RS Healthcare Aurangabad & Dehri-on-Son, Shalyam Hospital Gopalganj), the ${K1} and ${K5} deliver clinical precision.`,
+      `Using real hospital builds (Million Hope Pvt. Ltd. Aurangabad, RS Healthcare Dehri-on-Son, Shalyam Hospital Gopalganj), the ${K1} and ${K5} deliver clinical precision.`,
       `Promoters trust the ${K5} for wide stretcher corridors, vibration-controlled OT slabs, medical gas risers, and clean ambulance aprons—paired with dependable civil execution from the ${K4}.`,
     ],
     points: [
@@ -551,7 +551,7 @@ const FAQS = [
   },
   {
     question: `How do the ${K5} approach hospital construction in Tier-2 Haryana?`,
-    answer: `Using real delivery experience from RS Healthcare (Aurangabad & Dehri-on-Son) and Shalyam Hospital (Gopalganj), the ${K5} integrate NABH-ready stretcher corridors, OT vibration control, medical gas risers, and HVAC shafts cleanly.`,
+    answer: `Using real delivery experience from Million Hope Pvt. Ltd. (Aurangabad), RS Healthcare (Dehri-on-Son), and Shalyam Hospital (Gopalganj), the ${K5} integrate NABH-ready stretcher corridors, OT vibration control, medical gas risers, and HVAC shafts cleanly.`,
   },
   {
     question: `Should I choose PEB or RCC with the ${K3}?`,

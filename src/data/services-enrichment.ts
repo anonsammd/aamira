@@ -312,7 +312,7 @@ export const SERVICE_ENRICHMENTS: Record<string, ServiceEnrichment> = {
         heading:
           "Proven Hospital Construction Company With Completed & Repeat Multi-Specialty Builds",
         paragraphs: [
-          "Hospital construction leaves zero margin for structural or MEP shortcuts. Unlike ordinary commercial buildings, healthcare facilities demand clean-vs-dirty corridor segregation, generous ceiling plenums for medical gas pipelines (MGPS) and laminar-airflow HEPA ducts, vibration-isolated diagnostic slabs, and NBC Group-C fire safety. As a specialized hospital construction company in India, Aamira Infraventure backs its expertise with three real multi-specialty projects: the completed UG+6 RS Healthcare (Million Hope Hospital) in Aurangabad, the completed G+3 Shalyam Hospital in Gopalganj, and the ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram.",
+          "Hospital construction leaves zero margin for structural or MEP shortcuts. Unlike ordinary commercial buildings, healthcare facilities demand clean-vs-dirty corridor segregation, generous ceiling plenums for medical gas pipelines (MGPS) and laminar-airflow HEPA ducts, vibration-isolated diagnostic slabs, and NBC Group-C fire safety. As a specialized hospital construction company in India, Aamira Infraventure backs its expertise with three real multi-specialty projects: the completed UG+6 Million Hope Pvt. Ltd. (Million Hope Hospital) in Aurangabad, the completed G+3 Shalyam Hospital in Gopalganj, and the ongoing G+5 RS Healthcare Hospital at Dehri-on-Son, Sasaram.",
           "Our Aurangabad hospital delivery included modular Operation Theatre (OT) civil and surgical-light readiness, ICU and inpatient ward layouts, finished clinical halls, exterior ACP facade, and utility commissioning—earning a direct repeat hospital construction mandate from RS Healthcare.",
         ],
       },
@@ -337,7 +337,7 @@ export const SERVICE_ENRICHMENTS: Record<string, ServiceEnrichment> = {
       {
         question: "Why is Aamira Infraventure trusted as a hospital construction company in India?",
         answer:
-          "We have delivered completed UG+6 (RS Healthcare, Aurangabad) and G+3 (Shalyam Hospital, Gopalganj) multi-specialty hospitals, plus an ongoing repeat G+5 hospital mandate at Dehri-on-Son, Sasaram—covering modular OT shells, ICU readiness, facades, and NABH-aligned clinical zoning.",
+          "We have delivered completed UG+6 (Million Hope Pvt. Ltd., Aurangabad) and G+3 (Shalyam Hospital, Gopalganj) multi-specialty hospitals, plus an ongoing repeat G+5 hospital mandate at Dehri-on-Son, Sasaram—covering modular OT shells, ICU readiness, facades, and NABH-aligned clinical zoning.",
       },
       {
         question: "What factors affect multi-specialty hospital construction cost per sq. ft. in India?",

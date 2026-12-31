@@ -415,7 +415,7 @@ export const PAGE_ARTICLE_TAGS: Record<string, string[]> = {
     "nbc part 4 hospital fire evacuation",
     "biomedical stp etp drainage hospital",
     "oxygen manifold and vacuum plant room",
-    "rs healthcare hospital aurangabad ug+6",
+    "million hope pvt ltd hospital aurangabad ug+6",
     "rs healthcare dehri on son g+5",
     "shalyam hospital gopalganj g+3",
     "50 to 250 bed hospital construction india",

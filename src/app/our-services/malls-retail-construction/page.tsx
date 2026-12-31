@@ -352,7 +352,7 @@ const FAQS = [
     question:
       "Which real Aamira Infraventure projects prove readiness for complex retail builds?",
     answer:
-      "Our real portfolio spans The Grand Dreams (GD Hotel, Kapashera — AroraCrest Holdings, Ongoing), RS Healthcare (G+5 Dehri-on-Son Ongoing, UG+6 Aurangabad Completed), Shalyam Hospital (G+3 Gopalganj Completed), Warehouse FM2 Flooring (LM Steel, Ghaziabad), 100mm DI Pipeline JJM (Sarvo Technologies, Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). That pedigree backs our mall construction company India, shopping mall builders, retail construction contractor, shopping mall and atrium glazing construction contractors India, and multi-level basement parking and NBC fire-compliant retail builders team.",
+      "Our real portfolio spans The Grand Dreams (GD Hotel, Kapashera — AroraCrest Holdings, Ongoing), RS Healthcare (G+5 Dehri-on-Son Ongoing), Million Hope Pvt. Ltd. (UG+6 Aurangabad Completed), Shalyam Hospital (G+3 Gopalganj Completed), Warehouse FM2 Flooring (LM Steel, Ghaziabad), 100mm DI Pipeline JJM (Sarvo Technologies, Faridabad), Seth MR Jaipuriya School (Lucknow), and HSBC Bank Vault Room (New Delhi). That pedigree backs our mall construction company India, shopping mall builders, retail construction contractor, shopping mall and atrium glazing construction contractors India, and multi-level basement parking and NBC fire-compliant retail builders team.",
   },
   {
     question:
